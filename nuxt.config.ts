@@ -16,4 +16,14 @@ export default defineNuxtConfig({
   app: {
     baseURL: '/',
   },
+
+  experimental: {
+    speculationRules: false,
+  },
+
+  routeRules: {
+    '/**': {
+      noScripts: true,
+    },
+  },
 })
