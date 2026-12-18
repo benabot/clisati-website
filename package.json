@@ -1,0 +1,30 @@
+{
+  "name": "clisati-website",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "python3 -m http.server 4173 --bind 127.0.0.1 --directory .output/public",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3"
+  },
+  "version": "0.1.0",
+  "description": "Official website for Clisati — Make your terminal second nature.",
+  "license": "MIT",
+  "author": "Benoît Abot",
+  "homepage": "https://clisati.beabot.fr/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benabot/clisati-website.git"
+  },
+  "engines": {
+    "node": "^24.15.0"
+  },
+  "packageManager": "npm@11.21.3"
+}
