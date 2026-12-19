@@ -15,6 +15,20 @@ export default defineNuxtConfig({
 
   app: {
     baseURL: '/',
+
+    head: {
+      script: [
+        {
+          src: '/scripts/theme-init.js',
+          tagPosition: 'head',
+          tagPriority: 'critical',
+        },
+        {
+          src: '/scripts/theme.js',
+          defer: true,
+        },
+      ],
+    },
   },
 
   experimental: {

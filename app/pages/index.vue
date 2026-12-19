@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ThemeSelector from '~/components/ui/ThemeSelector.vue'
 useHead({
   htmlAttrs: {
     lang: 'en',
@@ -23,5 +24,7 @@ useSeoMeta({
   >
     <h1>Clisati</h1>
     <p>Make your terminal second nature.</p>
+
+    <ThemeSelector />
   </main>
 </template>
