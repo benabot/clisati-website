@@ -26,18 +26,18 @@ Dernière mise à jour : 19 décembre 2026.
 
 ## Environnement technique
 
-| Composant | Version |
-| --- | --- |
-| Node.js | 24.24.0 |
-| npm | 11.21.3 |
-| Nuxt | 4.7.1 |
-| Vue | 3.5.48 |
-| Nitro | 2.14.0 |
-| Vite | 8.4.4 |
-| TypeScript | 6.0.3 |
-| vue-tsc | 3.4.3 |
-| Playwright | 1.66.1 |
-| @axe-core/playwright | 4.14.1 |
+| Composant            | Version |
+| -------------------- | ------- |
+| Node.js              | 24.24.0 |
+| npm                  | 11.21.3 |
+| Nuxt                 | 4.7.1   |
+| Vue                  | 3.5.48  |
+| Nitro                | 2.14.0  |
+| Vite                 | 8.4.4   |
+| TypeScript           | 6.0.3   |
+| vue-tsc              | 3.4.3   |
+| Playwright           | 1.66.1  |
+| @axe-core/playwright | 4.14.1  |
 
 Les versions transitives sont déterminées par le lockfile.
 
@@ -100,11 +100,11 @@ Les tokens reprennent la charte graphique approuvée.
 
 Quatre routes statiques :
 
-| Page | Route |
-| --- | --- |
-| Accueil EN | `/` |
-| Accueil FR | `/fr/` |
-| Confidentialité EN | `/privacy/` |
+| Page               | Route                  |
+| ------------------ | ---------------------- |
+| Accueil EN         | `/`                    |
+| Accueil FR         | `/fr/`                 |
+| Confidentialité EN | `/privacy/`            |
 | Confidentialité FR | `/fr/confidentialite/` |
 
 - Catalogues TypeScript EN/FR avec contrôle de parité.
@@ -150,20 +150,20 @@ Aucun appel à l'API GitHub depuis le navigateur.
 
 Résultats cumulés des suites locales au 19 décembre 2026 :
 
-| Suite | Tests réussis |
-| --- | ---: |
-| Distribution | 12 |
-| Internationalisation | 10 |
-| Structure HTML | 26 |
-| SEO | 34 |
-| Ressources statiques | 17 |
-| Navigation | 24 |
-| Thèmes | 42 |
-| Responsive | 18 |
-| Amélioration progressive | 21 |
-| Réseau et écoconception | 12 |
-| Accessibilité axe-core | 48 |
-| **Total** | **264** |
+| Suite                    | Tests réussis |
+| ------------------------ | ------------: |
+| Distribution             |            12 |
+| Internationalisation     |            10 |
+| Structure HTML           |            26 |
+| SEO                      |            34 |
+| Ressources statiques     |            17 |
+| Navigation               |            24 |
+| Thèmes                   |            42 |
+| Responsive               |            18 |
+| Amélioration progressive |            21 |
+| Réseau et écoconception  |            12 |
+| Accessibilité axe-core   |            48 |
+| **Total**                |       **264** |
 
 TypeScript et génération statique validés.
 
@@ -242,7 +242,6 @@ Voir [SECURITY.md](docs/SECURITY.md).
 Les budgets statiques gzip et les requêtes observées localement
 ne constituent pas des mesures de production Netlify.
 
-
 ## P6.5.4 — Intégration de la vitrine bilingue
 
 Direction artistique : Terminal Premium enrichie de Creative Terminal.
@@ -290,12 +289,44 @@ Recette visuelle effectuée dans Safari :
 - Qualification manuelle à fort niveau de zoom.
 - Fidélité graphique globale à qualifier après intégration.
 
-### Prochaine étape
+<!--### Prochaine étape
 
 P6.5.4c — Hero et appels à l'action.
 
 Les fondations techniques, les budgets de ressources,
-l'accessibilité et l'absence d'hydratation doivent être préservés.
+l'accessibilité et l'absence d'hydratation doivent être préservés.-->
+
+### P6.5.4c — Hero et appels à l'action
+
+Statut : validé.
+
+- Composant partagé `HomeHero.vue`.
+- Contenus bilingues centralisés dans les dictionnaires.
+- Version et commande Homebrew issues de `distribution.ts`.
+- CTA d'installation et de démonstration.
+- Présentation des garanties : open source, fonctionnement hors ligne
+  et absence de télémétrie.
+- Composition responsive et adaptation aux thèmes clair et sombre.
+- Capture principale : `clisati-home.png`.
+- Aucun ajout de dépendance ou de JavaScript client.
+
+Qualification :
+
+- 264 tests réussis avant le changement de capture principale.
+- 111 tests ciblés réussis après ce changement.
+- Recette visuelle desktop et mobile, en français et en anglais,
+  dans les thèmes clair et sombre.
+
+Réserves non bloquantes :
+
+- Ancres `#demos` et `#install` en attente des sections correspondantes.
+- Renouvellement des captures avec CleanShot X lors de la recette
+  graphique globale, avec Atuin comme référence de présentation.
+- Vérification finale des budgets cumulés de ressources.
+- Comparaison finale avec les maquettes Penpot.
+- Ajustement éventuel de la densité verticale sur mobile.
+
+Prochaine étape : P6.5.4d — Démonstrations interactives.
 
 ## Publication et confidentialité
 

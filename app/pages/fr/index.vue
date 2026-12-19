@@ -1,12 +1,9 @@
 <script setup lang="ts">
-import { fr } from '~/data/locales/fr'
+import HomeHero from '~/components/home/HomeHero.vue'
 
 usePageSeo('fr', 'home')
 </script>
 
 <template>
-  <div class="container section stack">
-    <h1>{{ fr.home.heading }}</h1>
-    <p>{{ fr.home.tagline }}</p>
-  </div>
+  <HomeHero locale="fr" />
 </template>

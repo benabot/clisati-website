@@ -365,3 +365,146 @@
 .command-block code {
   font: inherit;
 }
+/* Home hero */
+
+.home-hero__inner {
+  display: grid;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.home-hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-6);
+
+  min-inline-size: 0;
+}
+
+.home-hero__release {
+  --cluster-gap: var(--space-3);
+}
+
+.home-hero__version {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--target-size);
+
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+}
+
+.home-hero__title {
+  margin: 0;
+
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-heading);
+  text-wrap: balance;
+}
+
+.home-hero__description {
+  max-inline-size: var(--measure);
+  margin: 0;
+
+  color: var(--color-text-muted);
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-body);
+}
+
+.home-hero__actions {
+  --cluster-gap: var(--space-3);
+
+  max-inline-size: 100%;
+}
+
+.home-hero__installation {
+  inline-size: 100%;
+  min-inline-size: 0;
+}
+
+.home-hero__installation-label {
+  margin: 0 0 var(--space-2);
+
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.home-hero__guarantees {
+  --cluster-gap: var(--space-3);
+
+  margin: 0;
+  padding: 0;
+
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  list-style: none;
+}
+
+.home-hero__guarantees li {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.home-hero__guarantees li::before {
+  content: "";
+  flex-shrink: 0;
+
+  inline-size: 0.375rem;
+  block-size: 0.375rem;
+
+  border-radius: 50%;
+  background-color: var(--color-success);
+}
+
+/* Hero visual */
+
+.home-hero__visual {
+  min-inline-size: 0;
+}
+
+.home-hero__visual img {
+  display: block;
+
+  inline-size: 100%;
+  block-size: auto;
+
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-lg);
+
+  box-shadow: 0 var(--space-4) var(--space-8)
+    color-mix(in srgb, var(--palette-night) 15%, transparent);
+}
+
+/* Wide hero */
+
+@media (width >= 64rem) {
+  .home-hero__inner {
+    grid-template-columns:
+      minmax(0, 0.9fr)
+      minmax(0, 1.1fr);
+
+    gap: var(--space-8);
+  }
+}
+
+/* Compact hero */
+
+@media (width < 30rem) {
+  .home-hero__inner {
+    gap: var(--space-8);
+  }
+
+  .home-hero__content {
+    gap: var(--space-5);
+  }
+
+  .home-hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+    inline-size: 100%;
+  }
+}

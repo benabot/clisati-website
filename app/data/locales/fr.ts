@@ -35,6 +35,18 @@ export const fr = {
     description: 'Développez votre maîtrise du terminal avec Clisati.',
     heading: 'Clisati',
     tagline: 'Faites du terminal une seconde nature.',
+
+    hero: {
+      description:
+        'Développez une maîtrise durable du terminal grâce à des exercices interactifs, un apprentissage progressif et une pratique régulière.',
+      installAction: 'Installer Clisati',
+      demoAction: 'Voir Clisati en action',
+      screenshotAlt: 'Interface terminal de Clisati présentant le menu principal, les exercices interactifs, les raccourcis clavier et le suivi de la progression.',
+      installationLabel: 'Installer avec Homebrew',
+      offline: 'Fonctionne hors ligne',
+      openSource: 'Open source',
+      noTelemetry: 'Sans télémétrie',
+    },
   },
 
   privacy: {

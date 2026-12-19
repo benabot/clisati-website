@@ -40,6 +40,17 @@ export interface Dictionary {
   home: PageMetadata & {
     heading: string
     tagline: string
+
+    hero: {
+      description: string
+      installAction: string
+      demoAction: string
+      screenshotAlt: string
+      installationLabel: string
+      offline: string
+      openSource: string
+      noTelemetry: string
+    }
   }
 
   privacy: PageMetadata & {

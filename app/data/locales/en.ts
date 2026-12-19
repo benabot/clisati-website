@@ -35,6 +35,18 @@ export const en = {
     description: 'Train your terminal skills with Clisati.',
     heading: 'Clisati',
     tagline: 'Make your terminal second nature.',
+
+    hero: {
+      description:
+        'Build lasting terminal skills through interactive exercises, progressive learning and regular practice.',
+      installAction: 'Install Clisati',
+      demoAction: 'See Clisati in action',
+      screenshotAlt: 'Clisati terminal interface showing the main menu, interactive training, keyboard shortcuts and progress tracking.',
+      installationLabel: 'Install with Homebrew',
+      offline: 'Works offline',
+      openSource: 'Open source',
+      noTelemetry: 'No telemetry',
+    },
   },
 
   privacy: {

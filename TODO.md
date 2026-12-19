@@ -86,7 +86,7 @@
 
 - [ ] Intégrer fidèlement les maquettes Penpot approuvées.
 - [X] Finaliser le header, la navigation et le footer.
-- [ ] Intégrer le hero et les appels à l'action.
+- [x] Intégrer le hero et les appels à l'action.
 - [ ] Respecter la hiérarchie visuelle Terminal Premium.
 - [ ] Préserver les accents graphiques Creative Terminal.
 - [ ] Finaliser les états interactifs et le repli 404.
