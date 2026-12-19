@@ -6,8 +6,8 @@ Dernière mise à jour : 19 décembre 2026.
 
 - P6.5.1 — Cahier des charges : validé.
 - P6.5.2 — Maquettes Penpot : validées.
-- P6.5.3 — Fondations techniques : réalisées, qualification CI en attente.
-- P6.5.4 — Intégration de la vitrine bilingue : prochaine phase.
+- P6.5.3 — Fondations techniques : validées.
+- P6.5.4 — Intégration de la vitrine bilingue : en cours.
 - P6.5.5 — Audits et remédiations : à venir.
 - P6.5.6 — Publication Netlify : non autorisée à ce stade.
 
@@ -20,7 +20,7 @@ Dernière mise à jour : 19 décembre 2026.
   `254645e4ee5a52ce0cee24721523267d3570a13b`.
 - Branche de production : `main`.
 - Branche de développement : `dev`.
-- Branche de travail : `feat/p653-website-foundations`.
+- Branche de travail : `feat/p654-website-integration`.
 - Fusion fast-forward uniquement, après qualification CI.
 - Aucun déploiement ni changement DNS effectué.
 
@@ -192,8 +192,13 @@ Le workflow Website CI comprend deux jobs :
 - TypeScript, unit and static checks ;
 - Browser and accessibility tests.
 
-La qualification du nouveau workflow sous Linux reste à effectuer
-sur GitHub Actions avant fusion dans `dev`.
+Qualification GitHub Actions réussie sur le SHA `0dbc5ff` :
+
+- Website CI #3 : branche de travail, succès en 3 min 01 s.
+- Website CI #4 : dev, succès en 3 min 17 s.
+- 264 tests automatisés validés localement et en CI.
+- Fusion fast-forward effectuée.
+- Branche de travail P6.5.3 supprimée.
 
 ## Réserves techniques
 
@@ -220,6 +225,8 @@ Voir [SECURITY.md](docs/SECURITY.md).
 - Dépréciation `css.devSourcemap` pendant la génération.
 - Réinitialisations ponctuelles de connexions du serveur Python pendant
   les tests WebKit, sans échec des suites concernées.
+- Dépréciation du runtime Node.js 20 des actions GitHub @v4.
+  Actualisation prévue dans un prochain lot de maintenance.
 
 ### Qualification restant à effectuer
 

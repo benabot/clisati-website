@@ -75,10 +75,10 @@
 - [x] G7.5 — Actualisation de PROJECT_STATE et TODO.
 - [x] G7.6 — Recette locale complète.
 - [x] G8.1 — Commits de qualification.
-- [ ] G8.2 — Push et qualification CI de la branche.
-- [ ] G8.3 — Fusion fast-forward dans dev et qualification CI.
-- [ ] G8.4 — Nettoyage de la branche de travail.
-- [ ] Approbation du mainteneur avant P6.5.4.
+- [X] G8.2 — Push et qualification CI de la branche.
+- [X] G8.3 — Fusion fast-forward dans dev et qualification CI.
+- [X] G8.4 — Nettoyage de la branche de travail.
+- [x] Approbation du mainteneur avant P6.5.4.
 
 ## P6.5.4 — Intégration de la vitrine bilingue
 
