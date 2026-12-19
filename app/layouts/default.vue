@@ -1,13 +1,9 @@
 <script setup lang="ts">
-import ThemeSelector from '~/components/ui/ThemeSelector.vue'
-import LanguageSelector from '~/components/ui/LanguageSelector.vue'
+import SiteHeader from '~/components/layout/SiteHeader.vue'
+import SiteFooter from '~/components/layout/SiteFooter.vue'
 
-import { dictionaries, routes } from '~/data/locales'
-
-import type {
-  Locale,
-  PageKey,
-} from '~/data/locales/types'
+import { dictionaries } from '~/data/locales'
+import type { Locale, PageKey } from '~/data/locales/types'
 
 const route = useRoute()
 
@@ -31,19 +27,10 @@ const t = dictionaries[locale]
     {{ t.accessibility.skipToContent }}
   </a>
 
-  <header class="container cluster">
-    <LanguageSelector
-      :locale="locale"
-      :page="page"
-    />
-
-    <ThemeSelector
-      :label="t.theme.label"
-      :system-label="t.theme.system"
-      :light-label="t.theme.light"
-      :dark-label="t.theme.dark"
-    />
-  </header>
+  <SiteHeader
+    :locale="locale"
+    :page="page"
+  />
 
   <main
     id="main-content"
@@ -53,13 +40,5 @@ const t = dictionaries[locale]
     <slot />
   </main>
 
-  <footer class="container cluster">
-    <a :href="routes.home[locale]">
-      {{ t.navigation.home }}
-    </a>
-
-    <a :href="routes.privacy[locale]">
-      {{ t.navigation.privacy }}
-    </a>
-  </footer>
+  <SiteFooter :locale="locale" />
 </template>
