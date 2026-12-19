@@ -30,6 +30,16 @@ export default defineNuxtConfig({
       ],
     },
   },
+  nitro: {
+    prerender: {
+      routes: [
+        '/',
+        '/fr/',
+        '/privacy/',
+        '/fr/confidentialite/',
+      ],
+    },
+  },
 
   experimental: {
     speculationRules: false,
