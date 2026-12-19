@@ -1,0 +1,124 @@
+:root {
+  /* Brand primitives — light */
+  --palette-white: #ffffff;
+  --palette-ink: #20242c;
+  --palette-cyan-light: #08788b;
+  --palette-mint-light: #087a58;
+  --palette-fuchsia-light: #a21caf;
+
+  /* Brand primitives — dark */
+  --palette-night: #15171e;
+  --palette-snow: #f1f5f9;
+  --palette-cyan-dark: #67e8f9;
+  --palette-mint-dark: #6ee7b7;
+  --palette-fuchsia-dark: #e879f9;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+
+  --font-mono: ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, monospace;
+
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+
+  --font-size-h1: clamp(2rem, 1.5rem + 2.5vw, 3.5rem);
+  --font-size-h2: clamp(1.5rem, 1.25rem + 1.25vw, 2.5rem);
+  --font-size-h3: clamp(1.125rem, 1rem + 0.5vw, 1.5rem);
+
+  --line-height-body: 1.6;
+  --line-height-heading: 1.2;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Penpot spacing scale: 4–96 px at 16 px root */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+
+  /* Layout */
+  --content-max: 78rem;
+  --measure: 65ch;
+  --gutter: clamp(1.25rem, 4vw, 6rem);
+  --grid-gap: var(--space-6);
+
+  /* Interaction */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+
+  --border-width: 1px;
+  --focus-width: 2px;
+  --focus-offset: 3px;
+  --target-size: 2.75rem;
+}
+
+/* Light theme — default and explicit override */
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --color-surface: var(--palette-white);
+  --color-text: var(--palette-ink);
+  --color-link: var(--palette-cyan-light);
+  --color-success: var(--palette-mint-light);
+  --color-accent: var(--palette-fuchsia-light);
+}
+
+/* Dark theme — system preference */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+
+    --color-surface: var(--palette-night);
+    --color-text: var(--palette-snow);
+    --color-link: var(--palette-cyan-dark);
+    --color-success: var(--palette-mint-dark);
+    --color-accent: var(--palette-fuchsia-dark);
+  }
+}
+
+/* Dark theme — explicit override */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-surface: var(--palette-night);
+  --color-text: var(--palette-snow);
+  --color-link: var(--palette-cyan-dark);
+  --color-success: var(--palette-mint-dark);
+  --color-accent: var(--palette-fuchsia-dark);
+}
+
+/* Derived semantic tokens */
+:root {
+  --color-focus: var(--color-link);
+
+  --color-text-muted: color-mix(
+    in srgb, var(--color-text) 80%, var(--color-surface)
+  );
+
+  --color-surface-subtle: color-mix(
+    in srgb, var(--color-text) 4%, var(--color-surface)
+  );
+
+  --color-border: color-mix(
+    in srgb, var(--color-text) 20%, var(--color-surface)
+  );
+
+  --color-hover: color-mix(
+    in srgb, var(--color-link) 15%, var(--color-surface)
+  );
+}

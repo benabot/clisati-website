@@ -12,7 +12,15 @@ useSeoMeta({
 </script>
 
 <template>
-  <main>
+  <a class="skip-link" href="#main-content">
+    Skip to content
+  </a>
+
+  <main
+    id="main-content"
+    class="container section stack"
+    tabindex="-1"
+  >
     <h1>Clisati</h1>
     <p>Make your terminal second nature.</p>
   </main>

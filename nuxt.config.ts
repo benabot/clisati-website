@@ -26,4 +26,5 @@ export default defineNuxtConfig({
       noScripts: true,
     },
   },
+  css: ['~/assets/css/main.css'],
 })
