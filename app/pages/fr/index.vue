@@ -5,6 +5,8 @@ usePageSeo('fr', 'home')
 </script>
 
 <template>
-  <h1>{{ fr.home.heading }}</h1>
-  <p>{{ fr.home.tagline }}</p>
+  <div class="container section stack">
+    <h1>{{ fr.home.heading }}</h1>
+    <p>{{ fr.home.tagline }}</p>
+  </div>
 </template>

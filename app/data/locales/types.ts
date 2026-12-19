@@ -11,6 +11,8 @@ export interface Dictionary {
   accessibility: {
     skipToContent: string
     languageSelector: string
+    primaryNavigation: string
+    footerNavigation: string
   }
 
   theme: {
@@ -23,6 +25,16 @@ export interface Dictionary {
   navigation: {
     home: string
     privacy: string
+    install: string
+    documentation: string
+    github: string
+  }
+
+  footer: {
+    author: string
+    license: string
+    releaseCandidate: string
+    stableRelease: string
   }
 
   home: PageMetadata & {

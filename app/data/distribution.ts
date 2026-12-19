@@ -5,6 +5,8 @@ export const distribution = {
 
   repository: 'https://github.com/benabot/clisati',
 
+  documentation: 'https://github.com/benabot/clisati/wiki',
+
   release: {
     url: 'https://github.com/benabot/clisati/releases/tag/v1.0.0-rc.2',
     baseUrl:

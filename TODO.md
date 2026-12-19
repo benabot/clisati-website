@@ -85,7 +85,7 @@
 ### Structure et direction artistique
 
 - [ ] Intégrer fidèlement les maquettes Penpot approuvées.
-- [ ] Finaliser le header, la navigation et le footer.
+- [X] Finaliser le header, la navigation et le footer.
 - [ ] Intégrer le hero et les appels à l'action.
 - [ ] Respecter la hiérarchie visuelle Terminal Premium.
 - [ ] Préserver les accents graphiques Creative Terminal.
@@ -105,8 +105,8 @@
 - [ ] Intégrer la FAQ.
 - [ ] Présenter les garanties de confidentialité du logiciel.
 - [ ] Intégrer l'origine du nom Clisati.
-- [ ] Intégrer les accès à la documentation et à GitHub.
-- [ ] Intégrer le crédit auteur et les liens vers beabot.fr.
+- [x] Intégrer les accès à la documentation et à GitHub.
+- [x] Intégrer le crédit auteur et les liens vers beabot.fr.
 
 ### SEO et confidentialité
 

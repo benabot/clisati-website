@@ -5,5 +5,9 @@ usePageSeo('fr', 'privacy')
 </script>
 
 <template>
-  <h1>{{ fr.privacy.heading }}</h1>
+  <article class="container section">
+    <div class="prose">
+      <h1>{{ fr.privacy.heading }}</h1>
+    </div>
+  </article>
 </template>

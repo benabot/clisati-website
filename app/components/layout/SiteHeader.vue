@@ -2,6 +2,7 @@
 import AppLogo from '~/components/ui/AppLogo.vue'
 import LanguageSelector from '~/components/ui/LanguageSelector.vue'
 import ThemeSelector from '~/components/ui/ThemeSelector.vue'
+import SiteNavigation from '~/components/layout/SiteNavigation.vue'
 
 import { dictionaries, routes } from '~/data/locales'
 import type { Locale, PageKey } from '~/data/locales/types'
@@ -19,7 +20,7 @@ const t = dictionaries[props.locale]
     <div class="container site-header__inner">
       <AppLogo :href="routes.home[locale]" />
 
-      <div class="site-header__controls cluster">
+      <div class="site-header__controls">
         <LanguageSelector
           :locale="locale"
           :page="page"
@@ -32,6 +33,8 @@ const t = dictionaries[props.locale]
           :dark-label="t.theme.dark"
         />
       </div>
+
+      <SiteNavigation :locale="locale" />
     </div>
   </header>
 </template>

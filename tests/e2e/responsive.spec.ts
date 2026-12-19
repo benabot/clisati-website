@@ -60,13 +60,61 @@ for (const viewport of viewports) {
             page.locator('#theme-preference'),
           ).toBeVisible()
 
-          for (const language of ['English', 'Français']) {
-            const link = page.getByRole('link', {
-              name: language,
-              exact: true,
-            })
+          const isFrench = path.startsWith('/fr/')
 
-            await expect(link).toBeVisible()
+          const alternateLanguage = isFrench
+            ? 'English'
+            : 'Français'
+
+          const currentLanguage = isFrench
+            ? 'Français'
+            : 'English'
+
+          const languageSelector = page.getByRole('navigation', {
+            name: isFrench ? 'Langue' : 'Language',
+            exact: true,
+          })
+
+          await expect(
+            languageSelector.getByRole('link', {
+              name: alternateLanguage,
+              exact: true,
+            }),
+          ).toBeVisible()
+
+          await expect(
+            languageSelector.getByRole('link', {
+              name: currentLanguage,
+              exact: true,
+            }),
+          ).toHaveCount(0)
+
+          await expect(
+            languageSelector.getByRole('link'),
+          ).toHaveCount(1)
+
+          const navigation = page.getByRole('navigation', {
+            name: isFrench
+              ? 'Navigation principale'
+              : 'Main navigation',
+            exact: true,
+          })
+
+          await expect(navigation).toBeVisible()
+
+          const navigationLinks = [
+            isFrench ? 'Installation' : 'Install',
+            'Documentation',
+            'GitHub',
+          ]
+
+          for (const name of navigationLinks) {
+            await expect(
+              navigation.getByRole('link', {
+                name,
+                exact: true,
+              }),
+            ).toBeVisible()
           }
 
           const dimensions = await page.evaluate(() => ({

@@ -4,6 +4,8 @@ export const fr = {
   accessibility: {
     skipToContent: 'Aller au contenu',
     languageSelector: 'Langue',
+    primaryNavigation: 'Navigation principale',
+    footerNavigation: 'Navigation de pied de page',
   },
 
   theme: {
@@ -16,6 +18,16 @@ export const fr = {
   navigation: {
     home: 'Accueil',
     privacy: 'Politique de confidentialité',
+    install: 'Installation',
+    documentation: 'Documentation',
+    github: 'GitHub',
+  },
+
+  footer: {
+    author: 'Créé par',
+    license: 'Licence MIT',
+    releaseCandidate: 'Version candidate',
+    stableRelease: 'Version stable',
   },
 
   home: {

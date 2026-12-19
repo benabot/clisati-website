@@ -242,15 +242,60 @@ Voir [SECURITY.md](docs/SECURITY.md).
 Les budgets statiques gzip et les requêtes observées localement
 ne constituent pas des mesures de production Netlify.
 
-## Prochaine phase
 
-P6.5.4 — Intégration des maquettes Penpot et des contenus bilingues.
+## P6.5.4 — Intégration de la vitrine bilingue
 
-La direction artistique approuvée reste Terminal Premium enrichie
-de Creative Terminal.
+Direction artistique : Terminal Premium enrichie de Creative Terminal.
 
-Les fondations techniques et les budgets doivent être préservés.
-Les tests existants seront étendus au contenu et aux interactions définitifs.
+Branche de travail : `feat/p654-website-integration`.
+
+### P6.5.4b — Structure commune et navigation
+
+Implémentation et qualification locale terminées.
+
+- Catalogues de traduction EN/FR étendus.
+- Navigation principale bilingue.
+- Sélecteur de langue simplifié.
+- Header responsive avec CSS Grid.
+- Footer bilingue avec version, licence et identité ASCII officielle.
+- Gabarit commun indépendant des compositions de contenu.
+- Adaptation des tests responsive.
+- Aucune nouvelle dépendance.
+- Aucun JavaScript client supplémentaire.
+
+### Qualification locale
+
+- TypeScript : aucune erreur.
+- Génération statique : réussie.
+- Tests unitaires : 22/22.
+- Tests statiques : 77/77.
+- Tests fonctionnels Playwright : 117/117.
+- Tests d'accessibilité axe-core : 48/48.
+- Total : 264/264.
+- `git diff --check` : aucune erreur.
+
+Recette visuelle effectuée dans Safari :
+
+- Header : 320, 390, 758, 1024 et 1440 px.
+- Footer : 320, 390 et 1440 px.
+- Versions anglaise et française.
+- Thèmes clair et sombre.
+
+### Réserves non bloquantes
+
+- Ordre des éléments du header différent de la maquette Penpot.
+- Densité verticale du header et du footer mobiles à réévaluer.
+- Destination `#install` à intégrer en P6.5.4f.
+- Vérification des liens externes, notamment la licence MIT.
+- Qualification manuelle à fort niveau de zoom.
+- Fidélité graphique globale à qualifier après intégration.
+
+### Prochaine étape
+
+P6.5.4c — Hero et appels à l'action.
+
+Les fondations techniques, les budgets de ressources,
+l'accessibilité et l'absence d'hydratation doivent être préservés.
 
 ## Publication et confidentialité
 

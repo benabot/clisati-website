@@ -23,22 +23,24 @@ const t = dictionaries[locale]
 </script>
 
 <template>
-  <a class="skip-link" href="#main-content">
-    {{ t.accessibility.skipToContent }}
-  </a>
+  <div class="site-shell">
+    <a class="skip-link" href="#main-content">
+      {{ t.accessibility.skipToContent }}
+    </a>
 
-  <SiteHeader
-    :locale="locale"
-    :page="page"
-  />
+    <SiteHeader
+      :locale="locale"
+      :page="page"
+    />
 
-  <main
-    id="main-content"
-    class="container section stack"
-    tabindex="-1"
-  >
-    <slot />
-  </main>
+    <main
+      id="main-content"
+      class="site-main"
+      tabindex="-1"
+    >
+      <slot />
+    </main>
 
-  <SiteFooter :locale="locale" />
+    <SiteFooter :locale="locale" />
+  </div>
 </template>
