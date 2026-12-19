@@ -1,54 +1,168 @@
 # Backlog — Clisati Website
 
-## P6.5.1–P6.5.2 — acquis
+## P6.5.1–P6.5.2 — Acquis
 
 - [x] Cahier des charges et architecture indépendante validés.
-- [x] Direction Terminal Premium enrichie de Creative Terminal ; huit maquettes
-  finales EN/FR, desktop/mobile, clair/sombre, confidentialité et états approuvés.
+- [x] Direction Terminal Premium enrichie de Creative Terminal.
+- [x] Huit maquettes finales EN/FR, desktop/mobile, clair/sombre.
+- [x] Références de confidentialité et états d'interaction approuvés.
 
-## P6.5.3 — Fondations (ouverte)
+## P6.5.3 — Fondations
 
-- [x] Dépôt public MIT, starter Nuxt 4, verrou npm, Node local et aperçu SSG.
-- [ ] Intégrer le socle documentaire et vérifier les liens de référence.
-- [ ] Définir quatre routes statiques, gabarit commun et repli 404.
-- [ ] Vérifier `noScripts` sur la version verrouillée ; mesurer les ressources
-  réellement chargées et documenter les replis avant intégration graphique.
-- [ ] Mettre en place catalogues TypeScript, contrôle de parité et registre de
-  distribution partagé (version et liens exacts RC2, sans API navigateur).
-- [ ] Créer cascade CSS, tokens, typographie et primitives accessibles selon
-  la charte ; contrôler thème système, choix explicite, stockage inaccessible.
-- [ ] Inventorier et copier les ressources nécessaires, avec SHA source.
-- [ ] Définir outillage minimal de typage, tests navigateur et CI web indépendante.
-- [ ] Examiner les avertissements et dépendances vulnérables sans correction forcée.
-- [ ] Qualifier génération, accès directs, typage, replis et budget du socle ;
-  obtenir approbation avant P6.5.4.
+### P6.5.3a — Initialisation
+
+- [x] Dépôt public MIT indépendant.
+- [x] Starter Nuxt 4 et lockfile npm.
+- [x] Node et npm isolés au projet.
+- [x] Génération statique et aperçu local.
+- [x] Socle documentaire et skill dédiée.
+- [x] CI web initiale indépendante.
+
+### P6.5.3b — JavaScript minimal
+
+- [x] Désactiver l'hydratation cliente.
+- [x] Désactiver la navigation spéculative.
+- [x] Vérifier l'exécution des scripts natifs.
+- [x] Vérifier l'absence de runtime Nuxt chargé.
+
+### P6.5.3c — Architecture CSS
+
+- [x] Cascade CSS en couches.
+- [x] Design tokens conformes à la charte.
+- [x] Typographie système.
+- [x] Primitives de mise en page.
+- [x] États de focus et lien d'évitement.
+
+### P6.5.3d — Thèmes
+
+- [x] Thème système par défaut.
+- [x] Choix explicite clair et sombre.
+- [x] Persistance et suppression de la préférence.
+- [x] Synchronisation entre onglets.
+- [x] Repli sans stockage local.
+- [x] Repli sans JavaScript.
+
+### P6.5.3e — Internationalisation et SEO
+
+- [x] Quatre routes statiques.
+- [x] Catalogues TypeScript EN/FR.
+- [x] Navigation linguistique native.
+- [x] Gabarit commun.
+- [x] Canonical et hreflang.
+- [x] Métadonnées localisées de fondation.
+
+### P6.5.3f — Composants et ressources
+
+- [x] Logo adaptatif et favicon officiel.
+- [x] Header et footer partagés.
+- [x] Boutons, badges et blocs de commandes.
+- [x] Import des captures et démonstrations officielles.
+- [x] Registre de distribution RC2.
+- [x] Vérification responsive des primitives.
+
+### P6.5.3g — Qualification
+
+- [x] G1 — TypeScript et vue-tsc.
+- [x] G2 — Tests unitaires natifs Node.
+- [x] G3 — Tests statiques HTML, SEO et ressources.
+- [x] G4 — Tests Playwright sur trois moteurs.
+- [x] G5 — Tests axe-core.
+- [x] G6 — Audit de sécurité avec réserves documentées.
+- [x] G7.1 — Scripts npm de qualification.
+- [x] G7.2 — Configuration de la CI complète.
+- [x] G7.3 — Documentation des tests dans le README.
+- [x] G7.4 — Documentation des risques résiduels.
+- [x] G7.5 — Actualisation de PROJECT_STATE et TODO.
+- [x] G7.6 — Recette locale complète.
+- [x] G8.1 — Commits de qualification.
+- [ ] G8.2 — Push et qualification CI de la branche.
+- [ ] G8.3 — Fusion fast-forward dans dev et qualification CI.
+- [ ] G8.4 — Nettoyage de la branche de travail.
+- [ ] Approbation du mainteneur avant P6.5.4.
 
 ## P6.5.4 — Intégration de la vitrine bilingue
 
-- [ ] Intégrer fidèlement les maquettes, les textes EN/FR et les quatre routes.
-- [ ] Présenter les 446 exercices, 13 chapitres, trois niveaux et cinq canaux RC2.
-- [ ] Reprendre les trois démonstrations, alternatives, activation volontaire,
-  origines du nom, crédit auteur, FAQ et accès documentation.
-- [ ] Vérifier métadonnées, canonical, hreflang, sitemap, robots, favicon, social.
-- [ ] Finaliser le contenu de confidentialité selon les traitements constatés.
+### Structure et direction artistique
+
+- [ ] Intégrer fidèlement les maquettes Penpot approuvées.
+- [ ] Finaliser le header, la navigation et le footer.
+- [ ] Intégrer le hero et les appels à l'action.
+- [ ] Respecter la hiérarchie visuelle Terminal Premium.
+- [ ] Préserver les accents graphiques Creative Terminal.
+- [ ] Finaliser les états interactifs et le repli 404.
+- [ ] Garantir la cohérence des thèmes clair et sombre.
+- [ ] Vérifier la lisibilité et le responsive.
+
+### Contenus EN/FR
+
+- [ ] Présenter la méthode d'apprentissage.
+- [ ] Présenter les 446 exercices, 13 chapitres et trois niveaux.
+- [ ] Intégrer les groupes du curriculum.
+- [ ] Présenter les plateformes compatibles.
+- [ ] Présenter les cinq canaux d'installation RC2.
+- [ ] Intégrer les trois démonstrations avec poids visuel équivalent.
+- [ ] Prévoir les alternatives textuelles et l'activation volontaire.
+- [ ] Intégrer la FAQ.
+- [ ] Présenter les garanties de confidentialité du logiciel.
+- [ ] Intégrer l'origine du nom Clisati.
+- [ ] Intégrer les accès à la documentation et à GitHub.
+- [ ] Intégrer le crédit auteur et les liens vers beabot.fr.
+
+### SEO et confidentialité
+
+- [ ] Finaliser les métadonnées des quatre routes.
+- [ ] Ajouter les métadonnées sociales.
+- [ ] Générer sitemap et robots.txt.
+- [ ] Vérifier canonical et hreflang.
+- [ ] Finaliser les politiques de confidentialité EN/FR.
+- [ ] Confirmer l'identité de l'éditeur et le canal de contact.
+
+### Qualification continue
+
+- [ ] Étendre les tests unitaires aux nouveaux contenus.
+- [ ] Adapter les tests statiques aux pages définitives.
+- [ ] Tester les démonstrations et leurs replis.
+- [ ] Préserver le fonctionnement sans JavaScript.
+- [ ] Vérifier les budgets à chaque étape significative.
+- [ ] Maintenir la CI verte.
 
 ## P6.5.5 — Audits et remédiations
 
-- [ ] Recette complète selon SPEC_WEBSITE : navigation, parité, installation,
-  WCAG 2.2 AA, clavier, lecteurs d'écran, navigateurs, zoom et budgets réseau.
-- [ ] Qualifier la chaîne npm et les risques résiduels ; consigner les décisions.
-- [ ] Évaluer GoatCounter (facultatif, désactivé), confidentialité et éventuelle
-  exception aux budgets ; aucune activation implicite.
-- [ ] Documenter preuves, versions, limites ; acceptation par le mainteneur.
+- [ ] Recette complète selon SPEC_WEBSITE.
+- [ ] Vérifier la fidélité aux maquettes et la parité EN/FR.
+- [ ] Vérifier les liens et commandes d'installation.
+- [ ] Vérifier les références documentaires et la provenance des médias.
+- [ ] Qualifier WCAG 2.2 AA, clavier et lecteurs d'écran.
+- [ ] Vérifier les résultats axe-core incomplets.
+- [ ] Vérifier zoom 400 %, texte 200 %, contraste et mouvement réduit.
+- [ ] Qualifier Safari, Firefox et Chromium.
+- [ ] Mesurer les budgets réseau et les transferts compressés.
+- [ ] Mesurer les Core Web Vitals.
+- [ ] Effectuer les audits Lighthouse et EcoIndex.
+- [ ] Examiner la chaîne npm et les scripts d'installation.
+- [ ] Réévaluer les vulnérabilités et arbitrer les risques résiduels.
+- [ ] Vérifier les fichiers publiables et préparer les en-têtes de sécurité.
+- [ ] Évaluer GoatCounter, facultatif et désactivé par défaut.
+- [ ] Vérifier les exigences CNIL/RGPD avant toute activation.
+- [ ] Soumettre toute exception aux budgets à approbation.
+- [ ] Documenter les preuves, versions et limites.
+- [ ] Obtenir l'acceptation du mainteneur.
 
 ## P6.5.6 — Publication (non autorisée à ce stade)
 
-- [ ] Préparer configuration Netlify statique et vérifier quotas et paramètres.
-- [ ] Autorisation explicite, SHA qualifié, publication depuis `main`.
-- [ ] Confirmer que la migration mail est achevée ; ajouter uniquement le
-  sous-domaine nécessaire au projet distinct, sans modifier DNS existants.
-- [ ] Recette HTTPS publique, langues, médias, liens et indexabilité ; configurer
-  Search Console si retenue, renseigner Website dans `benabot/clisati`.
-- [ ] Reporter état et preuves dans le dépôt logiciel via un lot documentaire distinct.
+- [ ] Préparer la configuration Netlify statique.
+- [ ] Vérifier les quotas et paramètres Netlify.
+- [ ] Obtenir l'autorisation explicite de publication.
+- [ ] Qualifier le SHA destiné à main.
+- [ ] Confirmer que la migration mail est achevée.
+- [ ] Ajouter uniquement le sous-domaine nécessaire au projet distinct.
+- [ ] Préserver les NS et tous les enregistrements DNS existants.
+- [ ] Vérifier HTTPS et les en-têtes HTTP effectifs.
+- [ ] Effectuer la recette publique des langues, médias et liens.
+- [ ] Vérifier l'indexabilité.
+- [ ] Configurer Search Console si retenue.
+- [ ] Renseigner Website dans benabot/clisati.
+- [ ] Reporter l'état et les preuves dans le dépôt logiciel
+      via un lot documentaire distinct.
 
 [Périmètre, critères et budgets](docs/SPEC_WEBSITE.md)

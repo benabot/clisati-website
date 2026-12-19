@@ -1,50 +1,262 @@
 # Clisati Website — État du projet
 
-Dernière mise à jour : 18 décembre 2026.
+Dernière mise à jour : 19 décembre 2026.
 
-## Point de départ vérifié par le mainteneur
+## État général
 
-- P6.5.1 et P6.5.2 approuvées dans le dépôt logiciel (`f310206`). Séparation
-  documentaire intégrée au SHA `254645e4ee5a52ce0cee24721523267d3570a13b`.
-- Nouveau dépôt public MIT `benabot/clisati-website`, `main` et `dev` à
-  `5280e0a` (`chore: initialize Clisati website with Nuxt 4`).
-- Branche documentaire `docs/p653-website-foundations` créée ; ce lot prépare
-  les références et consignes de travail, pas l'intégration graphique.
-- Node 24.24.0, npm 11.21.3, `.node-version` locale et moteur `^24.15.0`.
-  Le défaut fnm reste 22.21.1. Le package privé npm a sa propre version 0.1.0.
-- Nuxt 4.7.1, Vue 3.5.48, Nitro 2.14.0, Vite 8.4.4 observés pendant la génération.
-  Vue Router déclaré `^5.5.3`. Lockfile présent.
-- Configuration : SSR, TypeScript strict, base `/`, devtools et télémétrie Nuxt
-  désactivés dans la configuration. Starter minimal ; aucun module ajouté.
-- `npm ci` terminé ; `npm run generate` réussi sous Node 24 (2,04 s, quatre
-  sorties prérendues dont `/`, `/200.html`, `/404.html`). Aperçu statique local
-  validé par le mainteneur avec `npm run preview` (serveur Python sur 127.0.0.1:4173).
-  Le précédent `nuxt preview` cherchait un serveur absent après génération.
-- Bundle client annoncé : 206,40 kB (76,38 kB gzip). Ce chiffre n'est pas une
-  mesure réseau du site final et ne démontre pas le respect des budgets.
+- P6.5.1 — Cahier des charges : validé.
+- P6.5.2 — Maquettes Penpot : validées.
+- P6.5.3 — Fondations techniques : réalisées, qualification CI en attente.
+- P6.5.4 — Intégration de la vitrine bilingue : prochaine phase.
+- P6.5.5 — Audits et remédiations : à venir.
+- P6.5.6 — Publication Netlify : non autorisée à ce stade.
 
-## Réserves techniques connues
+## Dépôts et références
 
-- Audit npm signalé : 10 vulnérabilités agrégées (9 modérées, 1 élevée).
-  Chaînes identifiées : `readdir-glob@3.0.0` → `minimatch@10.2.6` via
-  `archiver@8.0.0` ; `@mapbox/node-pre-gyp@2.0.3` → `tar@7.5.24` via
-  `@vercel/nft`. La simulation `npm audit fix --dry-run --ignore-scripts`
-  propose notamment un changement de version Nuxt par `--force`.
-  Aucun downgrade, override ni correction forcée appliqués. Requalifier les
-  dépendances et la chaîne de build avant publication (voir SECURITY).
-- Avertissement de configuration npm utilisateur `python` hors périmètre ;
-  avertissements d'install scripts (esbuild, fsevents optionnel selon installation)
-  et de dépréciation `css.devSourcemap` à examiner si pertinents. Aucune
-  approbation automatique des scripts ni modification globale.
-- Le typage autonome, les quatre routes cibles, les catalogues, le design
-  system, les tests et la stratégie `noScripts` restent à réaliser.
+- Logiciel Go : `benabot/clisati`.
+- Site officiel : `benabot/clisati-website`, dépôt public sous licence MIT.
+- Répertoire local du site : `~/Sites/clisati-website`.
+- Séparation documentaire intégrée au dépôt logiciel au SHA
+  `254645e4ee5a52ce0cee24721523267d3570a13b`.
+- Branche de production : `main`.
+- Branche de développement : `dev`.
+- Branche de travail : `feat/p653-website-foundations`.
+- Fusion fast-forward uniquement, après qualification CI.
+- Aucun déploiement ni changement DNS effectué.
 
-## À venir
+## Environnement technique
 
-P6.5.3 technique → P6.5.4 contenus EN/FR → P6.5.5 recette → P6.5.6 Netlify.
-Aucun déploiement, DNS, mesure d'audience ou conformité finale attestés.
+| Composant | Version |
+| --- | --- |
+| Node.js | 24.24.0 |
+| npm | 11.21.3 |
+| Nuxt | 4.7.1 |
+| Vue | 3.5.48 |
+| Nitro | 2.14.0 |
+| Vite | 8.4.4 |
+| TypeScript | 6.0.3 |
+| vue-tsc | 3.4.3 |
+| Playwright | 1.66.1 |
+| @axe-core/playwright | 4.14.1 |
+
+Les versions transitives sont déterminées par le lockfile.
+
+Node est isolé au projet par `.node-version`. La version fnm par défaut
+du mainteneur reste 22.21.1. Aucune modification globale de npm n'est requise.
+
+## P6.5.3 — Fondations techniques
+
+### Initialisation et architecture
+
+- Nuxt 4 avec SSR et génération statique.
+- TypeScript strict.
+- Base URL `/`.
+- Devtools et télémétrie Nuxt désactivés.
+- Génération dans `.output/public`.
+- Aperçu statique local avec Python sur `127.0.0.1:4173`.
+- Aucun serveur Node.js requis pour servir le site publié.
+- CI indépendante du dépôt logiciel.
+
+### JavaScript et amélioration progressive
+
+- Hydratation cliente désactivée avec `noScripts`.
+- Navigation spéculative désactivée.
+- Aucun runtime Nuxt chargé par les pages de fondation.
+- Navigation et contenu fonctionnels sans JavaScript.
+- Deux scripts natifs dédiés à la gestion des thèmes.
+- Aucun téléchargement initial de GIF ou de police.
+- Aucune requête tierce initiale détectée.
+
+### Architecture CSS
+
+Cascade organisée en six couches :
+
+1. reset ;
+2. tokens ;
+3. base ;
+4. compositions ;
+5. components ;
+6. utilities.
+
+Les tokens reprennent la charte graphique approuvée.
+
+- Polices système sans-serif et monospace.
+- Propriétés logiques et dimensions fluides.
+- Primitives de mise en page responsive.
+- États de focus visibles.
+- Contrôles natifs et cibles interactives adaptées.
+
+### Thèmes
+
+- Système par défaut.
+- Choix explicite clair ou sombre.
+- Persistance locale du choix explicite uniquement.
+- Suppression de la préférence au retour au mode système.
+- Synchronisation entre onglets.
+- Repli fonctionnel si le stockage local est indisponible.
+- Thème système fonctionnel sans JavaScript.
+
+### Internationalisation et SEO
+
+Quatre routes statiques :
+
+| Page | Route |
+| --- | --- |
+| Accueil EN | `/` |
+| Accueil FR | `/fr/` |
+| Confidentialité EN | `/privacy/` |
+| Confidentialité FR | `/fr/confidentialite/` |
+
+- Catalogues TypeScript EN/FR avec contrôle de parité.
+- Navigation linguistique native.
+- Gabarit commun.
+- Attribut `lang` localisé.
+- Titres et descriptions propres aux pages.
+- Canonical et hreflang réciproques, avec x-default anglais.
+- Métadonnées Open Graph de fondation.
+- Favicon officiel.
+
+Les contenus restent provisoires. Sitemap, robots et métadonnées sociales
+complètes seront finalisés en P6.5.4.
+
+### Composants et ressources
+
+Composants partagés :
+
+- AppLogo
+- SiteHeader
+- SiteFooter
+- LanguageSelector
+- ThemeSelector
+- AppButton
+- AppBadge
+- CommandBlock
+
+Ressources officielles importées depuis le dépôt logiciel :
+
+- variantes du logo ;
+- favicon ;
+- visuel social ;
+- sept captures d'écran ;
+- trois démonstrations GIF.
+
+Le registre TypeScript de distribution centralise la version
+`v1.0.0-rc.2`, les commandes d'installation et les noms exacts
+des ressources publiées sur GitHub.
+
+Aucun appel à l'API GitHub depuis le navigateur.
+
+## Qualification automatisée
+
+Résultats cumulés des suites locales au 19 décembre 2026 :
+
+| Suite | Tests réussis |
+| --- | ---: |
+| Distribution | 12 |
+| Internationalisation | 10 |
+| Structure HTML | 26 |
+| SEO | 34 |
+| Ressources statiques | 17 |
+| Navigation | 24 |
+| Thèmes | 42 |
+| Responsive | 18 |
+| Amélioration progressive | 21 |
+| Réseau et écoconception | 12 |
+| Accessibilité axe-core | 48 |
+| **Total** | **264** |
+
+TypeScript et génération statique validés.
+
+Les tests navigateur couvrent Chromium, Firefox et WebKit.
+Les tests responsive couvrent les largeurs 320, 390 et 1280 px.
+
+Aucune violation axe-core détectée dans les scénarios exécutés.
+Ce résultat ne constitue pas une certification WCAG 2.2 AA.
+
+### Commandes de qualification
+
+```bash
+npm test
+npm run test:all
+```
+
+La première commande exécute le typage, les tests unitaires,
+la génération et les tests statiques.
+
+La seconde ajoute les tests fonctionnels Playwright et axe-core.
+
+### Intégration continue
+
+Le workflow Website CI comprend deux jobs :
+
+- TypeScript, unit and static checks ;
+- Browser and accessibility tests.
+
+La qualification du nouveau workflow sous Linux reste à effectuer
+sur GitHub Actions avant fusion dans `dev`.
+
+## Réserves techniques
+
+### Sécurité
+
+Audit npm du 19 décembre 2026 :
+
+- 9 vulnérabilités modérées ;
+- 1 vulnérabilité élevée ;
+- aucune nouvelle vulnérabilité signalée après ajout des outils de test.
+
+Les deux chaînes transitives concernent `minimatch@10.2.6`
+et `tar@7.5.24`.
+
+Aucun downgrade, override non qualifié ni correction forcée appliqués.
+Nouvel audit et arbitrage de sécurité requis avant publication.
+
+Voir [SECURITY.md](docs/SECURITY.md).
+
+### Avertissements de l'outillage
+
+- Configuration npm utilisateur `python` hors périmètre.
+- Avertissements concernant les scripts d'installation esbuild et fsevents.
+- Dépréciation `css.devSourcemap` pendant la génération.
+- Réinitialisations ponctuelles de connexions du serveur Python pendant
+  les tests WebKit, sans échec des suites concernées.
+
+### Qualification restant à effectuer
+
+- Fidélité graphique aux maquettes Penpot.
+- Vérification manuelle WCAG 2.2 AA, lecteurs d'écran et zoom.
+- Examen des éventuels résultats axe-core nécessitant une vérification humaine.
+- Qualification du repli 404 et des états d'interaction définitifs.
+- Mesures réelles de transfert compressé et Core Web Vitals.
+- EcoIndex et audits du site complet.
+- Vérification des en-têtes HTTP et de la CSP.
+- Traçabilité complète des ressources et liens documentaires.
+
+Les budgets statiques gzip et les requêtes observées localement
+ne constituent pas des mesures de production Netlify.
+
+## Prochaine phase
+
+P6.5.4 — Intégration des maquettes Penpot et des contenus bilingues.
+
+La direction artistique approuvée reste Terminal Premium enrichie
+de Creative Terminal.
+
+Les fondations techniques et les budgets doivent être préservés.
+Les tests existants seront étendus au contenu et aux interactions définitifs.
+
+## Publication et confidentialité
+
+- GoatCounter désactivé.
+- Aucun compte, backend, profilage ou télémétrie logicielle.
+- Aucun déploiement Netlify effectué.
+- Aucun changement DNS effectué.
+- Domaine cible : `clisati.beabot.fr`.
+- Publication soumise à autorisation explicite.
+- Migration mail indépendante du projet website.
+
 P6.6 (release stable Go) et P7 (article technique original sur beabot.fr)
 restent pilotés dans le dépôt logiciel.
 
 [Backlog](TODO.md) · [Cahier des charges](docs/SPEC_WEBSITE.md) ·
-[Décisions](docs/DECISIONS.md)
+[Décisions](docs/DECISIONS.md) · [Sécurité](docs/SECURITY.md)
