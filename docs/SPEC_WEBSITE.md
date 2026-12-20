@@ -52,8 +52,8 @@ sur un petit écran où les caractères de la capture se lisent difficilement.
 | `#about` | Expliquer l’origine du nom et identifier le projet open source de Benoît Abot. | Texte bref en EN et FR. Lier le nom de l’auteur à `https://beabot.fr/`. |
 | Pied de page | Retrouver la version, la licence MIT, l’auteur, la politique de confidentialité et l’installation. | Liens HTML vers les ressources et la politique de la langue active. |
 
-Privilégier une rédaction idiomatique pour chaque langue. Conserver les
-slogans anglais de la marque, avec `lang="en"` dans la page française. Les
+Privilégier une rédaction idiomatique pour chaque langue. Traduire les
+deux slogans dans la page française selon la [décision web du 20 décembre](DECISIONS.md#finition-654). Les
 deux éditions couvrent les mêmes décisions d’installation, limites et gestes.
 Les libellés, textes alternatifs, états de contrôle et métadonnées suivent la
 langue de la page. Les médias signalent que l’interface filmée est en anglais.

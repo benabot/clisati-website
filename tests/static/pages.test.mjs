@@ -6,10 +6,10 @@ import { resolve } from 'node:path'
 const output = resolve('.output/public')
 
 const pages = [
-  { path: 'index.html', lang: 'en' },
-  { path: 'fr/index.html', lang: 'fr' },
-  { path: 'privacy/index.html', lang: 'en' },
-  { path: 'fr/confidentialite/index.html', lang: 'fr' },
+  { path: 'index.html', lang: 'en', home: true },
+  { path: 'fr/index.html', lang: 'fr', home: true },
+  { path: 'privacy/index.html', lang: 'en', home: false },
+  { path: 'fr/confidentialite/index.html', lang: 'fr', home: false },
 ]
 
 for (const page of pages) {
@@ -47,19 +47,30 @@ for (const page of pages) {
       ...html.matchAll(/<script\b[^>]*>/gi),
     ].map(match => match[0])
 
-    assert.equal(scripts.length, 2)
+    const expected = [
+      '/scripts/theme-init.js',
+      '/scripts/theme.js',
+    ]
 
-    assert.match(
-      scripts[0],
-      /\bsrc="\/scripts\/theme-init\.js"/,
+    if (page.home) {
+      expected.push('/scripts/demos.js')
+    }
+
+    const sources = scripts.map(
+      tag => tag.match(/\bsrc="([^"]+)"/)?.[1],
     )
 
-    assert.match(
-      scripts[1],
-      /\bsrc="\/scripts\/theme\.js"/,
+    assert.equal(scripts.length, expected.length)
+    assert.equal(sources[0], '/scripts/theme-init.js')
+
+    assert.deepEqual(
+      [...sources].sort(),
+      [...expected].sort(),
     )
 
-    assert.match(scripts[1], /\bdefer\b/)
+    for (const script of scripts.slice(1)) {
+      assert.match(script, /\bdefer\b/)
+    }
   })
 
   test(`${page.path}: no speculative navigation`, () => {
@@ -87,5 +98,12 @@ test('native theme scripts are available', () => {
 
   assert.ok(
     existsSync(resolve(output, 'scripts/theme.js')),
+  )
+})
+
+test('native demonstration script is available', () => {
+  assert.deepEqual(
+    readFileSync(resolve(output, 'scripts/demos.js')),
+    readFileSync('public/scripts/demos.js'),
   )
 })

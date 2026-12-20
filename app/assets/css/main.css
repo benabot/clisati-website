@@ -6,3 +6,4 @@
 @import url("./compositions.css") layer(compositions);
 @import url("./components.css") layer(components);
 @import url("./utilities.css") layer(utilities);
+@import url("./home.css") layer(components);

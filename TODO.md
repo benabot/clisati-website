@@ -82,29 +82,39 @@
 
 ## P6.5.4 — Intégration de la vitrine bilingue
 
+### Reprise P6.5.4b–g du 20 décembre 2026
+
+- [x] Finaliser le menu à trois liens, les slogans français, les filets, les fonds des commandes et le rythme vertical après recette.
+- [x] Comparer les rendus ciblés EN/FR sur ordinateur et mobile dans les deux thèmes.
+
+- [x] Consigner les résultats initiaux P6.5.4d dans [PROJECT_STATE](PROJECT_STATE.md).
+- [x] Comparer l’accueil EN sombre à 1 440 px aux PNG définitifs et relire le haut de page FR clair à 390 px.
+- [ ] Qualifier les autres formats et états, les commandes longues et le menu mobile à fort zoom.
+- [ ] Reprendre les captures et GIF lors de la recette graphique prévue, puis réévaluer les budgets.
+
 ### Structure et direction artistique
 
-- [ ] Intégrer fidèlement les maquettes Penpot approuvées.
+- [x] Intégrer les maquettes Penpot avec les arbitrages du mainteneur.
 - [X] Finaliser le header, la navigation et le footer.
 - [x] Intégrer le hero et les appels à l'action.
-- [ ] Respecter la hiérarchie visuelle Terminal Premium.
-- [ ] Préserver les accents graphiques Creative Terminal.
+- [x] Respecter la hiérarchie visuelle Terminal Premium.
+- [x] Préserver les accents graphiques Creative Terminal.
 - [ ] Finaliser les états interactifs et le repli 404.
 - [ ] Garantir la cohérence des thèmes clair et sombre.
 - [ ] Vérifier la lisibilité et le responsive.
 
 ### Contenus EN/FR
 
-- [ ] Présenter la méthode d'apprentissage.
-- [ ] Présenter les 446 exercices, 13 chapitres et trois niveaux.
-- [ ] Intégrer les groupes du curriculum.
-- [ ] Présenter les plateformes compatibles.
-- [ ] Présenter les cinq canaux d'installation RC2.
-- [ ] Intégrer les trois démonstrations avec poids visuel équivalent.
-- [ ] Prévoir les alternatives textuelles et l'activation volontaire.
-- [ ] Intégrer la FAQ.
-- [ ] Présenter les garanties de confidentialité du logiciel.
-- [ ] Intégrer l'origine du nom Clisati.
+- [x] Présenter la méthode d'apprentissage.
+- [x] Présenter les 446 exercices, 13 chapitres et trois niveaux.
+- [x] Intégrer les groupes du curriculum.
+- [x] Présenter les plateformes compatibles.
+- [x] Présenter les cinq canaux d'installation RC2.
+- [x] Intégrer les trois démonstrations avec poids visuel équivalent.
+- [x] Prévoir les alternatives textuelles et l'activation volontaire.
+- [x] Intégrer la FAQ.
+- [x] Présenter les garanties de confidentialité du logiciel.
+- [x] Intégrer l'origine du nom Clisati.
 - [x] Intégrer les accès à la documentation et à GitHub.
 - [x] Intégrer le crédit auteur et les liens vers beabot.fr.
 
@@ -121,7 +131,8 @@
 
 - [ ] Étendre les tests unitaires aux nouveaux contenus.
 - [ ] Adapter les tests statiques aux pages définitives.
-- [ ] Tester les démonstrations et leurs replis.
+- [x] Tester la lecture exclusive au clavier, le retour du focus et les liens sans JavaScript.
+- [ ] Vérifier les erreurs de chargement des GIF et le mouvement réduit.
 - [ ] Préserver le fonctionnement sans JavaScript.
 - [ ] Vérifier les budgets à chaque étape significative.
 - [ ] Maintenir la CI verte.

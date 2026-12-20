@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { distribution } from '~/data/distribution'
+import { distribution, references } from '~/data/distribution'
 import { dictionaries, routes } from '~/data/locales'
 import type { Locale } from '~/data/locales/types'
 
@@ -23,7 +23,7 @@ const t = dictionaries[props.locale]
       </li>
 
       <li>
-        <a :href="distribution.documentation">
+        <a :href="references.wiki[locale]">
           {{ t.navigation.documentation }}
         </a>
       </li>

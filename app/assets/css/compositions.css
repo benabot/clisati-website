@@ -13,10 +13,8 @@
 }
 /* Centered page container */
 .container {
-  inline-size: 100%;
-  max-inline-size: var(--content-max);
+  inline-size: min(var(--content-max), 100% - 2 * var(--gutter));
   margin-inline: auto;
-  padding-inline: var(--gutter);
 }
 
 /* Vertical composition */

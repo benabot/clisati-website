@@ -20,6 +20,8 @@ const t = dictionaries[props.locale]
     <div class="container site-header__inner">
       <AppLogo :href="routes.home[locale]" />
 
+      <SiteNavigation :locale="locale" />
+
       <div class="site-header__controls">
         <LanguageSelector
           :locale="locale"
@@ -33,8 +35,6 @@ const t = dictionaries[props.locale]
           :dark-label="t.theme.dark"
         />
       </div>
-
-      <SiteNavigation :locale="locale" />
     </div>
   </header>
 </template>

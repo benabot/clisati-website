@@ -6,8 +6,26 @@ export interface PageMetadata {
   title: string
   description: string
 }
-
+export interface DemoContent {
+  play: string
+  title: string
+  description: string
+  screenshotAlt: string
+  transcript: string
+}
 export interface Dictionary {
+  demos: {
+    heading: string
+    introduction: string
+    stop: string
+    openAnimation: string
+    transcriptLabel: string
+    items: {
+      exercise: DemoContent
+      shortcut: DemoContent
+      progress: DemoContent
+    }
+  }
   accessibility: {
     skipToContent: string
     languageSelector: string
@@ -23,6 +41,7 @@ export interface Dictionary {
   }
 
   navigation: {
+    curriculum: string
     home: string
     privacy: string
     install: string
@@ -38,22 +57,151 @@ export interface Dictionary {
   }
 
   home: PageMetadata & {
-    heading: string
     tagline: string
-
     hero: {
+      platforms: string
       description: string
       installAction: string
       demoAction: string
+      stats: string
+      benefits: string
       screenshotAlt: string
-      installationLabel: string
-      offline: string
-      openSource: string
-      noTelemetry: string
+      caption: string
+      credit: string
+      full: string
     }
   }
 
   privacy: PageMetadata & {
     heading: string
+  }
+  method: {
+    heading: string
+    intro: string
+    practice: {
+      title: string
+      text: string
+    }
+    explain: {
+      title: string
+      text: string
+    }
+    review: {
+      title: string
+      text: string
+    }
+    quiz: string
+    shortcut: string
+  }
+  curriculum: {
+    heading: string
+    intro: string
+    shell: {
+      title: string
+      count: string
+      text: string
+      link: string
+    }
+    keys: {
+      title: string
+      count: string
+      text: string
+      link: string
+    }
+    tools: {
+      title: string
+      count: string
+      text: string
+      link: string
+    }
+  }
+  compatibility: {
+    heading: string
+    intro: string
+    mac: string
+    linux: string
+    keys: string
+    link: string
+  }
+  local: {
+    heading: string
+    offline: {
+      title: string
+      text: string
+    }
+    progress: {
+      title: string
+      text: string
+    }
+    theme: {
+      title: string
+      text: string
+    }
+  }
+  install: {
+    goTitle: string
+    heading: string
+    intro: string
+    brew: string
+    archives: string
+    checksums: string
+    packages: string
+    apt: string
+    build: string
+    clone: string
+    verify: string
+    instructions: string
+    go: string
+    start: string
+    launch: string
+    release: string
+  }
+  faq: {
+    heading: string
+    help: string
+    items: {
+      network: {
+        title: string
+        text: string
+      }
+      account: {
+        title: string
+        text: string
+      }
+      go: {
+        title: string
+        text: string
+      }
+      tools: {
+        title: string
+        text: string
+      }
+      keys: {
+        title: string
+        text: string
+      }
+      storage: {
+        title: string
+        text: string
+      }
+    }
+  }
+  resources: {
+    heading: string
+    docs: string
+    english: string
+    french: string
+    project: string
+    follow: string
+    source: string
+    history: string
+    roadmap: string
+    community: string
+    help: string
+    issues: string
+    contribute: string
+    security: string
+    name: string
+    author: string
   }
 }

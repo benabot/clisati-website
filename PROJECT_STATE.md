@@ -1,6 +1,6 @@
 # Clisati Website — État du projet
 
-Dernière mise à jour : 19 décembre 2026.
+Dernière mise à jour : 20 décembre 2026.
 
 ## État général
 
@@ -289,13 +289,6 @@ Recette visuelle effectuée dans Safari :
 - Qualification manuelle à fort niveau de zoom.
 - Fidélité graphique globale à qualifier après intégration.
 
-<!--### Prochaine étape
-
-P6.5.4c — Hero et appels à l'action.
-
-Les fondations techniques, les budgets de ressources,
-l'accessibilité et l'absence d'hydratation doivent être préservés.-->
-
 ### P6.5.4c — Hero et appels à l'action
 
 Statut : validé.
@@ -326,7 +319,77 @@ Réserves non bloquantes :
 - Comparaison finale avec les maquettes Penpot.
 - Ajustement éventuel de la densité verticale sur mobile.
 
-Prochaine étape : P6.5.4d — Démonstrations interactives.
+### P6.5.4d — Démonstrations interactives
+
+Qualification antérieure à la reprise, communiquée par le mainteneur le
+20 décembre 2026 — **31 tests unitaires, 78 tests statiques et 12 tests
+navigateur réussis**. Ces résultats portent sur le lot initial. Les 12 tests
+navigateur de ressources ne qualifient pas les interactions de la page finale.
+
+### P6.5.4b à P6.5.4g — Reprise du 20 décembre 2026
+
+Accueil intégré en anglais et français, en attente de recette complète.
+Les réserves des étapes b et c ci-dessus décrivent les versions antérieures.
+
+- Comparaison directe avec les deux PNG de « 04 — Final mockups », identiques
+  aux entrées du ZIP. En-tête dans l’ordre logo, navigation, langue et thème.
+  Hero en deux colonnes, actions côte à côte sur ordinateur, légende et accès
+  au PNG. La commande Homebrew rejoint les autres canaux d’installation.
+- Trois démonstrations de même largeur avec durée, poids, descriptif, déroulé
+  et lien direct sans script. Un seul GIF actif. En mouvement réduit, le
+  script place le déroulé avant la lecture au chargement.
+- Méthode, exemple Ctrl+B, trois familles, compatibilité, données locales,
+  cinq canaux RC2, première séance, six questions, documentation, communauté,
+  origine du nom et crédit. Les ancres courtes et celles du cahier des charges
+  coexistent. Sources et médias détaillés dans [ARCHITECTURE](docs/ARCHITECTURE.md).
+
+**Validation locale.** Une exécution de `npm test` réussie sous Node 24.24.0
+et npm 11.21.3, typage, 31 tests unitaires, génération, 78 tests statiques.
+Comparaison visuelle dans Chromium du rendu complet EN sombre à 1 440 px
+avec la référence et inspection du premier écran FR clair à 390 px.
+Après ajustements CSS des actions, des titres, du menu mobile et de la FAQ,
+nouvelle génération réussie et relecture visuelle des deux premiers écrans.
+La suite npm n’a pas été répétée. Avertissements npm `python` et Nuxt
+`css.devSourcemap` inchangés.
+
+Deux parcours ciblés ajoutés dans `tests/e2e/home.spec.ts`, réussis chacun
+sur Chromium, Firefox et WebKit (6 résultats, distincts des 12 historiques).
+Le premier passage a révélé que le reset gardait visible l’affiche masquée.
+Après correction CSS et régénération, le parcours FR sans JavaScript a validé
+les ancres, le déroulé et les liens de téléchargement sur les trois moteurs.
+L’assertion du parcours clavier a été adaptée à l’URL absolue du GIF injecté,
+puis ce parcours seul a été rejoué avec succès sur les trois moteurs
+(lecture exclusive, affiches, fermeture et restitution du focus).
+
+**Écarts et limites.** Le menu principal reste dans le hero selon P6.5.4c,
+la réponse `pwd` est expliquée dans sa légende et illustrée dans la démo.
+La navigation conserve Documentation et GitHub, le thème utilise un sélecteur
+natif. Les déroulés, précisions de compilation, origine du nom et liens du
+pied de page allongent la page. Les polices système font varier les retours
+à la ligne. Le renouvellement des médias reste différé.
+
+Sur les deux aperçus locaux, 316 éléments DOM et quatre WebP totalisant
+93 304 octets au lieu de 267 939 pour les quatre PNG. Trois scripts natifs,
+aucun GIF, police externe, tiers ou runtime Vue observé au chargement.
+Ces observations ne qualifient ni les transferts Netlify ni le coût énergétique.
+Recette multi-navigateurs complète, clavier et lecteurs d’écran, zoom, audit
+des liens et des commandes, SEO, confidentialité et 404 restent à terminer.
+
+### P6.5.4b à P6.5.4g — Finitions du 20 décembre 2026
+
+Direction graphique et structure éditoriale approuvées par le mainteneur.
+Finitions intégrées selon la [décision web](docs/DECISIONS.md#finition-654).
+Les filets de la méthode, de l’installation et des sections étaient présents
+mais peu visibles. Leur contraste est renforcé. Les trois commandes ont
+désormais un fond distinct du panneau. Espacement après la confidentialité
+aligné sur celui des autres sections. Contenus enrichis et WebP conservés.
+
+Validation locale après finitions — `npm test` réussi (typage, 31 tests
+unitaires, génération et 78 tests statiques). Comparaison Chromium des pages
+complètes EN sombre et FR claire à 1 440 px et du haut de page EN clair à
+320 px et FR sombre à 390 px. Aucun débordement horizontal dans ces vues,
+314 éléments DOM par accueil. Contraste calculé des commandes de première
+séance en clair de 5,12:1. La qualification P6.5.5 reste à effectuer.
 
 ## Publication et confidentialité
 

@@ -2,23 +2,27 @@ import { test, expect } from '@playwright/test'
 import { budgets } from '../budgets.mjs'
 
 const pages = [
-  '/',
-  '/fr/',
-  '/privacy/',
-  '/fr/confidentialite/',
+  { path: '/', home: true },
+  { path: '/fr/', home: true },
+  { path: '/privacy/', home: false },
+  { path: '/fr/confidentialite/', home: false },
 ]
 
-const allowedScripts = [
-  '/scripts/theme-init.js',
-  '/scripts/theme.js',
-]
-
-for (const path of pages) {
+for (const { path, home } of pages) {
   test(`${path}: initial resource budgets`, async ({
     page,
     baseURL,
   }) => {
     const origin = new URL(baseURL!).origin
+
+    const allowedScripts = [
+      '/scripts/theme-init.js',
+      '/scripts/theme.js',
+    ]
+
+    if (home) {
+      allowedScripts.push('/scripts/demos.js')
+    }
 
     const requests: {
       url: string

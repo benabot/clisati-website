@@ -1,8 +1,7 @@
 <script setup lang="ts">
 import AppLogo from '~/components/ui/AppLogo.vue'
-import AppBadge from '~/components/ui/AppBadge.vue'
 
-import { distribution } from '~/data/distribution'
+import { distribution, references } from '~/data/distribution'
 import { dictionaries, routes } from '~/data/locales'
 import type { Locale } from '~/data/locales/types'
 
@@ -28,15 +27,13 @@ const asciiLogo = (asciiBrand.split(/\r?\n\r?\n/)[0] ?? '').trimEnd()
           :href="distribution.release.url"
         >
           {{ distribution.version }}
-        </a>
-
-        <AppBadge variant="accent">
+          ·
           {{
             distribution.prerelease
               ? t.footer.releaseCandidate
               : t.footer.stableRelease
           }}
-        </AppBadge>
+        </a>
       </div>
 
       <div class="site-footer__information">
@@ -54,7 +51,7 @@ const asciiLogo = (asciiBrand.split(/\r?\n\r?\n/)[0] ?? '').trimEnd()
             </li>
 
             <li>
-              <a :href="`${distribution.repository}/blob/main/LICENSE`">
+              <a :href="references.license">
                 {{ t.footer.license }}
               </a>
             </li>

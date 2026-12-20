@@ -33,3 +33,16 @@ La politique de CI web reste à établir indépendamment de celle de Go.
   applicables et acceptation des budgets de transfert, sans modifier la CLI.
 
 Ajouter les futures décisions datées ici, sans effacer leur historique.
+
+<a id="finition-654"></a>
+
+## 20 décembre 2026 — Finitions après recette du mainteneur
+
+Direction graphique et structure éditoriale approuvées. Le menu principal
+se limite à Installation, Documentation et GitHub dans la langue active.
+Les démos restent accessibles depuis le hero et le programme depuis la méthode.
+
+Sur l’accueil français, les slogans deviennent « Faites du terminal une seconde
+nature. » et « Apprenez le terminal par la pratique. ». Cette décision remplace
+la consigne initiale de conserver les slogans en anglais sur cette page.
+La charte logicielle et les captures restent intactes.

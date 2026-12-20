@@ -43,3 +43,26 @@ export type Distribution = typeof distribution
 export function releaseAssetUrl(filename: string): string {
   return `${distribution.release.baseUrl}/${filename}`
 }
+
+const snapshot = '254645e4ee5a52ce0cee24721523267d3570a13b'
+const files = `${distribution.repository}/blob/${snapshot}`
+
+export const references = {
+  wiki: {
+    en: `${distribution.documentation}/Home`,
+    fr: `${distribution.documentation}/Accueil`,
+  },
+  build: {
+    en: `${files}/README.md#build-from-source`,
+    fr: `${files}/README.fr.md#compilation-depuis-les-sources`,
+  },
+  contributing: {
+    en: `${files}/README.md#contributing`,
+    fr: `${files}/README.fr.md#contribution`,
+  },
+  compatibility: `${files}/docs/COMPATIBILITY.md`,
+  curriculum: `${files}/docs/CURRICULUM.md#bilan-par-chapitre`,
+  roadmap: `${files}/TODO.md#lancement-public-p3-p6`,
+  security: `${files}/SECURITY.md`,
+  license: `${files}/LICENSE`,
+} as const
