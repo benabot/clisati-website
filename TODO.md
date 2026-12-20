@@ -99,7 +99,7 @@
 - [x] Intégrer le hero et les appels à l'action.
 - [x] Respecter la hiérarchie visuelle Terminal Premium.
 - [x] Préserver les accents graphiques Creative Terminal.
-- [ ] Finaliser les états interactifs et le repli 404.
+- [ ] Qualifier les états interactifs et la réponse HTTP 404 sur l’hébergement.
 - [ ] Garantir la cohérence des thèmes clair et sombre.
 - [ ] Vérifier la lisibilité et le responsive.
 
@@ -118,13 +118,18 @@
 - [x] Intégrer les accès à la documentation et à GitHub.
 - [x] Intégrer le crédit auteur et les liens vers beabot.fr.
 
-### SEO et confidentialité
+### P6.5.4h–i — SEO et confidentialité
 
-- [ ] Finaliser les métadonnées des quatre routes.
-- [ ] Ajouter les métadonnées sociales.
-- [ ] Générer sitemap et robots.txt.
-- [ ] Vérifier canonical et hreflang.
-- [ ] Finaliser les politiques de confidentialité EN/FR.
+- [x] Consigner l’approbation visuelle et fonctionnelle de l’accueil P6.5.4b–g.
+- [x] Appliquer la signature Beabot dans les deux langues.
+- [x] Intégrer la 404 bilingue sans hydratation.
+- [ ] Confirmer les prestataires, durées, transferts et modalités d’exercice des droits avant publication.
+
+- [x] Finaliser les métadonnées des quatre routes.
+- [x] Ajouter les métadonnées sociales.
+- [x] Générer sitemap et robots.txt.
+- [x] Vérifier canonical et hreflang.
+- [x] Finaliser les politiques de confidentialité EN/FR.
 - [ ] Confirmer l'identité de l'éditeur et le canal de contact.
 
 ### Qualification continue

@@ -39,7 +39,7 @@ const asciiLogo = (asciiBrand.split(/\r?\n\r?\n/)[0] ?? '').trimEnd()
       <div class="site-footer__information">
         <p>
           {{ t.footer.author }}
-          <a href="https://beabot.fr/">Benoît Abot</a>
+          <a href="https://beabot.fr/">Beabot</a>
         </p>
 
         <nav :aria-label="t.accessibility.footerNavigation">

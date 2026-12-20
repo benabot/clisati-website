@@ -2,8 +2,7 @@
 
 ## État et cible
 
-Le site est généré statiquement. La cible inclut encore la 404 bilingue et
-la recette complète. Le
+Le site est généré statiquement. La recette complète reste à effectuer. Le
 [cahier des charges](SPEC_WEBSITE.md) reste normatif.
 
 | Responsabilité | Cible |
@@ -55,6 +54,19 @@ Les éléments `picture` conservent le repli PNG. Le budget images de 180 Kio
 suppose ici la sélection des WebP si les quatre visuels chargent d’emblée.
 Les fichiers des chapitres, du QCM et des préférences restent accessibles
 par lien. Toute mise à jour des captures demande de renouveler leurs dérivés.
+
+## Confidentialité et SEO — 20 décembre 2026
+
+Les deux pages de confidentialité utilisent PrivacyPolicy et le gabarit
+commun. Le fichier autonome `public/404.html` est exclu du prérendu Nitro
+pour éviter son remplacement par une page vide. Ses chemins absolus depuis
+la racine fonctionnent aussi sous une URL inconnue imbriquée. La feuille
+`404.css` reprend la palette et le script existant restaure le thème.
+
+`usePageSeo` produit les métadonnées des quatre routes. Les fichiers
+`public/robots.txt` et `public/sitemap.xml` sont copiés à la génération.
+Le sitemap recense uniquement les deux accueils selon le cahier des charges.
+Les politiques ont leurs propres canonical et alternates. La 404 est noindex.
 
 ## Déploiement envisagé
 

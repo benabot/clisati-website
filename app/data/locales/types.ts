@@ -14,6 +14,7 @@ export interface DemoContent {
   transcript: string
 }
 export interface Dictionary {
+  socialAlt: string
   demos: {
     heading: string
     introduction: string
@@ -73,6 +74,19 @@ export interface Dictionary {
   }
 
   privacy: PageMetadata & {
+    software: string
+    local: string
+    files: string
+    website: string
+    audience: string
+    theme: string
+    storage: string
+    remove: string
+    network: string
+    hosting: string
+    external: string
+    pending: string
+    notice: string
     heading: string
   }
   method: {

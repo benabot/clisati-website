@@ -11,6 +11,8 @@ import type {
 
 export function usePageSeo(locale: Locale, page: PageKey) {
   const metadata = dictionaries[locale][page]
+  const image = `${siteUrl}/images/social/clisati-social-dark.png`
+  const imageAlt = dictionaries[locale].socialAlt
   const pageRoutes = routes[page]
 
   const canonical = `${siteUrl}${pageRoutes[locale]}`
@@ -47,6 +49,16 @@ export function usePageSeo(locale: Locale, page: PageKey) {
     title: metadata.title,
     description: metadata.description,
 
+    ogImage: image,
+    ogImageAlt: imageAlt,
+    ogImageWidth: 1280,
+    ogImageHeight: 640,
+    ogImageType: 'image/png',
+    twitterCard: 'summary_large_image',
+    twitterImage: image,
+    twitterImageAlt: imageAlt,
+    twitterTitle: metadata.title,
+    twitterDescription: metadata.description,
     ogTitle: metadata.title,
     ogDescription: metadata.description,
     ogUrl: canonical,

@@ -1,0 +1,58 @@
+:root {
+  --surface: #fff;
+  --text: #20242c;
+  --link: #08788b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --surface: #15171e;
+    --text: #f1f5f9;
+    --link: #67e8f9;
+  }
+}
+
+:root[data-theme="dark"] {
+  --surface: #15171e;
+  --text: #f1f5f9;
+  --link: #67e8f9;
+}
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--text);
+  font: 1rem/1.5 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+main {
+  max-inline-size: 42rem;
+  margin-inline: auto;
+  padding: 2rem 1.25rem;
+}
+
+section {
+  border-block-start: 1px solid currentColor;
+  padding-block-end: 2rem;
+}
+
+span, a {
+  color: var(--link);
+}
+
+span {
+  font-family: monospace;
+}
+
+a {
+  display: inline-block;
+  padding-block: 0.65rem;
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
+
+a:focus-visible {
+  outline: 2px solid;
+  outline-offset: 3px;
+}

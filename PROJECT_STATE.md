@@ -391,6 +391,25 @@ complètes EN sombre et FR claire à 1 440 px et du haut de page EN clair à
 314 éléments DOM par accueil. Contraste calculé des commandes de première
 séance en clair de 5,12:1. La qualification P6.5.5 reste à effectuer.
 
+### P6.5.4h–i — 20 décembre 2026
+
+Le mainteneur a approuvé la recette visuelle et fonctionnelle de l’accueil
+P6.5.4b à P6.5.4g. Seul le libellé auteur visible y change pour Beabot.
+Politiques EN/FR intégrées, stockage du thème expliqué, GoatCounter inactif.
+404 bilingue statique, métadonnées des quatre pages, Open Graph, cartes X,
+visuel officiel 1280 × 640, robots et sitemap intégrés.
+
+Validation locale — `npm test` réussi, typage, génération, 31 tests unitaires
+et 81 statiques dont canonical, hreflang, partage social et repli 404.
+Rendus Chromium vérifiés sans débordement horizontal pour la politique EN
+sombre à 1 280 px, FR claire à 390 px et la 404 sombre sans JS à 320 px.
+Aucun chargement du PNG social ni requête tierce observé sur ces vues.
+
+Avant publication, confirmer l’éditeur et son contact, les prestataires,
+les durées de conservation, les transferts et l’exercice des droits.
+Tester le statut HTTP 404 sur URL inconnue et les aperçus sociaux hébergés.
+La recette exhaustive P6.5.5 reste ouverte.
+
 ## Publication et confidentialité
 
 - GoatCounter désactivé.

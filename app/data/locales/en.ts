@@ -1,6 +1,7 @@
 import type { Dictionary } from './types'
 
 export const en = {
+  socialAlt: 'Clisati logo and tagline “Make your terminal second nature.”',
   accessibility: {
     skipToContent: 'Skip to content',
     languageSelector: 'Language',
@@ -51,8 +52,20 @@ export const en = {
 
   privacy: {
     title: 'Privacy policy — Clisati',
-    description:
-      'Privacy information for Clisati and its website.',
+    description: 'Learn what Clisati saves on your device, how this site remembers your theme and when you connect to external services.',
+    software: 'Training in your terminal',
+    local: 'Clisati checks your answers without executing them. Lessons are built in. Once installed, the software works offline, requires no account and sends no telemetry.',
+    files: 'Your progress and preferences stay on your device in progress.json and preferences.json. This website does not read those files.',
+    website: 'Visiting this website',
+    audience: 'These static pages use no advertising or profiling. GoatCounter is disabled. The demo animations load only when you choose to play them.',
+    theme: 'Your theme preference',
+    storage: 'By default the site follows your system. Choosing Light or Dark saves light or dark in this browser’s local storage (localStorage) under the key',
+    remove: 'Choose System to remove the entry, or clear this site’s data in your browser. There is no automatic expiry. If storage is blocked, the choice applies only to the current page.',
+    network: 'Hosting and external links',
+    hosting: 'Netlify is the planned host. Serving a page requires the host to receive technical information such as your IP address and the requested URL.',
+    external: 'Downloads and online documentation require a connection. Following a link to GitHub or Beabot sends a request to that site, which applies its own privacy policy.',
+    pending: 'Details awaiting confirmation',
+    notice: 'Before publication, the publisher’s identity and contact details, service providers, log retention periods, possible international transfers and how to exercise your rights still need confirmation.',
     heading: 'Privacy policy',
   },
 

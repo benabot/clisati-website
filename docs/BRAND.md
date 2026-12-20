@@ -181,3 +181,11 @@ XDG_DATA_HOME="$brand_recipe_dir/data" "$brand_recipe_dir/bin/clisati"
 4. Quitter avec `q` et relancer avec
    `NO_COLOR=1 XDG_DATA_HOME="$brand_recipe_dir/data" "$brand_recipe_dir/bin/clisati"`.
    Vérifier le même alignement, puis la sortie `q` vers le shell.
+
+## Signature du site — 20 décembre 2026
+
+Décision du mainteneur pour les deux langues de la vitrine. Tous les liens
+vers [Beabot](https://beabot.fr/) portent le libellé visible « Beabot »,
+y compris dans la présentation du projet et le pied de page. Le nom civil
+reste conservé dans les mentions légales lorsqu’il est nécessaire.
+Cette signature ne confirme pas l’identité juridique de l’éditeur.

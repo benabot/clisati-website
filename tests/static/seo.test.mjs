@@ -140,3 +140,34 @@ test('all pages have distinct meta descriptions', () => {
   assert.ok(descriptions.every(Boolean))
   assert.equal(new Set(descriptions).size, pages.length)
 })
+
+test('all pages share the official social image and public author label', () => {
+  const image = '/images/social/clisati-social-dark.png'
+  const png = readFileSync(resolve(output, '.' + image))
+  assert.equal(png.readUInt32BE(16), 1280)
+  assert.equal(png.readUInt32BE(20), 640)
+  for (const { file } of pages) {
+    const html = readPage(file)
+    assert.ok(findTag(html, 'meta', { property: 'og:image', content: siteUrl + image }))
+    assert.ok(findTag(html, 'meta', { name: 'twitter:image', content: siteUrl + image }))
+    assert.ok(findTag(html, 'meta', { name: 'twitter:card', content: 'summary_large_image' }))
+    const links = [...html.matchAll(/<a [^>]*href="https:\/\/beabot\.fr\/"[^>]*>(.*?)<\/a>/g)]
+    assert.ok(links.length > 0)
+    for (const link of links) assert.equal(link[1].trim(), 'Beabot')
+  }
+})
+
+test('robots points to a sitemap limited to the two canonical homepages', () => {
+  assert.ok(readPage('robots.txt').includes(`Sitemap: ${siteUrl}/sitemap.xml`))
+  const urls = [...readPage('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)]
+  assert.deepEqual(urls.map(match => match[1]).sort(), [siteUrl + '/', siteUrl + '/fr/'])
+})
+
+test('static fallback keeps both home links without hydration', () => {
+  const html = readPage('404.html')
+  assert.ok(findTag(html, 'meta', { name: 'robots', content: 'noindex' }))
+  for (const locale of ['en', 'fr']) {
+    assert.ok(findTag(html, 'a', { href: pages[0][locale], hreflang: locale }))
+  }
+  assert.doesNotMatch(html, /<script[^>]*_nuxt/)
+})

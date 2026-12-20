@@ -1,6 +1,7 @@
 import type { Dictionary } from './types'
 
 export const fr = {
+  socialAlt: 'Logo Clisati et slogan en anglais « Make your terminal second nature. »',
   accessibility: {
     skipToContent: 'Aller au contenu',
     languageSelector: 'Langue',
@@ -51,7 +52,20 @@ export const fr = {
 
   privacy: {
     title: 'Politique de confidentialité — Clisati',
-    description: 'Informations sur la confidentialité de Clisati et de son site.',
+    description: 'Découvrez ce que Clisati conserve sur votre appareil, comment le site mémorise votre thème et quand vous contactez des services externes.',
+    software: 'L’entraînement dans le terminal',
+    local: 'Clisati vérifie vos réponses sans les exécuter. Les leçons sont intégrées. Après installation, le logiciel fonctionne hors ligne, sans compte ni télémétrie.',
+    files: 'Votre progression et vos préférences restent sur votre appareil dans les fichiers progress.json et preferences.json. Ce site ne lit pas ces fichiers.',
+    website: 'La consultation du site',
+    audience: 'Ces pages statiques ne diffusent aucune publicité et ne font aucun profilage. GoatCounter est désactivé. Les animations des démonstrations se chargent uniquement à votre demande.',
+    theme: 'Votre préférence de thème',
+    storage: 'Par défaut, le site suit votre système. Si vous choisissez Clair ou Sombre, le site enregistre la valeur light ou dark dans le stockage local du navigateur (localStorage) sous la clé',
+    remove: 'Revenez à Système pour supprimer cette entrée ou effacez les données du site dans votre navigateur. Aucune expiration automatique n’est prévue. Si le stockage est bloqué, le choix vaut seulement pour la page en cours.',
+    network: 'Hébergement et liens externes',
+    hosting: 'L’hébergement est prévu chez Netlify. Pour transmettre une page, l’hébergeur reçoit des informations techniques comme votre adresse IP et l’URL demandée.',
+    external: 'Les téléchargements et la documentation en ligne nécessitent une connexion. En suivant un lien vers GitHub ou Beabot, vous adressez une requête à ce site, qui applique sa propre politique de confidentialité.',
+    pending: 'Informations à confirmer',
+    notice: 'Avant publication, il reste à confirmer l’identité et les coordonnées de l’éditeur, les prestataires, la durée de conservation des journaux, les éventuels transferts internationaux et les modalités d’exercice de vos droits.',
     heading: 'Politique de confidentialité',
   },
 

@@ -49,7 +49,7 @@ sur un petit écran où les caractères de la capture se lisent difficilement.
 | `#installation` | Choisir le canal, vérifier le téléchargement et lancer une première séance. | Canaux visibles et accessibles par ancre. Commandes sélectionnables et libellées par plateforme. Liens vers les fichiers, les SHA-256 et la release exacte. |
 | `#faq` | Répondre aux questions sur le réseau, le compte, Go, les outils enseignés, le terminal compatible et l’emplacement de la progression. | Éléments natifs `details` et `summary`. Renvoyer vers le Wiki pour les procédures. |
 | `#documentation` et `#community` | Accéder au Wiki EN ou FR, à l’historique des versions, à la feuille de route et aux instructions de contribution. | Liens vers le dépôt, les Issues et le signalement de sécurité. Publier le lien Discussions après vérification de son ouverture publique. |
-| `#about` | Expliquer l’origine du nom et identifier le projet open source de Benoît Abot. | Texte bref en EN et FR. Lier le nom de l’auteur à `https://beabot.fr/`. |
+| `#about` | Expliquer l’origine du nom et identifier le projet open source de Benoît Abot. | Texte bref en EN et FR. Lier [Beabot](https://beabot.fr/) selon la [signature web](BRAND.md#signature-du-site--20-décembre-2026). |
 | Pied de page | Retrouver la version, la licence MIT, l’auteur, la politique de confidentialité et l’installation. | Liens HTML vers les ressources et la politique de la langue active. |
 
 Privilégier une rédaction idiomatique pour chaque langue. Traduire les

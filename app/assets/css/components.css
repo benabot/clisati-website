@@ -298,3 +298,30 @@
     margin-inline: auto;
   }
 }
+
+.policy h1,
+.policy section {
+  padding-block: clamp(2rem, 4vw, 3rem);
+}
+
+.policy section {
+  border-block-start: 1px solid var(--color-border);
+}
+
+.policy h2 {
+  font-size: clamp(1.5rem, 1rem + 1vw, 2rem);
+}
+
+.policy h3 {
+  margin-block-start: var(--space-6);
+  font-size: var(--font-size-xl);
+}
+
+.policy p {
+  margin-block-start: var(--space-4);
+  overflow-wrap: anywhere;
+}
+
+.policy code {
+  color: var(--color-link);
+}

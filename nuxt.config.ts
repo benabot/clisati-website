@@ -39,6 +39,8 @@ export default defineNuxtConfig({
   },
   nitro: {
     prerender: {
+      // Keep the bilingual static fallback from public/ without an empty SPA shell.
+      ignore: ['/404.html'],
       routes: [
         '/',
         '/fr/',

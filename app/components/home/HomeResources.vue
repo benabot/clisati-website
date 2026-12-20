@@ -42,7 +42,7 @@ const { faq, resources, navigation } = dictionaries[props.locale]
       </div>
     </div>
     <p id="about">
-      {{ resources.name }} {{ resources.author }} <a href="https://beabot.fr/">Benoît Abot</a>.
+      {{ resources.name }} {{ resources.author }} <a href="https://beabot.fr/">Beabot</a>.
     </p>
   </section>
 </template>
