@@ -25,8 +25,8 @@ la conception ni modifier les décisions validées sans accord.
   fichiers parents, les dotfiles, ni les réglages npm globaux.
 - Préférer HTML sémantique, CSS natif, propriétés logiques, composants simples,
   catalogues EN/FR typés, polices système et interactions progressives.
-- Vérifier le HTML réellement généré ; expérimenter `noScripts` avant de le
-  retenir. Conserver les liens et contenus essentiels sans JavaScript.
+- Vérifier le HTML réellement généré ; conserver `noScripts`, retenu en P6.5.3.
+  Conserver les liens et contenus essentiels sans JavaScript.
 - Respecter les budgets et critères du cahier des charges. Aucun GIF avant
   activation, aucun runtime ou module ajouté par anticipation.
 - Copier seulement les médias autorisés, documenter provenance et SHA, ne pas
@@ -43,7 +43,7 @@ la conception ni modifier les décisions validées sans accord.
 - Le mainteneur seul indexe, commit, push, intègre, supprime les branches et
   autorise les publications. Ne pas modifier les protections, forcer un push,
   réécrire l'historique, stasher ou effacer des changements existants.
-- Qualifier le SHA exact avant intégration ; CI web indépendante, à définir.
+- Qualifier le SHA exact avant intégration ; CI web indépendante déjà en place.
 - Ne pas lire de secrets, ni modifier les DNS ou déployer sans autorisation.
 - GoatCounter reste désactivé ; aucune télémétrie du logiciel. Voir SECURITY.
 

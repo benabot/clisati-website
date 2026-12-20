@@ -7,8 +7,8 @@ Dernière mise à jour : 20 décembre 2026.
 - P6.5.1 — Cahier des charges : validé.
 - P6.5.2 — Maquettes Penpot : validées.
 - P6.5.3 — Fondations techniques : validées.
-- P6.5.4 — Intégration de la vitrine bilingue : recette locale terminée, clôture proposée.
-- P6.5.5 — Audits et remédiations : prochaine phase après intégration du lot.
+- P6.5.4 — Intégration de la vitrine bilingue : clôturée et intégrée dans `dev`.
+- P6.5.5 — Consolidation et qualification : phase ouverte.
 - P6.5.6 — Publication Netlify : non autorisée à ce stade.
 
 ## Dépôts et références
@@ -20,7 +20,7 @@ Dernière mise à jour : 20 décembre 2026.
   `254645e4ee5a52ce0cee24721523267d3570a13b`.
 - Branche de production : `main`.
 - Branche de développement : `dev`.
-- Branche de travail : `feat/p654-website-integration`.
+- Branche de travail : `feat/p655-website-qualification`.
 - Fusion fast-forward uniquement, après qualification CI.
 - Aucun déploiement ni changement DNS effectué.
 
@@ -116,8 +116,8 @@ Quatre routes statiques :
 - Métadonnées Open Graph de fondation.
 - Favicon officiel.
 
-Les contenus restent provisoires. Sitemap, robots et métadonnées sociales
-complètes seront finalisés en P6.5.4.
+Les contenus de fondation étaient provisoires ; les contenus et métadonnées
+intégrés en P6.5.4 sont décrits ci-dessous.
 
 ### Composants et ressources
 
@@ -247,7 +247,7 @@ Le suivi actuel figure dans la recette P6.5.4j ci-dessous et dans [TODO](TODO.md
 
 Direction artistique : Terminal Premium enrichie de Creative Terminal.
 
-Branche de travail : `feat/p654-website-integration`.
+Branche de travail historique : `feat/p654-website-integration`.
 
 ### P6.5.4b — Structure commune et navigation
 
@@ -281,7 +281,7 @@ Recette visuelle effectuée dans Safari :
 - Versions anglaise et française.
 - Thèmes clair et sombre.
 
-### Réserves non bloquantes
+### Réserves non bloquantes de cette étape (historiques)
 
 - Ordre des éléments du header différent de la maquette Penpot.
 - Densité verticale du header et du footer mobiles à réévaluer.
@@ -329,7 +329,7 @@ navigateur de ressources ne qualifient pas les interactions de la page finale.
 
 ### P6.5.4b à P6.5.4g — Reprise du 20 décembre 2026
 
-Accueil intégré en anglais et français, en attente de recette complète.
+À cette étape, l’accueil intégré en anglais et français attendait sa recette complète.
 Les réserves des étapes b et c ci-dessus décrivent les versions antérieures.
 
 - Comparaison directe avec les deux PNG de « 04 — Final mockups », identiques
@@ -480,7 +480,7 @@ de la FAQ sans JavaScript a également été rejoué dans Chromium.
 Aucune violation axe-core détectée dans les scénarios au repos.
 `git diff --check` réussi. Avertissements npm `python`, Nuxt
 `css.devSourcemap` et variables de couleur de l’outillage sans échec.
-La qualification CI du futur commit reste à effectuer.
+La qualification CI et l’intégration ultérieures sont consignées ci-dessous.
 
 **Sondage réseau local**
 
@@ -509,9 +509,8 @@ la campagne de transferts compressés ni une mesure d’empreinte carbone.
 
 **Verdict et réserves**
 
-Recette d’intégration réussie, clôture locale de P6.5.4 proposée. Aucune
-anomalie bloquante connue pour ouvrir P6.5.5. Le mainteneur doit encore
-commiter et qualifier le SHA exact avant intégration.
+Recette d’intégration réussie. Aucune anomalie bloquante connue pour
+ouvrir P6.5.5 ; voir la clôture ci-dessous.
 
 - Le menu de Clisati reste la capture d’ouverture selon l’accueil
   approuvé. La correction de `pwd` est expliquée dans la légende et
@@ -527,6 +526,16 @@ commiter et qualifier le SHA exact avant intégration.
   et les prestataires sans inventer de données. Le statut HTTP 404 sur
   URL inconnue, la compression, les en-têtes et les aperçus sociaux sur
   l’hébergeur restent à qualifier. GoatCounter reste inactif.
+
+### Clôture P6.5.4 — confirmée par le mainteneur
+
+- Commit qualifié : `6bf5e3d` ; 292/292 tests locaux réussis.
+- Website CI #5 : branche de travail, succès en 3 min 19 s.
+- Website CI #6 : `dev`, succès en 3 min 36 s.
+- Intégration fast-forward réussie. `dev` et la nouvelle branche
+  `feat/p655-website-qualification` pointent localement sur ce commit.
+- L’ancienne branche `feat/p654-website-integration` est absente des
+  branches locales ; sa suppression distante n’a pas été vérifiée.
 
 ## Publication et confidentialité
 

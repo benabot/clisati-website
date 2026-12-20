@@ -22,12 +22,11 @@ configuration globale Node ni de la chaîne de distribution Go n'est requis.
 
 Organisation de travail : branches atomiques depuis `dev`, intégration
 fast-forward sans PR obligatoire, publication explicite depuis `main`.
-La politique de CI web reste à établir indépendamment de celle de Go.
+À cette date, la politique de CI web restait à établir indépendamment de celle de Go.
 
 ## Arbitrages à venir (non actés)
 
-- Valider ou écarter `noScripts` sur la sortie Nuxt réelle ; comparer les coûts.
-- Fixer les scripts de recette et la configuration CI/Netlify minimale.
+- Maintenir les scripts de recette et la CI web ; définir la configuration Netlify minimale.
 - Qualifier les vulnérabilités des dépendances de build et leur remédiation.
 - Décider de l'activation éventuelle de GoatCounter après les vérifications
   applicables et acceptation des budgets de transfert, sans modifier la CLI.
@@ -56,9 +55,27 @@ d’installation et le thème de la page 404.
 La conservation de l’ancre utilise le script de préférences existant
 pour éviter une requête supplémentaire.
 
-Le périmètre intégré est prêt pour la qualification P6.5.5 après
-intégration par le mainteneur. Les résultats actuels et les réserves sont
+Le périmètre intégré est prêt pour la qualification P6.5.5 ; son intégration
+ultérieure est consignée dans PROJECT_STATE. Les résultats et les réserves sont
 consignés dans [PROJECT_STATE](../PROJECT_STATE.md#recette-p654j).
 Le renouvellement des médias reste différé. Les informations juridiques
 et les vérifications sur l’hébergement restent des prérequis à la
 publication. GoatCounter reste désactivé.
+
+## 20 décembre 2026 — Orientation éditoriale et responsabilités
+
+Publier rapidement la landing page actuelle après qualification et autorisation,
+puis développer progressivement une ressource pédagogique de référence sur
+l’apprentissage du terminal. Le backlog post-publication du site ne préjuge
+pas de la numérotation des évolutions et exclut la génération massive de pages
+d’exercices. Voir [TODO](../TODO.md#backlog-apres-publication).
+
+`benabot/clisati` reste maître de la stratégie globale, du produit, de la
+distribution, du lancement communautaire et des objectifs de croissance GitHub.
+Clisati Website pilote le référencement web, le trafic qualifié, la conversion
+vers GitHub, l’accessibilité, l’écoconception et l’hébergement.
+
+`noScripts` a été retenu en P6.5.3 et la CI web indépendante est en place ;
+leurs qualifications sont conservées dans [PROJECT_STATE](../PROJECT_STATE.md).
+GoatCounter reste désactivé jusqu’à validation explicite, après examen des
+conditions de confidentialité et mesure comparative des coûts avec et sans.

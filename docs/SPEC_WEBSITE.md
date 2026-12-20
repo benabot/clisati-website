@@ -220,7 +220,7 @@ maquettes ne dispense pas de la recette prévue en P6.5.5 et P6.5.6.
 | Routes | Anglais à `/`, français à `/fr/`, confidentialité à `/privacy/` et `/fr/confidentialite/`. Pages prérendues accessibles directement, canonical et ancres propres. |
 | Traduction | Deux catalogues TypeScript stricts, vérifiés pendant le build, et des composants Vue 3 communs. Les ancres, identifiants de médias et données techniques sont partagés. Un module i18n apporterait des fonctions de routage utiles à un site plus vaste. Deux routes fixes justifient des catalogues locaux. |
 | Composition | Un gabarit commun et des composants pour en-tête, hero, démonstrations, programme, installation et pied de page. Garder en HTML les commandes, les liens, le contenu de FAQ et les alternatives des médias. Le fichier 404 doit ramener vers les deux accueils. |
-| Interactions | Évaluer le prérendu Nuxt avec `noScripts` sur les deux routes pour omettre le runtime d’hydratation. Le choix de `noScripts` reste à confirmer par les tests techniques de P6.5.3. Préférer les contrôles natifs. De petits scripts locaux peuvent améliorer l’ouverture refermable des GIF, la conservation de l’ancre au changement de langue et le contrôle de thème. Contrôler leur présence effective dans le HTML statique. Sans script, le lien de langue ouvre l’accueil traduit et les liens de démonstration ouvrent directement le fichier choisi. |
+| Interactions | Le prérendu Nuxt utilise `noScripts`, retenu après les tests techniques de P6.5.3, pour omettre le runtime d’hydratation. Préférer les contrôles natifs. De petits scripts locaux peuvent améliorer l’ouverture refermable des GIF, la conservation de l’ancre au changement de langue et le contrôle de thème. Contrôler leur présence effective dans le HTML statique. Sans script, le lien de langue ouvre l’accueil traduit et les liens de démonstration ouvrent directement le fichier choisi. |
 | Thème | Suivre `prefers-color-scheme` par défaut. Proposer Système, Clair et Sombre via un contrôle nommé lorsque le script est disponible. Persister uniquement le choix explicite dans `localStorage`. Le retour à Système supprime la préférence. Si le stockage est inaccessible, garder le choix pour la page courante. Vérifier le premier rendu et le changement de préférence système à chaud. |
 | Médias et outils | Copies explicites et versionnées des médias utiles du dépôt logiciel, avec provenance et SHA source documentés. Build sans accès au dépôt Go. Nuxt, Vue et les dépendances nécessaires au build n’imposent aucun runtime au parcours de lecture. Réserver les outils de typage, navigateur et accessibilité à la validation. Le build compile localement contenu et métadonnées. |
 | Distribution | Un registre commun aux deux langues fixe la version présentée, son statut, les couples système et architecture, les commandes, les fichiers et leurs liens publics. Contrôler l’intégrité du registre à chaque build et vérifier les URL de release pendant la qualification. Le navigateur ne consulte pas GitHub pour déterminer la version. |
@@ -229,8 +229,8 @@ maquettes ne dispense pas de la recette prévue en P6.5.5 et P6.5.6.
 Alternative à la solution proposée pour les interactions, l’hydratation
 Vue générale faciliterait des composants interactifs complexes. Les
 interactions retenues se prêtent à des contrôles natifs et à quelques
-améliorations indépendantes. En P6.5.3, examiner la sortie réelle de la
-version Nuxt 4 verrouillée et tester avec JavaScript désactivé.
+améliorations indépendantes. La sortie réelle et les replis sans JavaScript
+ont été examinés en P6.5.3 et lors de la recette P6.5.4.
 [Nuxt 4 et les pages principalement statiques](https://nuxt.com/docs/4.x/guide/recipes/mostly-static-sites).
 
 ### Design system et socle CSS
@@ -426,6 +426,6 @@ La direction artistique est approuvée par la
 [décision P6.5.2 du 17 décembre](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/DECISIONS.md#decision-p652-direction-artistique).
 Les maquettes définitives sont approuvées et intégrées dans `dev` au
 commit `f310206`.
-Les essais techniques de P6.5.3 détermineront si `noScripts` convient aux
-deux pages, à leurs scripts locaux et à leurs replis.
+Les essais techniques de P6.5.3 ont conduit à retenir `noScripts` pour les
+pages, avec scripts locaux et replis.
 [Backlog P6.5](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/TODO.md#p65-site-officiel).

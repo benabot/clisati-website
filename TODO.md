@@ -92,7 +92,7 @@
 - [x] Qualifier les formats de base de l’intégration (320, 390 et 1 280 px).
 
 La qualification à fort zoom relève de P6.5.5. Le renouvellement des
-captures et GIF est différé et reste soumis à un choix du mainteneur.
+captures et GIF est prévu en P6.5.5b.
 
 ### Structure et direction artistique
 
@@ -148,48 +148,103 @@ captures et GIF est différé et reste soumis à un choix du mainteneur.
 - [x] Vérifier les interactions, le responsive de base, les métadonnées et le réseau initial.
 - [x] Exécuter une fois `npm run test:all` (292/292) et `git diff --check`.
 - [x] Consigner les preuves, écarts et réserves dans [PROJECT_STATE](PROJECT_STATE.md#recette-p654j).
-- [ ] Commit, qualification CI du SHA et intégration fast-forward par le mainteneur.
+- [x] Commit `6bf5e3d`, qualification CI et intégration fast-forward par le mainteneur.
 
-## P6.5.5 — Audits et remédiations
+## P6.5.5 — Consolidation et qualification
 
-- [ ] Recette complète selon SPEC_WEBSITE.
-- [ ] Qualifier les états adaptatifs et confirmer la parité EN/FR selon les arbitrages visuels approuvés.
-- [ ] Vérifier les liens et commandes d'installation.
+### P6.5.5a — Consolidation documentaire
+
+- [x] Clôturer P6.5.4 et actualiser les références, décisions et backlog.
+
+### P6.5.5b — Captures et GIF
+
+- [ ] Améliorer la présentation esthétique des captures et GIF dans le respect des médias autorisés et des arbitrages visuels approuvés.
 - [ ] Vérifier les références documentaires et la provenance des médias.
+
+### P6.5.5c — Conversion vers GitHub
+
+- [ ] Étudier et intégrer un appel à l’action « Star on GitHub » adapté aux deux langues et aux parcours existants.
+- [ ] Vérifier les liens et commandes d’installation.
+
+### P6.5.5d — Accessibilité et compatibilité navigateurs
+
+- [ ] Qualifier les états adaptatifs et confirmer la parité EN/FR selon les arbitrages visuels approuvés.
 - [ ] Qualifier WCAG 2.2 AA, clavier et lecteurs d'écran.
 - [ ] Vérifier les résultats axe-core incomplets.
 - [ ] Qualifier axe-core avec une démonstration ouverte et sur la 404.
 - [ ] Vérifier zoom 400 %, texte 200 %, contraste et mouvement réduit.
 - [ ] Qualifier Safari, Firefox et Chromium.
+
+### P6.5.5e — Sécurité, dépendances, CI et en-têtes HTTP
+
+- [ ] Examiner la chaîne npm et les scripts d'installation.
+- [ ] Réévaluer les vulnérabilités et arbitrer les risques résiduels.
+- [ ] Examiner la maintenance de la CI et de ses actions.
+- [ ] Vérifier les fichiers publiables et préparer les en-têtes de sécurité.
+
+### P6.5.5f — GoatCounter, confidentialité et RGPD/CNIL
+
+- [ ] Confirmer l’éditeur, le contact, les prestataires, les durées, les transferts et les modalités d’exercice des droits avant publication.
+- [ ] Évaluer GoatCounter, facultatif et désactivé jusqu’à validation explicite.
+- [ ] Vérifier les exigences CNIL/RGPD avant toute activation.
+- [ ] Mesurer les coûts avec et sans analytics, notamment requêtes et transferts.
+- [ ] Soumettre toute exception aux budgets à approbation.
+
+### P6.5.5g — Écoconception et performances
+
 - [ ] Mesurer les budgets réseau et les transferts compressés.
 - [ ] Mesurer les Core Web Vitals.
 - [ ] Effectuer les audits Lighthouse et EcoIndex.
-- [ ] Examiner la chaîne npm et les scripts d'installation.
-- [ ] Réévaluer les vulnérabilités et arbitrer les risques résiduels.
-- [ ] Vérifier les fichiers publiables et préparer les en-têtes de sécurité.
-- [ ] Confirmer l’éditeur, le contact, les prestataires, les durées, les transferts et les modalités d’exercice des droits avant publication.
-- [ ] Évaluer GoatCounter, facultatif et désactivé par défaut.
-- [ ] Vérifier les exigences CNIL/RGPD avant toute activation.
-- [ ] Soumettre toute exception aux budgets à approbation.
-- [ ] Documenter les preuves, versions et limites.
+
+### P6.5.5h — Qualification finale
+
+- [ ] Effectuer la recette complète selon [SPEC_WEBSITE](docs/SPEC_WEBSITE.md), documenter les preuves, versions et limites.
 - [ ] Obtenir l'acceptation du mainteneur.
 
 ## P6.5.6 — Publication (non autorisée à ce stade)
 
-- [ ] Préparer la configuration Netlify statique.
-- [ ] Vérifier les quotas et paramètres Netlify.
-- [ ] Obtenir l'autorisation explicite de publication.
-- [ ] Qualifier le SHA destiné à main.
+### P6.5.6a — Configuration Netlify et quotas
+
+- [ ] Préparer la configuration Netlify statique et vérifier les quotas et paramètres.
+
+### P6.5.6b — Déploiement, DNS et HTTPS
+
+- [ ] Obtenir l'autorisation explicite de publication et qualifier le SHA destiné à `main`.
 - [ ] Confirmer que la migration mail est achevée.
-- [ ] Ajouter uniquement le sous-domaine nécessaire au projet distinct.
-- [ ] Préserver les NS et tous les enregistrements DNS existants.
-- [ ] Vérifier HTTPS et les en-têtes HTTP effectifs.
-- [ ] Vérifier le statut HTTP 404 sur URL inconnue et les aperçus sociaux hébergés.
-- [ ] Effectuer la recette publique des langues, médias et liens.
-- [ ] Vérifier l'indexabilité.
-- [ ] Configurer Search Console si retenue.
-- [ ] Renseigner Website dans benabot/clisati.
-- [ ] Reporter l'état et les preuves dans le dépôt logiciel
-      via un lot documentaire distinct.
+- [ ] Ajouter uniquement le sous-domaine nécessaire au projet distinct ; préserver les NS et tous les enregistrements DNS existants, notamment MX, SPF, DKIM et DMARC.
+- [ ] Vérifier HTTPS.
+
+### P6.5.6c — Recette publique, sécurité HTTP, SEO et GoatCounter
+
+- [ ] Vérifier les en-têtes HTTP effectifs, le statut HTTP 404 sur URL inconnue et les aperçus sociaux hébergés.
+- [ ] Effectuer la recette publique des langues, médias et liens ; vérifier le SEO et les conditions de GoatCounter si son activation est explicitement autorisée.
+
+### P6.5.6d — Outils de recherche et indexation
+
+- [ ] Vérifier l'indexabilité et configurer Search Console et Bing Webmaster Tools si retenus.
+
+### P6.5.6e — Clôture et transmission
+
+- [ ] Renseigner Website dans `benabot/clisati`.
+- [ ] Reporter l'état et les preuves dans le dépôt logiciel via un lot documentaire distinct.
+
+<a id="backlog-apres-publication"></a>
+
+## Après publication — Backlog propre au site
+
+- [ ] Rechercher les mots-clés et étudier la concurrence.
+- [ ] Définir une architecture éditoriale multipage.
+- [ ] Développer des pages pédagogiques par chapitre, sans génération massive de pages d’exercices.
+- [ ] Concevoir des guides et tutoriels.
+- [ ] Exploiter de manière maîtrisée le corpus existant.
+- [ ] Développer le maillage interne et les backlinks.
+- [ ] Mesurer l’audience et la conversion dans le respect des choix de confidentialité.
+- [ ] Optimiser le site en continu.
+
+Ces évolutions ne sont pas encore numérotées. Le dépôt logiciel pilote la
+stratégie globale, le produit, la distribution, le lancement communautaire et
+les objectifs de croissance GitHub ; le site pilote le référencement, le trafic
+qualifié, la conversion vers GitHub, l’accessibilité, l’écoconception et
+l’hébergement.
 
 [Périmètre, critères et budgets](docs/SPEC_WEBSITE.md)
