@@ -73,6 +73,7 @@ export const fr = {
     heading: 'Clisati en action',
     introduction: 'Trois séances enregistrées avec la version candidate. L’interface du terminal est en anglais.',
     stop: 'Fermer la démo',
+    loadingError: 'Impossible de charger l’enregistrement. Vous pouvez réessayer ou consulter le déroulé en texte.',
     openAnimation: 'Ouvrir le GIF',
     transcriptLabel: 'Déroulé en texte',
     items: {
@@ -144,7 +145,7 @@ export const fr = {
     intro: 'Vérifiez votre système et l’architecture du processeur avant de choisir une méthode d’installation.',
     mac: 'Puce Apple (ARM64) ou processeur Intel (AMD64).',
     linux: 'ARM64 ou AMD64. Des paquets sont proposés pour Debian et Ubuntu.',
-    keys: 'La capture dépend des touches que transmet votre terminal. Pour travailler en mode texte, lancez',
+    keys: 'Le menu et la capture des raccourcis nécessitent un terminal compatible. L’enregistrement de la progression nécessite un répertoire local accessible en écriture. Pour travailler en mode texte, lancez',
     link: 'Consulter la matrice de compatibilité',
   },
   local: {
@@ -167,7 +168,7 @@ export const fr = {
     heading: 'Installer Clisati',
     intro: 'Choisissez l’une des méthodes publiques d’installation.',
     brew: 'macOS et Linux · Dépôt Homebrew de la version candidate. Vérifiez les prérequis de Homebrew pour votre système.',
-    archives: 'Sur macOS ou Linux, comparez le SHA-256 de l’archive à la ligne du manifeste portant le même nom avant de l’extraire.',
+    archives: 'Sur macOS ou Linux, comparez le SHA-256 de l’archive à la ligne du manifeste portant le même nom avant de l’extraire. Lancez ./clisati depuis le répertoire extrait ou placez le binaire dans le PATH.',
     checksums: 'Manifeste SHA-256',
     packages: 'Paquets Debian',
     apt: 'Sur Debian ou Ubuntu, vérifiez le paquet .deb correspondant dans le manifeste, puis installez-le avec APT. Exemple pour ARM64.',

@@ -46,3 +46,19 @@ Sur l’accueil français, les slogans deviennent « Faites du terminal une seco
 nature. » et « Apprenez le terminal par la pratique. ». Cette décision remplace
 la consigne initiale de conserver les slogans en anglais sur cette page.
 La charte logicielle et les captures restent intactes.
+
+## 20 décembre 2026 — Recette globale P6.5.4j
+
+L’approbation du mainteneur sur l’accueil P6.5.4b–g est acquise. Les
+corrections de recette portent sur le maintien de l’ancre au changement
+de langue, le repli des démonstrations en erreur, les précisions
+d’installation et le thème de la page 404.
+La conservation de l’ancre utilise le script de préférences existant
+pour éviter une requête supplémentaire.
+
+Le périmètre intégré est prêt pour la qualification P6.5.5 après
+intégration par le mainteneur. Les résultats actuels et les réserves sont
+consignés dans [PROJECT_STATE](../PROJECT_STATE.md#recette-p654j).
+Le renouvellement des médias reste différé. Les informations juridiques
+et les vérifications sur l’hébergement restent des prérequis à la
+publication. GoatCounter reste désactivé.

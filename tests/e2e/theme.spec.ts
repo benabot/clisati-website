@@ -105,6 +105,19 @@ test('explicit theme survives page navigation', async ({ page }) => {
     .toHaveValue('dark')
 })
 
+test('standalone 404 uses the persisted and system themes', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await page.goto('/404.html')
+  await expectTheme(page, 'dark')
+  await page.getByRole('link', { name: 'Accueil de Clisati' }).click()
+  await expect(page).toHaveURL(/\/fr\/$/)
+  await selectTheme(page, 'light')
+  await page.goto('/404.html')
+  await expectTheme(page, 'light')
+  await page.getByRole('link', { name: 'Clisati home' }).click()
+  await expect(page).toHaveURL('http://127.0.0.1:4173/')
+})
+
 test('explicit theme survives language switching', async ({ page }) => {
   await page.goto('/')
   await selectTheme(page, 'dark')

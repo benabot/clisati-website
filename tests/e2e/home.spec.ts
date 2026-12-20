@@ -25,6 +25,30 @@ test('keyboard playback replaces the previous GIF and restores the poster and fo
   await expect(play).toBeFocused()
 })
 
+test('a failed recording restores its poster and offers the text walkthrough', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.route('**/clisati-learning-progress-short.gif', route => route.abort())
+  await page.goto('/fr/')
+
+  const demo = page.locator('[data-demo="progress"]')
+  const play = demo.locator('[data-demo-play]')
+  await expect(demo.locator('details + .demo-card__actions')).toBeVisible()
+  await play.press('Enter')
+
+  await expect(demo.getByRole('status')).toContainText('Impossible de charger')
+  await expect(demo.locator('picture img')).toBeVisible()
+  await expect(demo.locator('img[src$=".gif"]')).toHaveCount(0)
+  await expect(demo.locator('details')).toHaveAttribute('open', '')
+  await expect(play).toBeFocused()
+
+  await page.unroute('**/clisati-learning-progress-short.gif')
+  await play.press('Enter')
+  await expect(demo.getByRole('status')).toBeEmpty()
+  await expect(demo.locator('img[src$=".gif"]')).toBeVisible()
+  await demo.locator('[data-demo-stop]').press('Enter')
+  await expect(play).toBeFocused()
+})
+
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false })
 

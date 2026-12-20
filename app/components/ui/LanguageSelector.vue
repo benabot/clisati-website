@@ -23,6 +23,7 @@ const alternateLanguage = props.locale === 'en'
   >
     <a
       :href="routes[props.page][alternateLanguage.code]"
+      :data-preserve-anchor="props.page === 'home' ? '' : undefined"
       :lang="alternateLanguage.code"
       :hreflang="alternateLanguage.code"
     >

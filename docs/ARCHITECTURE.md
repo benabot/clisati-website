@@ -2,7 +2,8 @@
 
 ## État et cible
 
-Le site est généré statiquement. La recette complète reste à effectuer. Le
+Le site est généré statiquement. La recette d’intégration P6.5.4j a réussi
+localement. La qualification exhaustive P6.5.5 reste à effectuer. Le
 [cahier des charges](SPEC_WEBSITE.md) reste normatif.
 
 | Responsabilité | Cible |
@@ -29,6 +30,11 @@ Les deux routes assemblent HomeHero, HomeDemos, HomeLearning, HomeInstall
 et HomeResources. Les catalogues de `app/data/locales/` portent le texte.
 `distribution.ts` regroupe liens documentaires, version, commandes et fichiers.
 Les liens `#demo` et `#installation` complètent `#demos` et `#install`.
+Le script natif partagé `theme.js` met aussi à jour le lien de langue des
+accueils selon l’ancre présente, sans requête supplémentaire. Le lien
+HTML initial reste utilisable sans script. En cas d’échec de chargement
+d’un GIF, `demos.js` restaure l’affiche et le déclencheur, annonce l’erreur
+et ouvre le déroulé textuel.
 
 Sources produit au SHA `254645e4ee5a52ce0cee24721523267d3570a13b`
 de `benabot/clisati` — README EN/FR, SPEC, CURRICULUM, COMPATIBILITY,
@@ -62,6 +68,7 @@ commun. Le fichier autonome `public/404.html` est exclu du prérendu Nitro
 pour éviter son remplacement par une page vide. Ses chemins absolus depuis
 la racine fonctionnent aussi sous une URL inconnue imbriquée. La feuille
 `404.css` reprend la palette et le script existant restaure le thème.
+La propriété `color-scheme` suit également la préférence appliquée.
 
 `usePageSeo` produit les métadonnées des quatre routes. Les fichiers
 `public/robots.txt` et `public/sitemap.xml` sont copiés à la génération.

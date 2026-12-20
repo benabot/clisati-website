@@ -93,3 +93,10 @@ systématique lorsqu'aucune violation n'était détectée. Leur absence
 dans les artefacts Playwright ne démontre donc pas qu'ils étaient vides.
 
 Les tests manuels WCAG 2.2 AA restent requis sur les pages finales.
+
+P6.5.4j, 20 décembre 2026 — les 48 scénarios au repos sur les quatre
+pages intégrées ont de nouveau réussi sans violation axe-core.
+Les résultats nécessitant une vérification humaine et les états
+interactifs restent à qualifier en P6.5.5. Les constats de sécurité npm
+du 19 décembre restent historiques et doivent être réévalués avant
+publication.

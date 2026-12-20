@@ -73,6 +73,7 @@ export const en = {
     heading: 'See Clisati in action',
     introduction: 'Three recorded examples from the release candidate. The terminal interface is in English.',
     stop: 'Close demo',
+    loadingError: 'The recording could not be loaded. You can try again or read the text walkthrough.',
     openAnimation: 'Open GIF',
     transcriptLabel: 'Text walkthrough',
     items: {
@@ -144,7 +145,7 @@ export const en = {
     intro: 'Check your operating system and CPU before picking an installation channel.',
     mac: 'Apple silicon (ARM64) or Intel (AMD64).',
     linux: 'ARM64 or AMD64. Debian packages are available for Debian and Ubuntu.',
-    keys: 'Shortcut capture depends on the keys your terminal forwards. For text practice, start with',
+    keys: 'The menu and live shortcut capture require a compatible terminal. Saving progress requires a writable local data directory. For text practice, start with',
     link: 'Read the compatibility matrix',
   },
   local: {
@@ -167,7 +168,7 @@ export const en = {
     heading: 'Install Clisati',
     intro: 'Choose one of the public installation channels.',
     brew: 'macOS and Linux · Candidate tap. Check Homebrew’s platform requirements first.',
-    archives: 'On macOS or Linux, compare the archive’s SHA-256 with the line for its filename in the manifest before extracting it.',
+    archives: 'On macOS or Linux, compare the archive’s SHA-256 with the line for its filename in the manifest before extracting it. Run ./clisati from the extracted directory or put the binary on PATH.',
     checksums: 'SHA-256 manifest',
     packages: 'Debian packages',
     apt: 'On Debian or Ubuntu, verify the matching .deb against the manifest and install it locally with APT. Example for ARM64.',

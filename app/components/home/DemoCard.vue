@@ -77,6 +77,8 @@ const open = `${props.labels.openAnimation} · ${info}`
       </button>
     </div>
 
+    <p role="status" data-demo-status :data-error-message="labels.loadingError"></p>
+
     <details class="demo-card__transcript">
       <summary>{{ labels.transcriptLabel }}<span class="visually-hidden"> — {{ content.title }}</span></summary>
       <a :href="media.poster">{{ content.screenshotAlt }}</a>

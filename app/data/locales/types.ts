@@ -19,6 +19,7 @@ export interface Dictionary {
     heading: string
     introduction: string
     stop: string
+    loadingError: string
     openAnimation: string
     transcriptLabel: string
     items: {

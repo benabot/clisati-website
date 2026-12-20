@@ -25,6 +25,7 @@
     const poster = media?.querySelector('img')
     const play = card.querySelector('[data-demo-play]')
     const stop = card.querySelector('[data-demo-stop]')
+    const status = card.querySelector('[data-demo-status]')
 
     if (!media || !poster || !play || !stop) continue
 
@@ -48,6 +49,7 @@
       event.preventDefault()
 
       stopDemo(false)
+      if (status) status.textContent = ''
 
       const animation = document.createElement('img')
 
@@ -60,6 +62,8 @@
       animation.addEventListener('error', () => {
         if (activeDemo?.animation === animation) {
           stopDemo()
+          if (status) status.textContent = status.dataset.errorMessage
+          if (transcript) transcript.open = true
         }
       }, { once: true })
 

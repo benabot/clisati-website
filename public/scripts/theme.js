@@ -5,6 +5,20 @@
   const root = document.documentElement;
   const selector = document.querySelector('[data-theme-selector]');
 
+  // Both homepages share the same anchors. Keep the native link usable
+  // without JavaScript and update its destination when the fragment changes.
+  const languageLink = document.querySelector('[data-preserve-anchor]');
+  if (languageLink) {
+    const destination = new URL(languageLink.href);
+    const updateLanguageLink = () => {
+      const fragment = window.location.hash;
+      destination.hash = document.getElementById(fragment.slice(1)) ? fragment : '';
+      languageLink.href = destination.href;
+    };
+    updateLanguageLink();
+    window.addEventListener('hashchange', updateLanguageLink);
+  }
+
   if (!selector) return;
 
   const select = selector.querySelector('select');

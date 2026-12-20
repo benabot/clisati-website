@@ -89,8 +89,10 @@
 
 - [x] Consigner les résultats initiaux P6.5.4d dans [PROJECT_STATE](PROJECT_STATE.md).
 - [x] Comparer l’accueil EN sombre à 1 440 px aux PNG définitifs et relire le haut de page FR clair à 390 px.
-- [ ] Qualifier les autres formats et états, les commandes longues et le menu mobile à fort zoom.
-- [ ] Reprendre les captures et GIF lors de la recette graphique prévue, puis réévaluer les budgets.
+- [x] Qualifier les formats de base de l’intégration (320, 390 et 1 280 px).
+
+La qualification à fort zoom relève de P6.5.5. Le renouvellement des
+captures et GIF est différé et reste soumis à un choix du mainteneur.
 
 ### Structure et direction artistique
 
@@ -99,9 +101,9 @@
 - [x] Intégrer le hero et les appels à l'action.
 - [x] Respecter la hiérarchie visuelle Terminal Premium.
 - [x] Préserver les accents graphiques Creative Terminal.
-- [ ] Qualifier les états interactifs et la réponse HTTP 404 sur l’hébergement.
-- [ ] Garantir la cohérence des thèmes clair et sombre.
-- [ ] Vérifier la lisibilité et le responsive.
+- [x] Qualifier les interactions principales et les liens de repli 404 localement.
+- [x] Vérifier la cohérence des thèmes clair, sombre et système.
+- [x] Vérifier la lisibilité et le responsive de base.
 
 ### Contenus EN/FR
 
@@ -123,33 +125,40 @@
 - [x] Consigner l’approbation visuelle et fonctionnelle de l’accueil P6.5.4b–g.
 - [x] Appliquer la signature Beabot dans les deux langues.
 - [x] Intégrer la 404 bilingue sans hydratation.
-- [ ] Confirmer les prestataires, durées, transferts et modalités d’exercice des droits avant publication.
 
 - [x] Finaliser les métadonnées des quatre routes.
 - [x] Ajouter les métadonnées sociales.
 - [x] Générer sitemap et robots.txt.
 - [x] Vérifier canonical et hreflang.
 - [x] Finaliser les politiques de confidentialité EN/FR.
-- [ ] Confirmer l'identité de l'éditeur et le canal de contact.
 
 ### Qualification continue
 
-- [ ] Étendre les tests unitaires aux nouveaux contenus.
-- [ ] Adapter les tests statiques aux pages définitives.
+- [x] Étendre la couverture unitaire et statique au catalogue des démos et aux pages définitives.
 - [x] Tester la lecture exclusive au clavier, le retour du focus et les liens sans JavaScript.
-- [ ] Vérifier les erreurs de chargement des GIF et le mouvement réduit.
-- [ ] Préserver le fonctionnement sans JavaScript.
-- [ ] Vérifier les budgets à chaque étape significative.
-- [ ] Maintenir la CI verte.
+- [x] Vérifier les erreurs de chargement des GIF et le mouvement réduit à l’intégration.
+- [x] Préserver le fonctionnement sans JavaScript.
+- [x] Vérifier les budgets locaux à chaque étape significative.
+
+### P6.5.4j — Recette globale d’intégration
+
+- [x] Vérifier la complétude, la parité éditoriale et linguistique EN/FR.
+- [x] Vérifier les liens et ancres, la signature Beabot et les canaux publics de la RC2.
+- [x] Corriger la perte d’ancre, le repli en cas d’erreur de GIF et la cohérence du thème 404.
+- [x] Vérifier les interactions, le responsive de base, les métadonnées et le réseau initial.
+- [x] Exécuter une fois `npm run test:all` (292/292) et `git diff --check`.
+- [x] Consigner les preuves, écarts et réserves dans [PROJECT_STATE](PROJECT_STATE.md#recette-p654j).
+- [ ] Commit, qualification CI du SHA et intégration fast-forward par le mainteneur.
 
 ## P6.5.5 — Audits et remédiations
 
 - [ ] Recette complète selon SPEC_WEBSITE.
-- [ ] Vérifier la fidélité aux maquettes et la parité EN/FR.
+- [ ] Qualifier les états adaptatifs et confirmer la parité EN/FR selon les arbitrages visuels approuvés.
 - [ ] Vérifier les liens et commandes d'installation.
 - [ ] Vérifier les références documentaires et la provenance des médias.
 - [ ] Qualifier WCAG 2.2 AA, clavier et lecteurs d'écran.
 - [ ] Vérifier les résultats axe-core incomplets.
+- [ ] Qualifier axe-core avec une démonstration ouverte et sur la 404.
 - [ ] Vérifier zoom 400 %, texte 200 %, contraste et mouvement réduit.
 - [ ] Qualifier Safari, Firefox et Chromium.
 - [ ] Mesurer les budgets réseau et les transferts compressés.
@@ -158,6 +167,7 @@
 - [ ] Examiner la chaîne npm et les scripts d'installation.
 - [ ] Réévaluer les vulnérabilités et arbitrer les risques résiduels.
 - [ ] Vérifier les fichiers publiables et préparer les en-têtes de sécurité.
+- [ ] Confirmer l’éditeur, le contact, les prestataires, les durées, les transferts et les modalités d’exercice des droits avant publication.
 - [ ] Évaluer GoatCounter, facultatif et désactivé par défaut.
 - [ ] Vérifier les exigences CNIL/RGPD avant toute activation.
 - [ ] Soumettre toute exception aux budgets à approbation.
@@ -174,6 +184,7 @@
 - [ ] Ajouter uniquement le sous-domaine nécessaire au projet distinct.
 - [ ] Préserver les NS et tous les enregistrements DNS existants.
 - [ ] Vérifier HTTPS et les en-têtes HTTP effectifs.
+- [ ] Vérifier le statut HTTP 404 sur URL inconnue et les aperçus sociaux hébergés.
 - [ ] Effectuer la recette publique des langues, médias et liens.
 - [ ] Vérifier l'indexabilité.
 - [ ] Configurer Search Console si retenue.

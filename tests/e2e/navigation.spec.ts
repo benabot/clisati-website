@@ -74,6 +74,16 @@ test('language switching preserves the privacy page', async ({ page }) => {
   await expect(page).toHaveURL(/\/privacy\/$/)
 })
 
+test('switching home language preserves a shared anchor', async ({ page }) => {
+  await page.goto('/#install')
+  await page.getByRole('link', { name: 'Français', exact: true }).click()
+  await expect(page).toHaveURL(/\/fr\/#install$/)
+
+  await page.getByRole('link', { name: 'Voir les démos' }).click()
+  await page.getByRole('link', { name: 'English', exact: true }).click()
+  await expect(page).toHaveURL(/\/#demos$/)
+})
+
 test('skip link moves focus to main content', async ({
   page,
   browserName,

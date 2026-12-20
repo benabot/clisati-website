@@ -7,8 +7,8 @@ Dernière mise à jour : 20 décembre 2026.
 - P6.5.1 — Cahier des charges : validé.
 - P6.5.2 — Maquettes Penpot : validées.
 - P6.5.3 — Fondations techniques : validées.
-- P6.5.4 — Intégration de la vitrine bilingue : en cours.
-- P6.5.5 — Audits et remédiations : à venir.
+- P6.5.4 — Intégration de la vitrine bilingue : recette locale terminée, clôture proposée.
+- P6.5.5 — Audits et remédiations : prochaine phase après intégration du lot.
 - P6.5.6 — Publication Netlify : non autorisée à ce stade.
 
 ## Dépôts et références
@@ -146,7 +146,7 @@ des ressources publiées sur GitHub.
 
 Aucun appel à l'API GitHub depuis le navigateur.
 
-## Qualification automatisée
+## Qualification automatisée P6.5.3 (historique)
 
 Résultats cumulés des suites locales au 19 décembre 2026 :
 
@@ -200,7 +200,7 @@ Qualification GitHub Actions réussie sur le SHA `0dbc5ff` :
 - Fusion fast-forward effectuée.
 - Branche de travail P6.5.3 supprimée.
 
-## Réserves techniques
+## Réserves techniques issues des fondations
 
 ### Sécurité
 
@@ -228,7 +228,7 @@ Voir [SECURITY.md](docs/SECURITY.md).
 - Dépréciation du runtime Node.js 20 des actions GitHub @v4.
   Actualisation prévue dans un prochain lot de maintenance.
 
-### Qualification restant à effectuer
+### Qualification identifiée à la clôture des fondations (historique)
 
 - Fidélité graphique aux maquettes Penpot.
 - Vérification manuelle WCAG 2.2 AA, lecteurs d'écran et zoom.
@@ -241,6 +241,7 @@ Voir [SECURITY.md](docs/SECURITY.md).
 
 Les budgets statiques gzip et les requêtes observées localement
 ne constituent pas des mesures de production Netlify.
+Le suivi actuel figure dans la recette P6.5.4j ci-dessous et dans [TODO](TODO.md).
 
 ## P6.5.4 — Intégration de la vitrine bilingue
 
@@ -409,6 +410,123 @@ Avant publication, confirmer l’éditeur et son contact, les prestataires,
 les durées de conservation, les transferts et l’exercice des droits.
 Tester le statut HTTP 404 sur URL inconnue et les aperçus sociaux hébergés.
 La recette exhaustive P6.5.5 reste ouverte.
+
+<a id="recette-p654j"></a>
+
+### P6.5.4j — Recette globale d’intégration du 20 décembre 2026
+
+Base web `ad1ce78`, branche `feat/p654-website-integration` avec les
+corrections de recette locales. L’approbation visuelle de l’accueil par le
+mainteneur demeure la référence. Les validations de b à i et de P6.5.3
+ci-dessus restent historiques.
+
+**Contrôles de l’intégration**
+
+- Les quatre routes, le repli bilingue 404 et toutes les sections prévues
+  sont présents. Les éditions EN/FR couvrent les mêmes parcours, les cinq
+  canaux d’installation, six FAQ et trois démos. Les 56 occurrences de
+  liens internes et les ancres, y compris les alias `#demo`/`#demos` et
+  `#installation`/`#install`, ont été contrôlés dans le HTML généré.
+- Le changement de langue conserve désormais l’ancre partagée avec script.
+  Sans script, le lien ouvre la page de même nature dans l’autre langue.
+- Les dimensions et tailles des trois enregistrements correspondent au
+  registre et les durées annoncées concordent avec la fiche média.
+  Lecture volontaire et exclusive, retour
+  au poster et au focus, ordre du déroulé en mouvement réduit et repli
+  sans script vérifiés. Une erreur de chargement affiche désormais un
+  message localisé et ouvre le déroulé textuel, avec possibilité de réessayer.
+- Le registre RC2 concorde avec le README EN/FR, `go.mod` au tag
+  `6139de00920f6e5a03ba39ddb8b5d50b281993c3`, la documentation
+  épinglée à `254645e4ee5a52ce0cee24721523267d3570a13b` et la release
+  publique GitHub. Les sept fichiers (quatre archives, deux .deb et
+  `checksums.txt`) sont disponibles, le manifeste liste les six binaires.
+  Le Cask candidat public vise cette version et les quatre archives.
+  Les commandes, le prérequis Go 1.26.0 et le statut RC concordent.
+  Les précisions d’utilisation des archives et les prérequis de terminal
+  et de stockage ont été complétés en EN/FR. Les preuves d’installation
+  du 15 décembre restent celles du dépôt Go.
+- Les 23 URL externes distinctes ont répondu HTTP 200 après redirection
+  (HEAD, notamment les téléchargements et beabot.fr). Les deux pages Wiki
+  ont été confirmées par leur titre HTML, les ancres documentaires par les
+  sources épinglées. Discussions est désactivé sur le dépôt public.
+  La signature visible est Beabot sur les quatre pages.
+- Les politiques EN/FR réutilisent le gabarit commun. Inspection Chromium
+  de la politique EN claire à 1 280 px, FR sombre à 390 px et de la 404
+  sombre à 1 280 px, claire à 320 px, sans débordement horizontal constaté.
+  La 404 applique également `color-scheme` en accord avec le thème.
+  Ses deux liens et le repli système sans JavaScript sont fonctionnels.
+- Titres, descriptions, canonical, hreflang, Open Graph, cartes X,
+  favicon, sitemap des deux accueils, robots.txt et noindex de la 404
+  contrôlés. Les scripts exécutés sont locaux et natifs.
+  Aucun runtime Vue/Nuxt, GIF, téléchargement de police ou appel tiers
+  au chargement initial. GoatCounter reste désactivé.
+
+**Qualification locale actuelle**
+
+Une exécution de `npm run test:all` sous Node 24.24.0 et npm 11.21.3,
+réussie au premier passage. TypeScript et génération statique réussis.
+
+| Suite | Tests réussis |
+| --- | ---: |
+| Unitaires | 31 |
+| Statiques | 81 |
+| Fonctionnels Playwright (Chromium, Firefox, WebKit) | 132 |
+| Accessibilité axe-core (trois moteurs) | 48 |
+| **Total** | **292** |
+
+Neuf résultats supplémentaires couvrent trois régressions sur les trois
+moteurs (ancre, erreur de démo/reprise et thème 404). Le contrôle clavier
+de la FAQ sans JavaScript a également été rejoué dans Chromium.
+Aucune violation axe-core détectée dans les scénarios au repos.
+`git diff --check` réussi. Avertissements npm `python`, Nuxt
+`css.devSourcemap` et variables de couleur de l’outillage sans échec.
+La qualification CI du futur commit reste à effectuer.
+
+**Sondage réseau local**
+
+Chromium Playwright 161.0.8219.4, serveur Python sans compression,
+contexte neuf puis rechargement dans le même contexte, relevé 2 s après
+`load` et avant interaction. Un passage par page à 1 280 × 800, DPR 1,
+et les deux accueils à 390 × 844, DPR 2, sans limitation réseau/CPU.
+Taille observée via Resource Timing, favicon hors relevé (6 404 octets
+de corps, une requête supplémentaire visible dans les journaux du serveur).
+
+| Page | Octets à froid avant → après | Octets à chaud après | Requêtes à froid hors favicon | DOM après |
+| --- | ---: | ---: | ---: | ---: |
+| Accueil EN | 138 310 → 139 726 | 300 | 9 | 327 |
+| Accueil FR | 139 472 → 140 999 | 300 | 9 | 327 |
+| Confidentialité EN | 25 782 → 26 393 | 300 | 4 | 110 |
+| Confidentialité FR | 26 297 → 26 908 | 300 | 4 | 110 |
+| 404 | 2 850 → 2 919 | 300 | 3 | 21 |
+
+À froid, les deux profils d’accueil ont chargé les quatre WebP (93 304
+octets), 15 939 octets de CSS et 4 454 octets de JS natif (corps bruts
+après correction). La variation du total correspond aux corrections
+éditoriales et aux contrôles. Les requêtes initiales, les GIF et les tiers
+restent au niveau observé avant correction. Les plafonds locaux sont
+respectés dans ces scénarios. Ces mesures ponctuelles ne constituent pas
+la campagne de transferts compressés ni une mesure d’empreinte carbone.
+
+**Verdict et réserves**
+
+Recette d’intégration réussie, clôture locale de P6.5.4 proposée. Aucune
+anomalie bloquante connue pour ouvrir P6.5.5. Le mainteneur doit encore
+commiter et qualifier le SHA exact avant intégration.
+
+- Le menu de Clisati reste la capture d’ouverture selon l’accueil
+  approuvé. La correction de `pwd` est expliquée dans la légende et
+  illustrée dans la première démo. Les écarts visuels déjà approuvés
+  restent documentés dans les étapes précédentes. Renouvellement
+  éventuel des captures et GIF différé.
+- P6.5.5 conserve la qualification manuelle WCAG, les états démo ouverte,
+  les résultats axe incomplets, les lecteurs d’écran, Safari réel,
+  zoom 400 %, texte 200 %, couleurs forcées, la provenance complète,
+  les mesures comparatives compressées, Core Web Vitals, Lighthouse,
+  EcoIndex, l’audit npm, l’inventaire publiable et les en-têtes de sécurité.
+- Avant publication, confirmer les informations juridiques des politiques
+  et les prestataires sans inventer de données. Le statut HTTP 404 sur
+  URL inconnue, la compression, les en-têtes et les aperçus sociaux sur
+  l’hébergeur restent à qualifier. GoatCounter reste inactif.
 
 ## Publication et confidentialité
 
