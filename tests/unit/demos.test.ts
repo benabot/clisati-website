@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { statSync } from 'node:fs'
+import { readFileSync, statSync } from 'node:fs'
 import { test } from 'node:test'
 
 import { demos } from '../../app/data/demos.ts'
@@ -30,7 +30,7 @@ test('the catalogue matches both locale dictionaries', () => {
   assert.deepEqual(ids, Object.keys(fr.demos.items).sort())
 })
 
-test('poster paths are local PNG files', () => {
+test('poster paths are local WebP files', () => {
   for (const demo of demos) {
     assert.match(
       demo.poster,
@@ -64,6 +64,7 @@ test('all animations respect the individual resource budget', () => {
   for (const demo of demos) {
     const { size } = statSync(publicFile(demo.animation))
 
+    assert.equal(size, demo.bytes)
     assert.ok(size > 0)
     assert.ok(
       size <= maxAnimationBytes,
@@ -72,9 +73,10 @@ test('all animations respect the individual resource budget', () => {
   }
 })
 
-test('all demonstrations declare positive integer dimensions', () => {
+test('GIF canvas dimensions match the catalogue', () => {
   for (const demo of demos) {
-    assert.ok(Number.isInteger(demo.width) && demo.width > 0)
-    assert.ok(Number.isInteger(demo.height) && demo.height > 0)
+    const gif = readFileSync(publicFile(demo.animation))
+    assert.equal(gif.readUInt16LE(6), demo.width)
+    assert.equal(gif.readUInt16LE(8), demo.height)
   }
 })

@@ -82,7 +82,7 @@ export const fr = {
         title: 'Première séance dans le terminal',
         description: 'Du menu aux deux premiers exercices, découvrez la correction de pwd, puis essayez ls.',
         screenshotAlt: 'Clisati valide pwd et explique pourquoi le répertoire courant ne change pas.',
-        transcript: 'Depuis le menu, lancez l’entraînement aux premiers pas sous Unix. Saisissez pwd pour afficher le répertoire de travail. Après l’explication, appuyez sur Entrée et utilisez ls pour lister son contenu.',
+        transcript: 'Depuis le menu, parcourez les chapitres et ouvrez « Premiers pas sous Unix ». Saisissez pwd pour afficher le répertoire de travail. Après l’explication, appuyez sur Entrée et utilisez ls pour lister son contenu.',
       },
       shortcut: {
         play: 'Lire le raccourci',
@@ -94,9 +94,9 @@ export const fr = {
       progress: {
         play: 'Lire la démo de progression',
         title: 'Suivre sa progression',
-        description: 'Après la correction, comparez les acquis du chapitre à l’historique de vos séances sur cet ordinateur.',
-        screenshotAlt: 'Au niveau débutant, quatre exercices acquis sur 100 éligibles. L’historique couvre trois chapitres.',
-        transcript: 'Saisissez grep timeout api.log pour trouver les lignes contenant timeout. Lisez la correction et le bilan du chapitre. « Ma progression » distingue les exercices disponibles avec vos réglages de l’historique complet.',
+        description: 'Comparez vos résultats dans « Premiers pas sous Unix » à votre progression globale sur cet ordinateur.',
+        screenshotAlt: '« Ma progression » indique les exercices acquis au niveau débutant et le nombre de chapitres étudiés toutes séances confondues.',
+        transcript: 'Ouvrez « Premiers pas sous Unix ». Deux exercices sur 12 sont acquis. Revenez au menu et ouvrez « Ma progression ». Au niveau débutant, 3 exercices sur 100 sont acquis. L’historique couvre 2 chapitres.',
       },
     },
   },

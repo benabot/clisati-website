@@ -39,7 +39,7 @@ et ouvre le déroulé textuel.
 Sources produit au SHA `254645e4ee5a52ce0cee24721523267d3570a13b`
 de `benabot/clisati` — README EN/FR, SPEC, CURRICULUM, COMPATIBILITY,
 BRAND et [fiche des médias](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/DEMONSTRATIONS.md).
-Les sept PNG et trois GIF de référence proviennent de `docs/assets/demo/`.
+Les sept PNG et trois GIF historiques de P6.5.4 proviennent de `docs/assets/demo/`.
 Les GIF sont liés directement, sans chargement automatique. Les métadonnées
 de durée et de taille de `demos.ts` sont localisées au rendu.
 
@@ -64,7 +64,32 @@ L’export home de 2240 × 1484 px est exclu. Les anciens PNG restent disponible
 Le hero prioritaire et les trois affiches différées totalisent 122 740 octets.
 Chapitres, QCM et préférences restent accessibles par lien uniquement.
 Le conteneur `data-demo-media` dans le slot de TerminalFrame reçoit aussi
-le GIF original de 1200 × 799 px à la demande.
+le GIF Signature de 1120 × 742 px à la demande.
+
+### Production des GIF Signature — 22 décembre 2026
+
+Dans `CodeNotes/projets/cli-drill-pro/p6-media/sources/studio/videos/`,
+les MP4 homonymes de `originals/` mesurent 2240 × 1548 px à 60 i/s.
+Recette de reproduction proposée avec FFmpeg, hors build, vers un nouveau
+fichier de travail. Le recadrage de 64 px en haut et les réglages de palette
+sont une reconstruction. La commande exacte du studio reste inconnue.
+
+```sh
+ffmpeg -n -i "$source_mp4" -vf 'crop=2240:1484:0:64,fps=15,scale=1120:742:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse=dither=none' -loop 0 "$sortie_gif"
+```
+
+Vérifier le cadrage sans barre, le texte et la lecture dans TerminalFrame.
+Pour les exports validés, copier directement les fichiers de `optimized/`
+dans `public/images/demos/`. Mesurer les octets avec `wc -c` et sommer les
+délais de trame de `ffprobe -v error -show_entries packet=duration_time -of csv=p=0`.
+Les délais de 60 et 70 ms donnent environ 15 i/s. Reporter le poids et la durée
+d’un cycle dans `app/data/demos.ts`, puis contrôler les libellés EN/FR.
+
+| Export validé | Octets | SHA-256 |
+| --- | ---: | --- |
+| clisati-demo.gif | 2066693 | `8e69c835d9cf1172dc843b25d274825769e9ba5b35c2f3c5e495cadd79ee8897` |
+| clisati-keyboard-shortcuts.gif | 846459 | `46635b6f59bd2efc4f2e5a9d5bc2433acb4cbca268251bc3a21606e2aa880e16` |
+| clisati-learning-progress-short.gif | 1891507 | `190e7e7625dc9c4e3173a3a77f5810631039004e4b6e94f12a914c636d32840d` |
 
 ## Confidentialité et SEO — 20 décembre 2026
 

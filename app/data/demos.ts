@@ -15,8 +15,8 @@ export interface DemoMedia {
 export const demos = [
   {
     id: 'exercise',
-    seconds: 19.18,
-    bytes: 961702,
+    seconds: 25,
+    bytes: 2066693,
     poster: '/images/screenshots/clisati-corrected-exercise.webp',
     animation: '/images/demos/clisati-demo.gif',
     width: 1120,
@@ -24,8 +24,8 @@ export const demos = [
   },
   {
     id: 'shortcut',
-    seconds: 20.37,
-    bytes: 1394500,
+    seconds: 13.27,
+    bytes: 846459,
     poster: '/images/screenshots/clisati-shortcut.webp',
     animation: '/images/demos/clisati-keyboard-shortcuts.gif',
     width: 1120,
@@ -33,8 +33,8 @@ export const demos = [
   },
   {
     id: 'progress',
-    seconds: 27.93,
-    bytes: 3027085,
+    seconds: 16.67,
+    bytes: 1891507,
     poster: '/images/screenshots/clisati-progress.webp',
     animation: '/images/demos/clisati-learning-progress-short.gif',
     width: 1120,

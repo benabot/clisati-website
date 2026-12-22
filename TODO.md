@@ -92,7 +92,7 @@
 - [x] Qualifier les formats de base de l’intégration (320, 390 et 1 280 px).
 
 La qualification à fort zoom relève de P6.5.5. Le renouvellement des
-captures et GIF est prévu en P6.5.5b.
+captures et GIF a été réalisé en P6.5.5b.
 
 ### Structure et direction artistique
 
@@ -156,11 +156,11 @@ captures et GIF est prévu en P6.5.5b.
 
 - [x] Clôturer P6.5.4 et actualiser les références, décisions et backlog.
 
-### P6.5.5b — Captures et GIF
+### P6.5.5b — Captures et GIF (clôturée)
 
 - [x] Intégrer les sept WebP validés et le cadre Clisati Signature au hero, aux affiches et aux GIF.
 - [x] Documenter les sources et empreintes des captures dans [ARCHITECTURE](docs/ARCHITECTURE.md).
-- [ ] Harmoniser les trois GIF, vérifier leur provenance et requalifier le lot complet.
+- [x] Harmoniser les trois GIF, documenter leur production et vérifier les démonstrations EN/FR. Qualification finale en P6.5.5h.
 
 ### P6.5.5c — Conversion vers GitHub
 

@@ -147,8 +147,8 @@ clair et sombre montreront la capture à sa taille de lecture réelle.
 | --- | --- |
 | Neuf SVG, deux PNG de communication, favicon, palette et bannière ASCII dans `docs/assets/brand/` | Signature web sombre et composition claire, favicon existant et PNG social. Garder les tracés, proportions et couleurs du kit. L’avatar et les autres variantes restent disponibles pour leurs usages propres. |
 | Sept PNG dans `docs/assets/demo/` | `clisati-corrected-exercise.png` dans le hero et pour la première démo, `clisati-shortcut.png` et `clisati-progress.png` comme autres affiches. Accès volontaire aux écrans accueil, chapitres, QCM et préférences. |
-| Trois GIF dans `docs/assets/demo/` | Première séance (19,18 s), raccourci réel (20,37 s) et progression (27,93 s, version courte). Servir le fichier choisi uniquement après activation. |
-| Dossiers locaux CodeNotes `logos/`, `p6-media/gif/` et `p6-media/images/` | Sources et exports complémentaires consultés en lecture seule. La palette du dépôt est la référence web. Les GIF de première séance et de raccourcis, ainsi que le PNG du QCM, sont identiques aux fichiers homonymes intégrés. Les deux exports des préférences ont les mêmes pixels décodés et des octets différents. |
+| Trois [GIF Signature](ARCHITECTURE.md#production-des-gif-signature--22-décembre-2026) | Première séance (25,00 s), raccourci réel (13,27 s) et progression (16,67 s, version courte). Servir le fichier choisi uniquement après activation. |
+| Dossiers locaux CodeNotes `logos/`, `p6-media/gif/` et `p6-media/images/` | Sources et exports complémentaires consultés en lecture seule. La palette du dépôt est la référence web. Les comparaisons des GIF et du PNG du QCM concernent les anciens médias de P6.5.4. Les deux exports des préférences ont les mêmes pixels décodés et des octets différents. |
 
 La preuve visuelle doit provenir d’une capture réelle. Pour une variante
 responsive, produire si nécessaire un dérivé fidèle et conserver l’accès
@@ -323,7 +323,7 @@ vitrine seront mesurés sur le build de production.
 | Ressources tierces et GIF avant action | 0 requête | Liens externes ordinaires, sans prefetch vers GitHub ni intégration de lecteur. |
 | Requêtes initiales | 10 | Suivre les ressources réellement déclenchées par chaque page à froid. |
 | DOM | 550 éléments | Compter les éléments du document rendu avant interaction. Favoriser les listes et groupes sémantiques pour les contenus répétés. |
-| Démonstration activée | 1 GIF, 3 Mio au plus par activation à froid | Inclure le coût réel de la demande. Les trois fichiers actuels pèsent 961 702, 1 394 500 et 3 027 085 octets bruts. |
+| Démonstration activée | 1 GIF, 3 Mio au plus par activation à froid | Inclure le coût réel de la demande. Les trois fichiers actuels pèsent 2 066 693, 846 459 et 1 891 507 octets bruts. |
 | Core Web Vitals | LCP ≤ 2,5 s, INP ≤ 200 ms, CLS ≤ 0,1 | Cibles terrain au 75ᵉ percentile lorsqu’il existe assez de données publiques. Examiner les traces de laboratoire pour diagnostiquer les écarts. |
 
 1. Tester chaque langue avec la même version stable de Chromium, le build

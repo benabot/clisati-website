@@ -11,11 +11,21 @@ Dernière mise à jour : 22 décembre 2026.
 - P6.5.5 — Consolidation et qualification : phase ouverte.
 - P6.5.6 — Publication Netlify : non autorisée à ce stade.
 
-## P6.5.5b — 22 décembre 2026
+## P6.5.5b — Clôturée le 22 décembre 2026
 
-Sept WebP Signature intégrés, dont le hero accueil Box. Le cadre commun
-contient aussi les GIF inchangés. Leur ancienne barre reste visible pendant
-la lecture, à harmoniser à l’étape suivante. Voir [la charte](docs/BRAND.md).
+Sept WebP et trois [GIF Signature](docs/ARCHITECTURE.md#production-des-gif-signature--22-décembre-2026)
+sans barre intégrée dans le cadre validé. Déroulés EN/FR corrigés.
+La progression affiche 8 acquis sur le poster et 3 dans le GIF. L’alternative
+commune décrit les indicateurs, le déroulé détaille les résultats filmés.
+
+Validation finale ciblée sur la branche de travail. `npm test` réussi
+(typage, 31 tests unitaires, génération, 81 tests statiques), 21 tests E2E
+sur Chromium, Firefox et WebKit (home et resources). Contrôle des trois
+animations dans Chromium à 320 et 1440 px, clair et sombre. Aucun GIF initial.
+Une requête par lecture, respectivement 2 066 993, 846 759 et 1 891 807 octets
+selon Resource Timing en local à froid. Qualification exhaustive en P6.5.5h.
+
+### Étape intermédiaire — captures et cadre (d398166)
 
 Typage et génération statique réussis. 9 tests unitaires des démonstrations,
 81 tests statiques et 20 tests Chromium ciblés réussis. Contrôle visuel du

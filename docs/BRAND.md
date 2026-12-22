@@ -201,4 +201,4 @@ La marge intérieure est de 12 px pour le hero, 8 px pour les démonstrations
 et 6 px sous 30 rem. La barre « Clisati » et les pastilles sont décoratives.
 
 Voir la [provenance des captures](ARCHITECTURE.md#captures-signature--22-décembre-2026).
-Les GIF conservent provisoirement leur barre de fenêtre intégrée.
+Les trois GIF sans barre intégrée partagent le cadre et les dimensions des affiches.

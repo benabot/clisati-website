@@ -82,7 +82,7 @@ export const en = {
         title: 'First terminal session',
         description: 'Follow a short session from the menu through two exercises. Read the feedback for pwd, then try ls.',
         screenshotAlt: 'Clisati accepts pwd and explains why it leaves the current directory unchanged.',
-        transcript: 'Select Start training and open Unix first steps. Type pwd to display the working directory. After the explanation, press Enter to continue and use ls to list the directory contents.',
+        transcript: 'Select Browse chapters and open Unix first steps. Type pwd to display the working directory. After the explanation, press Enter to continue and use ls to list the directory contents.',
       },
       shortcut: {
         play: 'Play shortcut capture',
@@ -94,9 +94,9 @@ export const en = {
       progress: {
         play: 'Play progress demo',
         title: 'Review your progress',
-        description: 'See a corrected answer, then compare progress in one chapter with your overall history on this machine.',
-        screenshotAlt: 'Beginner progress shows four acquired exercises out of 100 eligible and three chapters practised overall.',
-        transcript: 'Type grep timeout api.log to find lines containing timeout. Read the correction and check the chapter totals. My progress separates exercises available at the current settings from all past results.',
+        description: 'Compare your results in Unix first steps with your overall progress on this machine.',
+        screenshotAlt: 'My progress shows exercises acquired at beginner level and the number of chapters practised across all sessions.',
+        transcript: 'Open Unix first steps to see 2 of 12 eligible exercises acquired. Return to the menu and select My progress. At beginner level, 3 of 100 eligible exercises are acquired. The history covers 2 chapters.',
       },
     },
   },
