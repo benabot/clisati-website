@@ -11,7 +11,33 @@ Dernière mise à jour : 22 décembre 2026.
 - P6.5.5 — Consolidation et qualification : phase ouverte.
 - P6.5.6 — Publication Netlify : non autorisée à ce stade.
 
-## P6.5.5d — Écoconception et performances, 22 décembre 2026
+P6.5.5a à d validées. [Ordre approuvé](docs/DECISIONS.md#ordre-publication)
+pour la suite du projet, en conservant la numérotation historique.
+
+- P6.5.5e → f → g → h — sécurité et CI, confidentialité et GoatCounter,
+  conversion « Star on GitHub », qualification finale du site.
+- P6.6a → b → c → d → e — médias Signature GitHub, README EN/FR et Wiki,
+  qualification Go, stable `v1.0.0` depuis `main`, synchronisation et
+  requalification du site.
+- P6.5.6 → P7 → P8 — publication Netlify, DNS, HTTPS et indexation,
+  lancement communautaire et communication, SEO multipage et pédagogie.
+
+## P6.5.5e — Sécurité et maintenance CI, 22 décembre 2026
+
+Travail local sur la base de `3d858cd`. **Arbitrage du mainteneur requis.**
+Les deux audits npm avant et après donnent les mêmes dix alertes, neuf
+modérées et une élevée. Aucun correctif compatible pour les deux chaînes.
+Manifeste et verrou inchangés. [Avis, exposition et options](docs/SECURITY.md#securite-p655e).
+
+- Les deux jobs passent à checkout 7.0.1 et setup-node 7.2.0 sous Node 24,
+  épinglés par SHA. `actionlint` 1.7.12 réussi. Qualification GitHub Actions
+  du SHA exact en attente du push par le mainteneur.
+- `npm test` réussi avec l’installation existante, typage, 31 tests unitaires,
+  génération et 81 tests statiques. [Sondage Chromium avec en-têtes
+  proposés](docs/SECURITY.md#entetes-p655e) réussi sur cinq pages.
+  Aucun changement de configuration distante.
+
+## P6.5.5d — Écoconception et performances, validée le 22 décembre 2026
 
 [Recette locale et mesures](docs/PERFORMANCE.md) sur le build de `e44b66e`.
 Sur les deux accueils, au plus 144 791 octets de réponses HTTP à froid,
@@ -19,7 +45,7 @@ Sur les deux accueils, au plus 144 791 octets de réponses HTTP à froid,
 avant action. Le LCP médian à froid est de 72 ms sur ordinateur et 660 ms
 sur mobile émulé. Deux pics de 224 ms sur six lectures du premier GIF en
 mobile FR restent à surveiller. Aucune correction du site justifiée par ces mesures.
-Validation locale proposée au mainteneur. Rejouer sur l’URL déployée en
+Bilan local accepté par le mainteneur. Rejouer sur l’URL déployée en
 P6.5.6. Aucune donnée terrain disponible.
 
 ## P6.5.5c — Accessibilité, clôturée le 22 décembre 2026
@@ -293,7 +319,7 @@ Qualification GitHub Actions réussie sur le SHA `0dbc5ff` :
 - Fusion fast-forward effectuée.
 - Branche de travail P6.5.3 supprimée.
 
-## Réserves techniques issues des fondations
+## Réserves techniques issues des fondations (historique)
 
 ### Sécurité
 
@@ -307,7 +333,7 @@ Les deux chaînes transitives concernent `minimatch@10.2.6`
 et `tar@7.5.24`.
 
 Aucun downgrade, override non qualifié ni correction forcée appliqués.
-Nouvel audit et arbitrage de sécurité requis avant publication.
+Audit actualisé en P6.5.5e. Arbitrage toujours requis avant publication.
 
 Voir [SECURITY.md](docs/SECURITY.md).
 
@@ -319,7 +345,7 @@ Voir [SECURITY.md](docs/SECURITY.md).
 - Réinitialisations ponctuelles de connexions du serveur Python pendant
   les tests WebKit, sans échec des suites concernées.
 - Dépréciation du runtime Node.js 20 des actions GitHub @v4.
-  Actualisation prévue dans un prochain lot de maintenance.
+  Actions remplacées localement en P6.5.5e, à vérifier sur GitHub.
 
 ### Qualification identifiée à la clôture des fondations (historique)
 
@@ -640,8 +666,10 @@ ouvrir P6.5.5 ; voir la clôture ci-dessous.
 - Publication soumise à autorisation explicite.
 - Migration mail indépendante du projet website.
 
-P6.6 (release stable Go) et P7 (article technique original sur beabot.fr)
-restent pilotés dans le dépôt logiciel.
+Publication bloquée jusqu’à la disponibilité effective de la stable,
+la vérification de sa distribution et la requalification du site synchronisé.
+Le dépôt logiciel pilote la release et le lancement communautaire.
+Sa feuille de route sera alignée lors de sa prochaine intervention documentaire.
 
 [Backlog](TODO.md) · [Cahier des charges](docs/SPEC_WEBSITE.md) ·
 [Décisions](docs/DECISIONS.md) · [Sécurité](docs/SECURITY.md)

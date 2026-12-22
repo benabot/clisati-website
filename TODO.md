@@ -171,19 +171,22 @@ captures et GIF a été réalisé en P6.5.5b.
 - [x] Retirer le lien redondant, conserver #curriculum et le QCM, qualifier les sept captures au clavier et le repli sans JS.
 - [x] Lecture exclusive et recette manuelle Safari des sept captures et des trois GIF en modale confirmée par Benoît.
 
-### P6.5.5d — Écoconception et performances
+### P6.5.5d — Écoconception et performances (clôturée)
 
 - [x] [Mesurer les transferts compressés, le DOM et le rendu à froid et à chaud](docs/PERFORMANCE.md).
 - [x] Vérifier les médias à la demande, le cache et le repli sans JS.
 - [x] Examiner LCP, CLS et interactions en laboratoire, Lighthouse et estimation EcoIndex locale.
-- [ ] Faire accepter le bilan local par le mainteneur.
+- [x] Bilan local accepté par le mainteneur.
 
-### P6.5.5e — Sécurité, dépendances, CI et en-têtes HTTP
+[Ordre de publication approuvé le 22 décembre](docs/DECISIONS.md#ordre-publication). Les lots ci-dessous suivent cet ordre.
 
-- [ ] Examiner la chaîne npm et les scripts d'installation.
-- [ ] Réévaluer les vulnérabilités et arbitrer les risques résiduels.
-- [ ] Examiner la maintenance de la CI et de ses actions.
-- [ ] Vérifier les fichiers publiables et préparer les en-têtes de sécurité.
+### P6.5.5e — Sécurité des dépendances et maintenance CI
+
+- [x] Examiner les versions, les scripts, les avis et les correctifs compatibles. Comparer les audits npm avant et après.
+- [x] Épingler checkout et setup-node, vérifier les permissions et valider localement le workflow.
+- [x] Examiner les fichiers publiables et tester les en-têtes proposés en local.
+- [ ] Faire trancher les [risques résiduels npm](docs/SECURITY.md#securite-p655e) par le mainteneur.
+- [ ] Vérifier les deux jobs sur GitHub Actions au SHA exact après push.
 
 ### P6.5.5f — GoatCounter, confidentialité et RGPD/CNIL
 
@@ -204,7 +207,21 @@ captures et GIF a été réalisé en P6.5.5b.
 - [ ] Effectuer la recette complète selon [SPEC_WEBSITE](docs/SPEC_WEBSITE.md), documenter les preuves, versions et limites.
 - [ ] Obtenir l'acceptation du mainteneur.
 
-## P6.5.6 — Publication (non autorisée à ce stade)
+## P6.6 — Distribution stable avant publication du site
+
+Lots a à d pilotés dans le dépôt logiciel. Aligner son plan lors de sa
+prochaine intervention documentaire.
+
+- [ ] P6.6a — Décliner les sept captures et trois GIF approuvés pour GitHub en intégrant Clisati Signature dans les médias, indépendamment du CSS web.
+- [ ] P6.6b — Actualiser les README EN/FR et le Wiki GitHub.
+- [ ] P6.6c — Qualifier définitivement le logiciel Go.
+- [ ] P6.6d — Publier `v1.0.0` depuis `main` du logiciel et vérifier archives, sommes de contrôle, attestations et canaux de distribution.
+- [ ] P6.6e — Synchroniser `app/data/distribution.ts` et les références RC2 du site avec les informations stables vérifiées, puis requalifier le site.
+
+## P6.5.6 — Publication Netlify, DNS, HTTPS et indexation (non autorisée)
+
+Attendre la disponibilité effective de la stable, la réussite de P6.6e
+et l’autorisation explicite du mainteneur.
 
 ### P6.5.6a — Configuration Netlify et quotas
 
@@ -232,9 +249,13 @@ captures et GIF a été réalisé en P6.5.5b.
 - [ ] Renseigner Website dans `benabot/clisati`.
 - [ ] Reporter l'état et les preuves dans le dépôt logiciel via un lot documentaire distinct.
 
+## P7 — Lancement communautaire et communication
+
+- [ ] Coordonner le lancement depuis le dépôt logiciel après la recette publique du site.
+
 <a id="backlog-apres-publication"></a>
 
-## Après publication — Backlog propre au site
+## P8 — SEO multipage et contenus pédagogiques
 
 - [ ] Rechercher les mots-clés et étudier la concurrence.
 - [ ] Définir une architecture éditoriale multipage.
@@ -245,9 +266,9 @@ captures et GIF a été réalisé en P6.5.5b.
 - [ ] Mesurer l’audience et la conversion dans le respect des choix de confidentialité.
 - [ ] Optimiser le site en continu.
 
-Ces évolutions ne sont pas encore numérotées. Le dépôt logiciel pilote la
-stratégie globale, le produit, la distribution, le lancement communautaire et
-les objectifs de croissance GitHub ; le site pilote le référencement, le trafic
+Le dépôt logiciel pilote la stratégie globale, le produit, la distribution,
+le lancement communautaire et les objectifs de croissance GitHub. Le site
+pilote le référencement, le trafic
 qualifié, la conversion vers GitHub, l’accessibilité, l’écoconception et
 l’hébergement.
 

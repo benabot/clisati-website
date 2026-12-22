@@ -21,7 +21,8 @@ requise. La [décision du 18 décembre](https://github.com/benabot/clisati/blob/
 fixe Nuxt 4, TypeScript, CSS natif et la génération statique dans le dépôt
 indépendant `benabot/clisati-website`, hébergé sur Netlify.
 L’URL cible est `https://clisati.beabot.fr/`.
-Le retour d’expérience technique sur beabot.fr relève de [P7](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/TODO.md#p7-fiche-projet-clisati).
+Le [calendrier approuvé le 22 décembre](DECISIONS.md#ordre-publication) place la
+publication après P6.6 et avant le lancement communautaire P7.
 
 La pratique reste dans la CLI. Le site présente le produit et redirige vers
 les ressources de référence. Son périmètre exclut le terminal dans le
@@ -94,9 +95,9 @@ Review comme la révision des exercices admissibles dans un ordre mélangé.
 [Programme par chapitre](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/CURRICULUM.md#bilan-par-chapitre) ·
 [Spécification produit](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/SPEC.md) · [README EN](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/README.md) · [README FR](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/README.fr.md)
 
-À la rédaction, la version publique est `v1.0.0-rc.2`. Pour une vitrine RC2,
+À la rédaction, la version publique est `v1.0.0-rc.2`. Pour la qualification locale RC2,
 afficher la mention **candidate** et proposer les canaux publics ci-dessous.
-Vérifier leurs liens et prérequis sur la release présentée au déploiement.
+Vérifier liens et prérequis sur la stable lors de la bascule obligatoire en P6.6e.
 
 | Canal | Présentation RC2 |
 | --- | --- |
@@ -299,7 +300,7 @@ l’exploration des routes publiques et la référence au sitemap.
 Réutiliser les textes du plan de communication pour le positionnement et
 les messages de lancement. Le Wiki reste accessible depuis chaque langue.
 Vérifier que la version annoncée, les fichiers proposés et la release
-effectivement ouverte correspondent avant les annonces de P6.6.
+effectivement ouverte correspondent avant le lancement de P7.
 [Communication](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/COMMUNICATION.md) ·
 [Wiki EN](https://github.com/benabot/clisati/wiki/Home) ·
 [Wiki FR](https://github.com/benabot/clisati/wiki/Accueil) ·
@@ -404,7 +405,8 @@ détectables et la recette manuelle confirme les parcours et états rendus.
 | P6.5.3 — Architecture et design system | Socle Nuxt isolé, pages et composants partagés, tokens, source de distribution et outillage de recette. | Après validation des maquettes, obtenir les pages statiques et leurs ressources à la racine du domaine, vérifier TypeScript, la navigation et les replis. |
 | P6.5.4 — Vitrine bilingue | Contenu EN/FR, médias, installation, FAQ, navigation et métadonnées. | Sur le socle vérifié, établir la parité éditoriale, la conformité à la version présentée et le chargement volontaire des trois GIF. |
 | P6.5.5 — Audits et remédiations | Procès-verbal de recette fonctionnelle, accessibilité et performance avec captures de mesures et limites. | Sur le build de production, rejouer les parcours identiques après correction. Faire accepter les résultats et tout écart résiduel. |
-| P6.5.6 — Déploiement et recette finale | Configuration Netlify dédiée, déploiement du build vérifié, HTTPS et recette de l’URL publique. | Après acceptation des audits et autorisation de publication, déployer le SHA choisi. Vérifier les deux langues, les médias et les liens publics puis renseigner Website. |
+| P6.6a–e — Préparation de la stable | Médias GitHub, README, Wiki, qualification Go et release depuis `main`, synchronisation du site. | Vérifier les artefacts et canaux de `v1.0.0` disponible publiquement et requalifier le site mis à jour. |
+| P6.5.6 — Déploiement et recette finale | Configuration Netlify dédiée, déploiement du build vérifié, HTTPS et recette de l’URL publique. | Après P6.6e, acceptation des audits et autorisation de publication, déployer le SHA choisi. Vérifier les deux langues, les médias et les liens publics puis renseigner Website. |
 
 ## Validation du mainteneur
 
@@ -428,4 +430,4 @@ Les maquettes définitives sont approuvées et intégrées dans `dev` au
 commit `f310206`.
 Les essais techniques de P6.5.3 ont conduit à retenir `noScripts` pour les
 pages, avec scripts locaux et replis.
-[Backlog P6.5](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/TODO.md#p65-site-officiel).
+[Backlog du site](../TODO.md).

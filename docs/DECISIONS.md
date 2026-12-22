@@ -7,7 +7,7 @@ suivantes sont épinglées au SHA documentaire `254645e4ee5a52ce0cee24721523267d
 
 - [Direction artistique P6.5.2](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/DECISIONS.md#decision-p652-direction-artistique).
 - [Séparation des dépôts et Netlify](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/DECISIONS.md#decision-p65-site-depot-independant).
-- [Article technique P7](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/DECISIONS.md#decision-p7-article-technique).
+- [Article technique, ancien périmètre P7](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/DECISIONS.md#decision-p7-article-technique).
 - [Maquettes définitives Penpot](https://design.penpot.app/?screen=workspace&team-id=b4ce4fde-fc7c-81a2-8004-36a16bafb1db&file-id=6609c272-5279-8153-8009-1c18850bd3d9&page-id=21720f31-2d83-8024-8009-1c55fef1b71d).
 
 Ces décisions ne sont pas réécrites ici. Le [cahier des charges](SPEC_WEBSITE.md)
@@ -27,7 +27,7 @@ fast-forward sans PR obligatoire, publication explicite depuis `main`.
 ## Arbitrages à venir (non actés)
 
 - Maintenir les scripts de recette et la CI web ; définir la configuration Netlify minimale.
-- Qualifier les vulnérabilités des dépendances de build et leur remédiation.
+- Arbitrer les risques npm recensés dans [SECURITY](SECURITY.md#securite-p655e).
 - Décider de l'activation éventuelle de GoatCounter après les vérifications
   applicables et acceptation des budgets de transfert, sans modifier la CLI.
 
@@ -87,3 +87,46 @@ prévu le 20 décembre. La section et son ancre restent disponibles, ainsi que
 le lien vers le QCM. Les sept liens de capture ouvrent une visionneuse native
 avec repli direct. La recette manuelle VoiceOver et NVDA est écartée pour ce
 lot, sans conclusion de conformité WCAG complète.
+
+<a id="ordre-publication"></a>
+
+## 22 décembre 2026 — Ordre de publication approuvé par le mainteneur
+
+La numérotation historique est conservée. L’ordre d’exécution fait foi,
+en particulier pour P6.6 avant P6.5.6.
+
+1. P6.5.5e — Sécurité des dépendances et maintenance CI.
+2. P6.5.5f — GoatCounter, confidentialité, RGPD et CNIL.
+3. P6.5.5g — Conversion vers GitHub avec « Star on GitHub ».
+4. P6.5.5h — Qualification finale du site.
+5. P6.6a — Déclinaison des médias Clisati Signature pour GitHub.
+6. P6.6b — Actualisation des README EN/FR et du Wiki GitHub.
+7. P6.6c — Qualification finale du logiciel Go.
+8. P6.6d — Release stable `v1.0.0` depuis `main` du dépôt logiciel.
+9. P6.6e — Synchronisation et requalification du site.
+10. P6.5.6 — Publication Netlify, DNS, HTTPS et indexation.
+11. P7 — Lancement communautaire et communication.
+12. P8 — SEO multipage et contenus pédagogiques.
+
+En P6.6a, réutiliser les sept captures et trois GIF approuvés en intégrant
+le cadre Clisati Signature dans les médias GitHub, indépendamment du CSS
+du site. En P6.6d, vérifier les archives, sommes de contrôle, attestations
+et canaux de distribution réellement publics. En P6.6e, reporter uniquement
+ces informations vérifiées dans `app/data/distribution.ts` et les références
+RC2 du site, puis requalifier le résultat. La recette P6.5.5h seule ne
+permet pas de publier. La stable disponible, la requalification et
+l’autorisation explicite du mainteneur sont nécessaires.
+
+Les deux dépôts restent indépendants. Cette séquence remplace pour le site
+l’ancien périmètre P7 de la référence épinglée. Le dépôt Go sera aligné lors
+de sa prochaine intervention documentaire. La croissance GitHub reste un
+objectif stratégique. Hébergement et DNS Netlify pour `clisati.beabot.fr`,
+sans modification de la messagerie. GoatCounter reste désactivé jusqu’à
+validation explicite.
+
+## 22 décembre 2026 — Maintenance de Website CI
+
+Les deux jobs utilisent des SHA complets vérifiés des actions officielles
+sous Node 24, sans conserver les identifiants Git après checkout. Aucun
+changement de la chaîne Nuxt. Les versions corrigées sortent des plages des
+parents. [Diagnostic et arbitrage en attente](SECURITY.md#securite-p655e).
