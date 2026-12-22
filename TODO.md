@@ -162,20 +162,21 @@ captures et GIF a été réalisé en P6.5.5b.
 - [x] Documenter les sources et empreintes des captures dans [ARCHITECTURE](docs/ARCHITECTURE.md).
 - [x] Harmoniser les trois GIF, documenter leur production et vérifier les démonstrations EN/FR. Qualification finale en P6.5.5h.
 
-### P6.5.5c — Accessibilité et compatibilité navigateurs
+### P6.5.5c — Accessibilité et compatibilité navigateurs (clôturée, `e44b66e`)
 
 - [x] Examiner la structure, les alternatives, les contrastes et les parcours clavier EN/FR.
 - [x] Étendre axe aux démos ouvertes et à la 404, examiner les résultats incomplets.
 - [x] Vérifier le repli sans JS, le mouvement réduit, les couleurs forcées émulées, 320 px, la racine à 200 % et le zoom Chromium à 400 %.
 - [x] [Recette clavier Safari confirmée par Benoît](PROJECT_STATE.md#recette-p655c) avant l’ajout de la visionneuse.
 - [x] Retirer le lien redondant, conserver #curriculum et le QCM, qualifier les sept captures au clavier et le repli sans JS.
-- [x] Recette Safari des sept captures confirmée par Benoît. Étendre le dialogue aux trois GIF avec lecture exclusive.
-- [ ] En P6.5.5h, compléter la qualification exhaustive dont Safari réel pour les GIF agrandis et agrandissement natif du texte. VoiceOver et NVDA non testés sur décision du propriétaire à ce stade.
+- [x] Lecture exclusive et recette manuelle Safari des sept captures et des trois GIF en modale confirmée par Benoît.
 
-### P6.5.5d — Conversion vers GitHub
+### P6.5.5d — Écoconception et performances
 
-- [ ] Étudier et intégrer un appel à l’action « Star on GitHub » adapté aux deux langues et aux parcours existants.
-- [ ] Vérifier les liens et commandes d’installation.
+- [x] [Mesurer les transferts compressés, le DOM et le rendu à froid et à chaud](docs/PERFORMANCE.md).
+- [x] Vérifier les médias à la demande, le cache et le repli sans JS.
+- [x] Examiner LCP, CLS et interactions en laboratoire, Lighthouse et estimation EcoIndex locale.
+- [ ] Faire accepter le bilan local par le mainteneur.
 
 ### P6.5.5e — Sécurité, dépendances, CI et en-têtes HTTP
 
@@ -192,14 +193,14 @@ captures et GIF a été réalisé en P6.5.5b.
 - [ ] Mesurer les coûts avec et sans analytics, notamment requêtes et transferts.
 - [ ] Soumettre toute exception aux budgets à approbation.
 
-### P6.5.5g — Écoconception et performances
+### P6.5.5g — Conversion vers GitHub
 
-- [ ] Mesurer les budgets réseau et les transferts compressés.
-- [ ] Mesurer les Core Web Vitals.
-- [ ] Effectuer les audits Lighthouse et EcoIndex.
+- [ ] Étudier et intégrer un appel à l’action « Star on GitHub » adapté aux deux langues et aux parcours existants.
+- [ ] Vérifier les liens et commandes d’installation.
 
 ### P6.5.5h — Qualification finale
 
+- [ ] Compléter la qualification des navigateurs et l’agrandissement natif du texte. VoiceOver et NVDA non testés sur décision du propriétaire à ce stade.
 - [ ] Effectuer la recette complète selon [SPEC_WEBSITE](docs/SPEC_WEBSITE.md), documenter les preuves, versions et limites.
 - [ ] Obtenir l'acceptation du mainteneur.
 
@@ -218,6 +219,7 @@ captures et GIF a été réalisé en P6.5.5b.
 
 ### P6.5.6c — Recette publique, sécurité HTTP, SEO et GoatCounter
 
+- [ ] Rejouer le protocole de performance sur l’URL déployée et contrôler compression, cache et réactivité du premier GIF sur mobile FR. Examiner les Core Web Vitals terrain dès que les données publiques suffisent.
 - [ ] Vérifier les en-têtes HTTP effectifs, le statut HTTP 404 sur URL inconnue et les aperçus sociaux hébergés.
 - [ ] Effectuer la recette publique des langues, médias et liens ; vérifier le SEO et les conditions de GoatCounter si son activation est explicitement autorisée.
 

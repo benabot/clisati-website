@@ -11,10 +11,20 @@ Dernière mise à jour : 22 décembre 2026.
 - P6.5.5 — Consolidation et qualification : phase ouverte.
 - P6.5.6 — Publication Netlify : non autorisée à ce stade.
 
-## P6.5.5c — Accessibilité, 22 décembre 2026
+## P6.5.5d — Écoconception et performances, 22 décembre 2026
 
-Corrections locales sur la base de `482b679`, recette Safari confirmée jusqu’aux captures incluses.
-Le lot accessibilité passe en 5c et la conversion GitHub reste à traiter en 5d.
+[Recette locale et mesures](docs/PERFORMANCE.md) sur le build de `e44b66e`.
+Sur les deux accueils, au plus 144 791 octets de réponses HTTP à froid,
+10 requêtes (plafond atteint sur ordinateur), 346 éléments et aucun GIF
+avant action. Le LCP médian à froid est de 72 ms sur ordinateur et 660 ms
+sur mobile émulé. Deux pics de 224 ms sur six lectures du premier GIF en
+mobile FR restent à surveiller. Aucune correction du site justifiée par ces mesures.
+Validation locale proposée au mainteneur. Rejouer sur l’URL déployée en
+P6.5.6. Aucune donnée terrain disponible.
+
+## P6.5.5c — Accessibilité, clôturée le 22 décembre 2026
+
+Travaux sur la base de `482b679`, clôturés au commit `e44b66e`.
 
 - Survol du bouton secondaire en clair de 4,20 à 4,62 pour 1. Texte alternatif
   sur fond de terminal de 1,07 à 15,16 pour 1 en clair. Rapports sRGB calculés
@@ -64,8 +74,9 @@ Safari de la visionneuse des captures.
 
 Le dialogue accepte désormais les trois GIF après lancement intégré.
 L’agrandissement conserve la même image et la fermeture arrête la lecture
-avec retour au lien de lecture. La vérification Safari des GIF agrandis
-reste à faire en P6.5.5h. Typage et génération réussis, 19 tests unitaires
+avec retour au lien de lecture. Benoît confirme la recette manuelle dans
+Safari des captures et des trois GIF en modale. Version non précisée.
+Typage et génération réussis, 19 tests unitaires
 et 44 statiques ciblés réussis, 39 E2E (home et resources) réussis sur
 Chromium, Firefox et WebKit. En EN/FR, aucune requête GIF initiale,
 une par lecture et aucune requête supplémentaire à l’agrandissement.
