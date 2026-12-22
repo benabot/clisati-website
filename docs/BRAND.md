@@ -189,3 +189,16 @@ vers [Beabot](https://beabot.fr/) portent le libellé visible « Beabot »,
 y compris dans la présentation du projet et le pied de page. Le nom civil
 reste conservé dans les mentions légales lorsqu’il est nécessaire.
 Cette signature ne confirme pas l’identité juridique de l’éditeur.
+
+## Clisati Signature — 22 décembre 2026
+
+Les prototypes validés `studio/prototypes/terminal-signature.html` et
+`terminal-exercise.html` définissent le cadre commun du hero, des affiches
+et des animations. La fenêtre sombre reste identique dans les deux thèmes.
+Seules les opacités des halos cyan, menthe et fuchsia et la bordure extérieure
+s’adaptent. Les rayons extérieur et intérieur sont de 14 et 9 px.
+La marge intérieure est de 12 px pour le hero, 8 px pour les démonstrations
+et 6 px sous 30 rem. La barre « Clisati » et les pastilles sont décoratives.
+
+Voir la [provenance des captures](ARCHITECTURE.md#captures-signature--22-décembre-2026).
+Les GIF conservent provisoirement leur barre de fenêtre intégrée.

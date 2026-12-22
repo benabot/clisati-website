@@ -34,7 +34,7 @@ test('poster paths are local PNG files', () => {
   for (const demo of demos) {
     assert.match(
       demo.poster,
-      /^\/images\/screenshots\/[\w-]+\.png$/,
+      /^\/images\/screenshots\/[\w-]+\.webp$/,
     )
   }
 })

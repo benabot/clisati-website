@@ -7,8 +7,8 @@ const props = defineProps<{ locale: Locale }>()
 const { navigation, method, curriculum, compatibility, local } = dictionaries[props.locale]
 const groups = [
   { content: curriculum.shell, href: references.curriculum },
-  { content: curriculum.keys, href: '/images/screenshots/clisati-chapters.png' },
-  { content: curriculum.tools, href: '/images/screenshots/clisati-preferences.png' },
+  { content: curriculum.keys, href: '/images/screenshots/clisati-chapters.webp' },
+  { content: curriculum.tools, href: '/images/screenshots/clisati-preferences.webp' },
 ]
 </script>
 
@@ -22,7 +22,7 @@ const groups = [
         <p>{{ step.text }}</p>
       </div>
       <div class="method-links">
-        <a class="out" href="/images/screenshots/clisati-quiz.png">{{ method.quiz }}</a>
+        <a class="out" href="/images/screenshots/clisati-quiz.webp">{{ method.quiz }}</a>
         <a href="#curriculum">{{ navigation.curriculum }}</a>
       </div>
       <div class="shortcut cluster">

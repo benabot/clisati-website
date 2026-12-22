@@ -158,8 +158,9 @@ captures et GIF est prévu en P6.5.5b.
 
 ### P6.5.5b — Captures et GIF
 
-- [ ] Améliorer la présentation esthétique des captures et GIF dans le respect des médias autorisés et des arbitrages visuels approuvés.
-- [ ] Vérifier les références documentaires et la provenance des médias.
+- [x] Intégrer les sept WebP validés et le cadre Clisati Signature au hero, aux affiches et aux GIF.
+- [x] Documenter les sources et empreintes des captures dans [ARCHITECTURE](docs/ARCHITECTURE.md).
+- [ ] Harmoniser les trois GIF, vérifier leur provenance et requalifier le lot complet.
 
 ### P6.5.5c — Conversion vers GitHub
 

@@ -70,6 +70,10 @@
 :root,
 :root[data-theme="light"] {
   color-scheme: light;
+  --terminal-cyan: rgb(103 232 249 / 15%);
+  --terminal-mint: rgb(110 231 183 / 12%);
+  --terminal-fuchsia: rgb(232 121 249 / 10%);
+  --terminal-border: rgb(32 36 44 / 12%);
 
   --color-surface: var(--palette-white);
   --color-text: var(--palette-ink);
@@ -82,6 +86,10 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
     color-scheme: dark;
+    --terminal-cyan: rgb(103 232 249 / 13%);
+    --terminal-mint: rgb(110 231 183 / 10%);
+    --terminal-fuchsia: rgb(232 121 249 / 12%);
+    --terminal-border: rgb(255 255 255 / 12%);
 
     --color-surface: var(--palette-night);
     --color-text: var(--palette-snow);
@@ -94,6 +102,10 @@
 /* Dark theme — explicit override */
 :root[data-theme="dark"] {
   color-scheme: dark;
+  --terminal-cyan: rgb(103 232 249 / 13%);
+  --terminal-mint: rgb(110 231 183 / 10%);
+  --terminal-fuchsia: rgb(232 121 249 / 12%);
+  --terminal-border: rgb(255 255 255 / 12%);
 
   --color-surface: var(--palette-night);
   --color-text: var(--palette-snow);

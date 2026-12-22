@@ -1,6 +1,6 @@
 # Clisati Website — État du projet
 
-Dernière mise à jour : 20 décembre 2026.
+Dernière mise à jour : 22 décembre 2026.
 
 ## État général
 
@@ -10,6 +10,19 @@ Dernière mise à jour : 20 décembre 2026.
 - P6.5.4 — Intégration de la vitrine bilingue : clôturée et intégrée dans `dev`.
 - P6.5.5 — Consolidation et qualification : phase ouverte.
 - P6.5.6 — Publication Netlify : non autorisée à ce stade.
+
+## P6.5.5b — 22 décembre 2026
+
+Sept WebP Signature intégrés, dont le hero accueil Box. Le cadre commun
+contient aussi les GIF inchangés. Leur ancienne barre reste visible pendant
+la lecture, à harmoniser à l’étape suivante. Voir [la charte](docs/BRAND.md).
+
+Typage et génération statique réussis. 9 tests unitaires des démonstrations,
+81 tests statiques et 20 tests Chromium ciblés réussis. Contrôle visuel du
+hero, de la première affiche et du GIF à 320 et 1440 px, clair et sombre.
+À froid en local avec gzip, Resource Timing indique 9 requêtes et
+137 722 octets en anglais clair, 138 131 en français sombre aux deux largeurs.
+Mesure indicative hors production. Qualification exhaustive à venir.
 
 ## Dépôts et références
 

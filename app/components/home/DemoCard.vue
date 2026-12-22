@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import TerminalFrame from '~/components/ui/TerminalFrame.vue'
 import type { DemoMedia } from '../../data/demos'
 import type { Dictionary, Locale } from '../../data/locales/types'
 
@@ -22,13 +23,12 @@ const open = `${props.labels.openAnimation} · ${info}`
     :data-demo="media.id"
     :aria-labelledby="`demo-${media.id}-title`"
   >
-    <div
-      :id="`demo-${media.id}-media`"
-      class="demo-card__media"
-      data-demo-media
-    >
-      <picture>
-        <source type="image/webp" :srcset="media.poster.replace('.png', '.webp')">
+    <TerminalFrame>
+      <div
+        :id="`demo-${media.id}-media`"
+        class="demo-card__media"
+        data-demo-media
+      >
         <img
           class="demo-card__poster"
           :src="media.poster"
@@ -38,8 +38,8 @@ const open = `${props.labels.openAnimation} · ${info}`
           loading="lazy"
           decoding="async"
         />
-      </picture>
-    </div>
+      </div>
+    </TerminalFrame>
 
     <h3
       :id="`demo-${media.id}-title`"

@@ -10,18 +10,18 @@ test('keyboard playback replaces the previous GIF and restores the poster and fo
 
   await exercise.locator('[data-demo-play]').press('Enter')
   await expect(exercise.locator('[data-demo-stop]')).toBeFocused()
-  await expect(exercise.locator('picture img')).toBeHidden()
+  await expect(exercise.locator('.demo-card__poster')).toBeHidden()
 
   await play.press('Enter')
   await expect(animations).toHaveCount(1)
   await expect(animations).toHaveAttribute('src',
     new URL('/images/demos/clisati-keyboard-shortcuts.gif', page.url()).href,
   )
-  await expect(exercise.locator('picture img')).toBeVisible()
+  await expect(exercise.locator('.demo-card__poster')).toBeVisible()
   await expect(stop).toBeFocused()
   await page.keyboard.press('Space')
   await expect(animations).toHaveCount(0)
-  await expect(shortcut.locator('picture img')).toBeVisible()
+  await expect(shortcut.locator('.demo-card__poster')).toBeVisible()
   await expect(play).toBeFocused()
 })
 
@@ -36,7 +36,7 @@ test('a failed recording restores its poster and offers the text walkthrough', a
   await play.press('Enter')
 
   await expect(demo.getByRole('status')).toContainText('Impossible de charger')
-  await expect(demo.locator('picture img')).toBeVisible()
+  await expect(demo.locator('.demo-card__poster')).toBeVisible()
   await expect(demo.locator('img[src$=".gif"]')).toHaveCount(0)
   await expect(demo.locator('details')).toHaveAttribute('open', '')
   await expect(play).toBeFocused()

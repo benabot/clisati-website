@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import TerminalFrame from '~/components/ui/TerminalFrame.vue'
 import AppButton from '~/components/ui/AppButton.vue'
 import { dictionaries } from '~/data/locales'
 import type { Locale } from '~/data/locales/types'
@@ -21,16 +22,15 @@ const { hero, tagline } = dictionaries[props.locale].home
       <p>{{ hero.benefits }}</p>
     </div>
     <figure>
-      <picture>
-        <source type="image/webp" srcset="/images/screenshots/clisati-home.webp">
-        <img src="/images/screenshots/clisati-home.png" :alt="hero.screenshotAlt"
-          width="1200" height="799" fetchpriority="high">
-      </picture>
+      <TerminalFrame>
+        <img src="/images/screenshots/clisati-home.webp" :alt="hero.screenshotAlt"
+          width="1120" height="742" fetchpriority="high">
+      </TerminalFrame>
       <figcaption>
         <strong>{{ hero.caption }}</strong>
         <div class="cluster">
           <small class="text-mono">{{ hero.credit }}</small>
-          <a class="out" href="/images/screenshots/clisati-home.png">{{ hero.full }}</a>
+          <a class="out" href="/images/screenshots/clisati-home.webp">{{ hero.full }}</a>
         </div>
       </figcaption>
     </figure>

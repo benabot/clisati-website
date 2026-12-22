@@ -43,23 +43,28 @@ Les sept PNG et trois GIF de référence proviennent de `docs/assets/demo/`.
 Les GIF sont liés directement, sans chargement automatique. Les métadonnées
 de durée et de taille de `demos.ts` sont localisées au rendu.
 
-Les quatre images affichées à l’ouverture disposent d’un encodage WebP
-sans perte dans `public/images/screenshots/`, à côté du PNG original.
-Conversion locale ponctuelle par `cwebp -lossless -exact`, aucune étape
-supplémentaire au build. Comparaison des pixels décodés avec ImageMagick
-le 20 décembre, zéro pixel différent pour chaque paire.
+### Captures Signature — 22 décembre 2026
 
-| Image (préfixe clisati-) | PNG, octets | WebP, octets |
-| --- | ---: | ---: |
-| home | 107 302 | 35 180 |
-| corrected-exercise | 57 961 | 20 696 |
-| shortcut | 38 000 | 14 976 |
-| progress | 64 676 | 22 452 |
+Les sept WebP sans perte de 1120 × 742 px dans `public/images/screenshots/`
+sont copiés à l’identique depuis `CodeNotes/projets/cli-drill-pro/p6-media/sources/studio/optimized/`,
+sauf le hero issu de `studio/previews/clisati-home-1120-Box.webp`.
+L’export home de 2240 × 1484 px est exclu. Les anciens PNG restent disponibles
+à leurs URL historiques. Aucun accès au studio pendant le build.
 
-Les éléments `picture` conservent le repli PNG. Le budget images de 180 Kio
-suppose ici la sélection des WebP si les quatre visuels chargent d’emblée.
-Les fichiers des chapitres, du QCM et des préférences restent accessibles
-par lien. Toute mise à jour des captures demande de renouveler leurs dérivés.
+| Capture | Octets | SHA-256 |
+| --- | ---: | --- |
+| clisati-chapters.webp | 51070 | `ea8ee3b7511d3174ba714e30a91838f855cb7b8a3465936b2982ae1ea851c682` |
+| clisati-corrected-exercise.webp | 28672 | `9912de051fe76dc0042fa1225b6bf4b1995d7c80c694064ebfa71a8c8f899f9a` |
+| clisati-home.webp | 50034 | `45061da72e79270d63dc591d89017c5547a8610d1838cd9084afcf7bbcb14427` |
+| clisati-preferences.webp | 32138 | `ff57f83f159ec42aa88d1eb61972508a734d38071359f65f2079968757e58426` |
+| clisati-progress.webp | 29050 | `3bab58fe21feb107c0c6a3e20e4f32ea44381bff7dcddd13733e32d923f6d7cb` |
+| clisati-quiz.webp | 23418 | `970909e98f94dd7fc6591146eaea0c3da17d81c97cd70f77b4bb85e0231c35f9` |
+| clisati-shortcut.webp | 14984 | `6b08416297e740fc198d3276b79480f5e4f4aa0f4d2474c2c3e5fc7341a0c8ad` |
+
+Le hero prioritaire et les trois affiches différées totalisent 122 740 octets.
+Chapitres, QCM et préférences restent accessibles par lien uniquement.
+Le conteneur `data-demo-media` dans le slot de TerminalFrame reçoit aussi
+le GIF original de 1200 × 799 px à la demande.
 
 ## Confidentialité et SEO — 20 décembre 2026
 
