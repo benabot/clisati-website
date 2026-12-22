@@ -130,3 +130,23 @@ Les deux jobs utilisent des SHA complets vérifiés des actions officielles
 sous Node 24, sans conserver les identifiants Git après checkout. Aucun
 changement de la chaîne Nuxt. Les versions corrigées sortent des plages des
 parents. [Diagnostic et arbitrage en attente](SECURITY.md#securite-p655e).
+
+## Arbitrage de sécurité du 22 décembre 2026
+
+Décision approuvée : clôturer P6.5.5e avec acceptation
+temporaire et conditionnelle du risque résiduel.
+
+Conserver les dépendances actuelles et séparer temporairement
+la construction de la publication Netlify.
+
+La construction doit être isolée, sans secrets de publication.
+Seul un artefact statique vérifié issu d'un SHA qualifié
+pourra être publié.
+
+Réexamen avant publication et au plus tard le 22 janvier 2027.
+
+Voir [SECURITY.md](SECURITY.md) pour le périmètre,
+les justifications et les mesures compensatoires.
+
+Cette décision ne modifie ni l'hébergement Netlify,
+ni le DNS, ni l'ordre de publication validé.

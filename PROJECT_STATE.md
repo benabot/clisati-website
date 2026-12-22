@@ -11,10 +11,10 @@ Dernière mise à jour : 22 décembre 2026.
 - P6.5.5 — Consolidation et qualification : phase ouverte.
 - P6.5.6 — Publication Netlify : non autorisée à ce stade.
 
-P6.5.5a à d validées. [Ordre approuvé](docs/DECISIONS.md#ordre-publication)
+P6.5.5a à e validées. [Ordre approuvé](docs/DECISIONS.md#ordre-publication)
 pour la suite du projet, en conservant la numérotation historique.
 
-- P6.5.5e → f → g → h — sécurité et CI, confidentialité et GoatCounter,
+- P6.5.5f → g → h — confidentialité et GoatCounter,
   conversion « Star on GitHub », qualification finale du site.
 - P6.6a → b → c → d → e — médias Signature GitHub, README EN/FR et Wiki,
   qualification Go, stable `v1.0.0` depuis `main`, synchronisation et
@@ -22,16 +22,16 @@ pour la suite du projet, en conservant la numérotation historique.
 - P6.5.6 → P7 → P8 — publication Netlify, DNS, HTTPS et indexation,
   lancement communautaire et communication, SEO multipage et pédagogie.
 
-## P6.5.5e — Sécurité et maintenance CI, 22 décembre 2026
+## P6.5.5e — Sécurité et maintenance CI, clôturée le 22 décembre 2026
 
-Travail local sur la base de `3d858cd`. **Arbitrage du mainteneur requis.**
+Travail local sur la base de `3d858cd`. **Acceptation conditionnelle du risque approuvée par le mainteneur.**
 Les deux audits npm avant et après donnent les mêmes dix alertes, neuf
 modérées et une élevée. Aucun correctif compatible pour les deux chaînes.
 Manifeste et verrou inchangés. [Avis, exposition et options](docs/SECURITY.md#securite-p655e).
 
 - Les deux jobs passent à checkout 7.0.1 et setup-node 7.2.0 sous Node 24,
   épinglés par SHA. `actionlint` 1.7.12 réussi. Qualification GitHub Actions
-  du SHA exact en attente du push par le mainteneur.
+  réussie sur `2b5c082` (Website CI #8).
 - `npm test` réussi avec l’installation existante, typage, 31 tests unitaires,
   génération et 81 tests statiques. [Sondage Chromium avec en-têtes
   proposés](docs/SECURITY.md#entetes-p655e) réussi sur cinq pages.
@@ -39,7 +39,7 @@ Manifeste et verrou inchangés. [Avis, exposition et options](docs/SECURITY.md#s
 - Échec de Website CI #7 : 152 tests navigateur réussis sur 153.
 - Débordement interne du raccourci sous Firefox/Linux.
 - Correction CSS et augmentation du timeout CI.
-- Qualification distante du nouveau SHA en attente.
+- Qualification distante du nouveau SHA réussie : Website CI #8.
 
 ## P6.5.5d — Écoconception et performances, validée le 22 décembre 2026
 
@@ -337,7 +337,8 @@ Les deux chaînes transitives concernent `minimatch@10.2.6`
 et `tar@7.5.24`.
 
 Aucun downgrade, override non qualifié ni correction forcée appliqués.
-Audit actualisé en P6.5.5e. Arbitrage toujours requis avant publication.
+Audit actualisé en P6.5.5e. Risque résiduel accepté sous conditions.
+Réexamen obligatoire avant publication.
 
 Voir [SECURITY.md](docs/SECURITY.md).
 
@@ -349,7 +350,7 @@ Voir [SECURITY.md](docs/SECURITY.md).
 - Réinitialisations ponctuelles de connexions du serveur Python pendant
   les tests WebKit, sans échec des suites concernées.
 - Dépréciation du runtime Node.js 20 des actions GitHub @v4.
-  Actions remplacées localement en P6.5.5e, à vérifier sur GitHub.
+  Actions remplacées en P6.5.5e et validées par Website CI #8.
 
 ### Qualification identifiée à la clôture des fondations (historique)
 
@@ -677,3 +678,19 @@ Sa feuille de route sera alignée lors de sa prochaine intervention documentaire
 
 [Backlog](TODO.md) · [Cahier des charges](docs/SPEC_WEBSITE.md) ·
 [Décisions](docs/DECISIONS.md) · [Sécurité](docs/SECURITY.md)
+
+## Arbitrage de sécurité du 22 décembre 2026
+
+- P6.5.5e : clôturée avec acceptation conditionnelle du risque.
+- Website CI #8 : réussie sur 2b5c082.
+- Maintenance GitHub Actions : validée.
+- Dépendances et lockfile : inchangés.
+- Publication : non encore autorisée.
+- Prochaine étape : P6.5.5f — GoatCounter, RGPD et CNIL.
+- Réexamen de sécurité avant publication et au plus tard
+  le 22 janvier 2027.
+
+Voir [docs/SECURITY.md](docs/SECURITY.md).
+
+Le quota Codex est réservé prioritairement à la qualification
+du logiciel Go et à la release stable v1.0.0 depuis main.

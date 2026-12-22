@@ -47,7 +47,7 @@ Le [signalement de sécurité logiciel](https://github.com/benabot/clisati/blob/
 
 ## P6.5.5e — Diagnostic du 22 décembre 2026
 
-**Arbitrage ouvert, publication non autorisée.** Le constat du 19 décembre
+**Diagnostic historique : arbitrage initialement ouvert. Voir la décision de clôture ci-dessous.** Le constat du 19 décembre
 est confirmé sur `3d858cd`, avec Node 24.24.0 et npm 11.21.3. Les quatre
 rapports JSON sont identiques, code de sortie 1 pour alertes.
 
@@ -241,3 +241,71 @@ P6.5.4j, 20 décembre 2026 — les 48 scénarios au repos sur les quatre
 pages intégrées ont de nouveau réussi sans violation axe-core.
 Les contrôles ultérieurs sont consignés dans la
 [recette P6.5.5c](../PROJECT_STATE.md#recette-p655c).
+
+## Arbitrage de sécurité du 22 décembre 2026
+
+**Décision approuvée par le mainteneur : acceptation temporaire
+et conditionnelle du risque résiduel.**
+
+P6.5.5e est clôturée. La publication reste soumise à la
+qualification finale et aux conditions ci-dessous.
+
+### Justification
+
+- Aucun chemin d'exploitation directe identifié dans les
+  pages statiques publiques.
+- Aucun usage vulnérable de minimatch identifié dans le
+  parcours de génération retenu.
+- Aucun appel aux fonctions d'extraction concernées de
+  node-pre-gyp identifié pendant la génération.
+- Risque résiduel réel dans l'installateur npm, notamment
+  lors du traitement des archives.
+- Aucun correctif compatible identifié au dernier audit.
+- Website CI #8 réussie sur le commit 2b5c082.
+- Les deux jobs CI, dont les tests navigateur et
+  d'accessibilité, sont validés.
+
+### Décision technique
+
+Conserver les versions actuelles de Node, npm et des
+dépendances, ainsi que le manifeste et le lockfile.
+
+Aucune rétrogradation de Nuxt, aucun override majeur,
+aucun npm audit fix --force.
+
+### Mesures compensatoires
+
+- Maintenir npm ci, le lockfile et les contrôles d'intégrité.
+- Contrôler les nouvelles dépendances et scripts d'installation.
+- Maintenir les actions GitHub épinglées par SHA complet.
+- Maintenir les permissions CI minimales.
+- Construire l'artefact publiable depuis un SHA qualifié,
+  dans un environnement isolé sans secrets de publication.
+- Inspecter les fichiers statiques, les scripts, les liens
+  de distribution et l'intégrité de l'artefact.
+- Publier l'artefact vérifié sur Netlify sans reconstruction
+  distante tant que les risques identifiés persistent.
+- Vérifier les en-têtes HTTP et la CSP en production.
+
+### Périmètre et échéance
+
+Responsable : Benoît Abot, mainteneur du projet.
+
+Cette exception concerne uniquement les vulnérabilités
+identifiées dans le diagnostic P6.5.5e.
+
+Réexaminer la décision avant publication, lors de toute
+nouvelle alerte significative et au plus tard le
+22 janvier 2027.
+
+Toute nouvelle exposition significative ou modification
+de la chaîne de construction impose un nouvel arbitrage.
+
+Un résultat nul de npm audit n'est pas une condition
+automatique de publication. L'exposition effective,
+les correctifs disponibles et les mesures compensatoires
+doivent guider la décision.
+
+Cette acceptation ne constitue ni une preuve
+d'inexploitabilité ni une autorisation immédiate
+de publication.

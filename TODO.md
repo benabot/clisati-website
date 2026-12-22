@@ -180,13 +180,13 @@ captures et GIF a été réalisé en P6.5.5b.
 
 [Ordre de publication approuvé le 22 décembre](docs/DECISIONS.md#ordre-publication). Les lots ci-dessous suivent cet ordre.
 
-### P6.5.5e — Sécurité des dépendances et maintenance CI
+### P6.5.5e — Sécurité des dépendances et maintenance CI (clôturée)
 
 - [x] Examiner les versions, les scripts, les avis et les correctifs compatibles. Comparer les audits npm avant et après.
 - [x] Épingler checkout et setup-node, vérifier les permissions et valider localement le workflow.
 - [x] Examiner les fichiers publiables et tester les en-têtes proposés en local.
-- [ ] Faire trancher les [risques résiduels npm](docs/SECURITY.md#securite-p655e) par le mainteneur.
-- [ ] Vérifier les deux jobs sur GitHub Actions au SHA exact après push.
+- [x] Acceptation temporaire et conditionnelle des risques résiduels npm par le mainteneur.
+- [x] Website CI #8 : deux jobs réussis sur `2b5c082`.
 
 ### P6.5.5f — GoatCounter, confidentialité et RGPD/CNIL
 
@@ -273,3 +273,18 @@ qualifié, la conversion vers GitHub, l’accessibilité, l’écoconception et
 l’hébergement.
 
 [Périmètre, critères et budgets](docs/SPEC_WEBSITE.md)
+
+## Contrôles de sécurité maintenus avant publication
+
+
+- [ ] Réexaminer npm audit et les correctifs amont.
+- [ ] Vérifier les copies vulnérables intégrées à npm.
+- [ ] Construire depuis un SHA qualifié, sans secrets
+      de publication.
+- [ ] Inspecter et vérifier l'artefact statique.
+- [ ] Configurer la publication Netlify sans reconstruction
+      distante tant que l'exception reste nécessaire.
+- [ ] Vérifier les en-têtes HTTP et la CSP en production.
+- [ ] Réexaminer l'exception au plus tard le 22 janvier 2027.
+
+Voir [docs/SECURITY.md](docs/SECURITY.md).
