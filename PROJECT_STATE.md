@@ -36,6 +36,10 @@ Manifeste et verrou inchangés. [Avis, exposition et options](docs/SECURITY.md#s
   génération et 81 tests statiques. [Sondage Chromium avec en-têtes
   proposés](docs/SECURITY.md#entetes-p655e) réussi sur cinq pages.
   Aucun changement de configuration distante.
+- Échec de Website CI #7 : 152 tests navigateur réussis sur 153.
+- Débordement interne du raccourci sous Firefox/Linux.
+- Correction CSS et augmentation du timeout CI.
+- Qualification distante du nouveau SHA en attente.
 
 ## P6.5.5d — Écoconception et performances, validée le 22 décembre 2026
 
