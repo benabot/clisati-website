@@ -11,6 +11,65 @@ Dernière mise à jour : 22 décembre 2026.
 - P6.5.5 — Consolidation et qualification : phase ouverte.
 - P6.5.6 — Publication Netlify : non autorisée à ce stade.
 
+## P6.5.5c — Accessibilité, 22 décembre 2026
+
+Corrections locales sur la base de `482b679`, recette Safari confirmée jusqu’aux captures incluses.
+Le lot accessibilité passe en 5c et la conversion GitHub reste à traiter en 5d.
+
+- Survol du bouton secondaire en clair de 4,20 à 4,62 pour 1. Texte alternatif
+  sur fond de terminal de 1,07 à 15,16 pour 1 en clair. Rapports sRGB calculés
+  sur les styles Chromium, hors pixels des captures. Les actions cyan, menthe
+  et fuchsia donnent respectivement 5,16 / 5,34 / 6,32 en clair et
+  12,35 / 11,74 / 7,27 en sombre.
+- Ctrl+B se replie à 320 px avec la racine à 200 % (largeur du document
+  passée de 363 à 320 px). La décoration ASCII ne reçoit plus le focus.
+  [Déroulés et erreurs GIF](docs/ARCHITECTURE.md#accessibilite-demos).
+- Avant la visionneuse, Node 24.24.0, npm 11.21.3. Typage, 31 tests unitaires, génération et
+  81 tests statiques réussis. 93 E2E ciblés (home, responsive, resources,
+  navigation et progressive-enhancement) réussis. Budgets contrôlés par les
+  tests existants, sans hydratation ni GIF initial.
+- Chromium 161.0.8219.4, Firefox 162.0.1 et WebKit 27.2 via Playwright.
+  84 scénarios axe réussis à 390 et 1280 px dans les deux thèmes, dont
+  404 bilingue, raccourci EN et progression FR en lecture. Zéro violation
+  détectée. Les 72 résultats incomplets concernent uniquement le contraste
+  du dégradé ASCII décoratif, masqué aux aides techniques et sans information
+  exclusive. Aucune exclusion de règle.
+- Chromium sur les cinq pages statiques, un h1 et un main par page,
+  titres sans saut de niveau. Parcours Tab à 320 × 200 avec couleurs forcées
+  émulées, contour et intersection du focus avec la fenêtre contrôlés.
+  FAQ et déroulés actionnés au clavier sur les deux accueils. Zoom natif
+  à 400 % (1280 → 320 px CSS, détails ouverts), racine à 200 % et espacement
+  personnalisé testés séparément sans débordement horizontal global.
+
+<a id="recette-p655c"></a>
+
+### Recette et finalisation du 22 décembre 2026
+
+Benoît confirme dans Safari au clavier le lien d’évitement, l’en-tête,
+le thème, la lecture et la fermeture des GIF avec retour du focus, la FAQ,
+les déroulés et l’installation. Version non précisée. Sur décision du
+propriétaire, VoiceOver et NVDA ne sont pas testés manuellement à ce stade.
+Aucune conformité WCAG complète revendiquée.
+
+Après cette recette, retrait du lien Programme / Curriculum, maintien du QCM
+et de la cible #curriculum, ajout de la [visionneuse](docs/ARCHITECTURE.md#visionneuse).
+Typage, génération, 31 tests unitaires et 81 statiques réussis. 60 E2E réussis
+(home, navigation, resources) sur les trois moteurs avec le serveur local
+4173 vérifié et réutilisé. Axe ciblé sur le dialogue QCM ouvert dans Chromium
+(EN clair et FR sombre), aucune violation ni résultat incomplet.
+À 1280 × 720 dans Chromium, 9 requêtes par accueil. Estimation locale des
+corps de réponse avec textes gzip et images brutes, hors en-têtes,
+135 619 octets EN et 136 038 FR dont 2 130 de JS. Benoît a ensuite confirmé la recette
+Safari de la visionneuse des captures.
+
+Le dialogue accepte désormais les trois GIF après lancement intégré.
+L’agrandissement conserve la même image et la fermeture arrête la lecture
+avec retour au lien de lecture. La vérification Safari des GIF agrandis
+reste à faire en P6.5.5h. Typage et génération réussis, 19 tests unitaires
+et 44 statiques ciblés réussis, 39 E2E (home et resources) réussis sur
+Chromium, Firefox et WebKit. En EN/FR, aucune requête GIF initiale,
+une par lecture et aucune requête supplémentaire à l’agrandissement.
+
 ## P6.5.5b — Clôturée le 22 décembre 2026
 
 Sept WebP et trois [GIF Signature](docs/ARCHITECTURE.md#production-des-gif-signature--22-décembre-2026)

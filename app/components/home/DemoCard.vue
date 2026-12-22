@@ -52,7 +52,13 @@ const open = `${props.labels.openAnimation} · ${info}`
       {{ content.description }}
     </p>
 
-    <div class="demo-card__actions">
+    <details class="demo-card__transcript">
+      <summary>{{ labels.transcriptLabel }}<span class="visually-hidden"> — {{ content.title }}</span></summary>
+      <a :href="media.poster">{{ content.screenshotAlt }}</a>
+      <p>{{ content.transcript }}</p>
+    </details>
+
+    <div class="demo-card__actions cluster">
       <a
         class="demo-card__play"
         :href="media.animation"
@@ -75,14 +81,18 @@ const open = `${props.labels.openAnimation} · ${info}`
       >
         {{ labels.stop }}
       </button>
+
+      <button
+        type="button"
+        :data-demo-enlarge="media.id"
+        :aria-label="`${labels.enlarge} — ${content.title}`"
+        aria-haspopup="dialog"
+        hidden
+      >
+        {{ labels.enlarge }}
+      </button>
     </div>
 
     <p role="status" data-demo-status :data-error-message="labels.loadingError"></p>
-
-    <details class="demo-card__transcript">
-      <summary>{{ labels.transcriptLabel }}<span class="visually-hidden"> — {{ content.title }}</span></summary>
-      <a :href="media.poster">{{ content.screenshotAlt }}</a>
-      <p>{{ content.transcript }}</p>
-    </details>
   </article>
 </template>

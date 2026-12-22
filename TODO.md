@@ -162,19 +162,20 @@ captures et GIF a été réalisé en P6.5.5b.
 - [x] Documenter les sources et empreintes des captures dans [ARCHITECTURE](docs/ARCHITECTURE.md).
 - [x] Harmoniser les trois GIF, documenter leur production et vérifier les démonstrations EN/FR. Qualification finale en P6.5.5h.
 
-### P6.5.5c — Conversion vers GitHub
+### P6.5.5c — Accessibilité et compatibilité navigateurs
+
+- [x] Examiner la structure, les alternatives, les contrastes et les parcours clavier EN/FR.
+- [x] Étendre axe aux démos ouvertes et à la 404, examiner les résultats incomplets.
+- [x] Vérifier le repli sans JS, le mouvement réduit, les couleurs forcées émulées, 320 px, la racine à 200 % et le zoom Chromium à 400 %.
+- [x] [Recette clavier Safari confirmée par Benoît](PROJECT_STATE.md#recette-p655c) avant l’ajout de la visionneuse.
+- [x] Retirer le lien redondant, conserver #curriculum et le QCM, qualifier les sept captures au clavier et le repli sans JS.
+- [x] Recette Safari des sept captures confirmée par Benoît. Étendre le dialogue aux trois GIF avec lecture exclusive.
+- [ ] En P6.5.5h, compléter la qualification exhaustive dont Safari réel pour les GIF agrandis et agrandissement natif du texte. VoiceOver et NVDA non testés sur décision du propriétaire à ce stade.
+
+### P6.5.5d — Conversion vers GitHub
 
 - [ ] Étudier et intégrer un appel à l’action « Star on GitHub » adapté aux deux langues et aux parcours existants.
 - [ ] Vérifier les liens et commandes d’installation.
-
-### P6.5.5d — Accessibilité et compatibilité navigateurs
-
-- [ ] Qualifier les états adaptatifs et confirmer la parité EN/FR selon les arbitrages visuels approuvés.
-- [ ] Qualifier WCAG 2.2 AA, clavier et lecteurs d'écran.
-- [ ] Vérifier les résultats axe-core incomplets.
-- [ ] Qualifier axe-core avec une démonstration ouverte et sur la 404.
-- [ ] Vérifier zoom 400 %, texte 200 %, contraste et mouvement réduit.
-- [ ] Qualifier Safari, Firefox et Chromium.
 
 ### P6.5.5e — Sécurité, dépendances, CI et en-têtes HTTP
 

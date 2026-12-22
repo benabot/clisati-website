@@ -3,6 +3,12 @@ import type { Dictionary } from './types'
 export const en = {
   socialAlt: 'Clisati logo and tagline “Make your terminal second nature.”',
   accessibility: {
+    quizAlt: 'Quiz about scrolling one screen in less with the Space key.',
+    chaptersAlt: 'Clisati chapter list for choosing a topic to practise.',
+    preferencesAlt: 'Clisati preferences for configuring training sessions.',
+    screenshot: 'Screenshot',
+    close: 'Close',
+    original: 'Original image',
     skipToContent: 'Skip to content',
     languageSelector: 'Language',
     primaryNavigation: 'Main navigation',
@@ -17,7 +23,6 @@ export const en = {
   },
 
   navigation: {
-    curriculum: 'Curriculum',
     home: 'Home',
     privacy: 'Privacy policy',
     install: 'Install',
@@ -72,6 +77,7 @@ export const en = {
   demos: {
     heading: 'See Clisati in action',
     introduction: 'Three recorded examples from the release candidate. The terminal interface is in English.',
+    enlarge: 'Enlarge demo',
     stop: 'Close demo',
     loadingError: 'The recording could not be loaded. You can try again or read the text walkthrough.',
     openAnimation: 'Open GIF',

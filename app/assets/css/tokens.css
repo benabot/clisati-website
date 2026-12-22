@@ -131,6 +131,6 @@
   );
 
   --color-hover: color-mix(
-    in srgb, var(--color-link) 15%, var(--color-surface)
+    in srgb, var(--color-link) 8%, var(--color-surface)
   );
 }

@@ -18,6 +18,7 @@ export interface Dictionary {
   demos: {
     heading: string
     introduction: string
+    enlarge: string
     stop: string
     loadingError: string
     openAnimation: string
@@ -29,6 +30,12 @@ export interface Dictionary {
     }
   }
   accessibility: {
+    quizAlt: string
+    chaptersAlt: string
+    preferencesAlt: string
+    screenshot: string
+    close: string
+    original: string
     skipToContent: string
     languageSelector: string
     primaryNavigation: string
@@ -43,7 +50,6 @@ export interface Dictionary {
   }
 
   navigation: {
-    curriculum: string
     home: string
     privacy: string
     install: string

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ScreenshotDialog from '~/components/ui/ScreenshotDialog.vue'
 import HomeHero from '../../components/home/HomeHero.vue'
 import HomeDemos from '../../components/home/HomeDemos.vue'
 
@@ -15,4 +16,5 @@ usePageSeo('fr', 'home')
   <HomeLearning locale="fr" />
   <HomeInstall locale="fr" />
   <HomeResources locale="fr" />
+  <ScreenshotDialog locale="fr" />
 </template>

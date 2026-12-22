@@ -43,6 +43,36 @@ Les sept PNG et trois GIF historiques de P6.5.4 proviennent de `docs/assets/demo
 Les GIF sont liés directement, sans chargement automatique. Les métadonnées
 de durée et de taille de `demos.ts` sont localisées au rendu.
 
+<a id="accessibilite-demos"></a>
+
+### Accessibilité des démonstrations — 22 décembre 2026
+
+Le HTML place le déroulé avant le lien GIF. Au chargement, le script déplace
+le déroulé après les actions uniquement en l’absence de préférence de réduction
+du mouvement. Lecture et navigation clavier suivent ainsi le même ordre.
+La fermeture rend le focus au déclencheur. En cas d’erreur, le script ouvre
+d’abord le déroulé pour stabiliser la position du lien, puis restaure le focus
+uniquement si le bouton de fermeture le détenait encore.
+
+<a id="visionneuse"></a>
+
+### Visionneuse des sept captures et trois GIF — 22 décembre 2026
+
+Les deux accueils montent chacun un seul composant statique ScreenshotDialog
+avec TerminalFrame. Le script local demos.js conserve la gestion des GIF
+séparée. Il améliore les liens WebP uniquement si showModal est disponible.
+Le dialogue natif place le focus sur Fermer. Échap ou Fermer retire l’image
+et rend le focus au lien. L’original 1120 × 742 reste accessible directement.
+Aucune source dans le dialogue au repos. Les captures QCM, chapitres et
+préférences restent chargées à la demande. Sans JS, les sept liens restent directs.
+
+Pendant une lecture intégrée, le bouton « Agrandir la démo » déplace
+le même élément image dans le dialogue et rétablit l’affiche. Aucun second
+GIF ni lien vers l’original animé dans le dialogue. Fermer ou Échap arrête
+la démo et rend le focus au lien de lecture, le bouton d’agrandissement
+étant alors masqué. Ouvrir une capture arrête aussi la lecture intégrée.
+Sans JS, les trois liens GIF restent directs.
+
 ### Captures Signature — 22 décembre 2026
 
 Les sept WebP sans perte de 1120 × 742 px dans `public/images/screenshots/`

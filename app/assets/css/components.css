@@ -279,6 +279,8 @@
 }
 
 .site-footer__ascii {
+  /* A decorative pre must not become a keyboard scroll target. */
+  overflow: hidden;
   margin: 0;
   inline-size: fit-content;
   font: bold clamp(0.625rem, 1vw, 0.75rem)/1 var(--font-mono);

@@ -79,3 +79,11 @@ vers GitHub, l’accessibilité, l’écoconception et l’hébergement.
 leurs qualifications sont conservées dans [PROJECT_STATE](../PROJECT_STATE.md).
 GoatCounter reste désactivé jusqu’à validation explicite, après examen des
 conditions de confidentialité et mesure comparative des coûts avec et sans.
+
+## 22 décembre 2026 — Finalisation accessibilité
+
+Le propriétaire retire le raccourci Programme / Curriculum depuis la méthode
+prévu le 20 décembre. La section et son ancre restent disponibles, ainsi que
+le lien vers le QCM. Les sept liens de capture ouvrent une visionneuse native
+avec repli direct. La recette manuelle VoiceOver et NVDA est écartée pour ce
+lot, sans conclusion de conformité WCAG complète.

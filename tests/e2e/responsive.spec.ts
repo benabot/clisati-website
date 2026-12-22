@@ -137,3 +137,15 @@ for (const viewport of viewports) {
     })
   }
 }
+
+test('keyboard shortcut reflows at 320px with double root text size', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 200 })
+  for (const path of ['/', '/fr/']) {
+    await page.goto(path)
+    await page.addStyleTag({ content: 'html { font-size: 200% !important }' })
+    expect(await page.evaluate(() => document.documentElement.scrollWidth))
+      .toBeLessThanOrEqual(320)
+    expect(await page.locator('.shortcut').evaluate(el => el.scrollWidth <= el.clientWidth))
+      .toBe(true)
+  }
+})

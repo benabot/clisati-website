@@ -4,11 +4,11 @@ import { dictionaries } from '~/data/locales'
 import type { Locale } from '~/data/locales/types'
 
 const props = defineProps<{ locale: Locale }>()
-const { navigation, method, curriculum, compatibility, local } = dictionaries[props.locale]
+const { accessibility, method, curriculum, compatibility, local } = dictionaries[props.locale]
 const groups = [
   { content: curriculum.shell, href: references.curriculum },
-  { content: curriculum.keys, href: '/images/screenshots/clisati-chapters.webp' },
-  { content: curriculum.tools, href: '/images/screenshots/clisati-preferences.webp' },
+  { content: curriculum.keys, alt: accessibility.chaptersAlt, href: '/images/screenshots/clisati-chapters.webp' },
+  { content: curriculum.tools, alt: accessibility.preferencesAlt, href: '/images/screenshots/clisati-preferences.webp' },
 ]
 </script>
 
@@ -22,8 +22,7 @@ const groups = [
         <p>{{ step.text }}</p>
       </div>
       <div class="method-links">
-        <a class="out" href="/images/screenshots/clisati-quiz.webp">{{ method.quiz }}</a>
-        <a href="#curriculum">{{ navigation.curriculum }}</a>
+        <a class="out" :data-screenshot-alt="accessibility.quizAlt" href="/images/screenshots/clisati-quiz.webp">{{ method.quiz }}</a>
       </div>
       <div class="shortcut cluster">
         <span class="keys"><kbd>Ctrl</kbd> + <kbd>B</kbd></span>
@@ -36,11 +35,11 @@ const groups = [
     <h2>{{ curriculum.heading }}</h2>
     <p class="lead">{{ curriculum.intro }}</p>
     <div class="columns">
-      <div v-for="{ content, href } in groups" :key="href" class="subject ruled">
+      <div v-for="{ content, href, alt } in groups" :key="href" class="subject ruled">
         <h3>{{ content.title }}</h3>
         <p class="text-mono">{{ content.count }}</p>
         <p>{{ content.text }}</p>
-        <a class="out" :href="href">{{ content.link }}</a>
+        <a class="out" :data-screenshot-alt="alt" :href="href">{{ content.link }}</a>
       </div>
     </div>
   </section>

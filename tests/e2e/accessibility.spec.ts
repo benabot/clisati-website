@@ -2,10 +2,13 @@ import { test, expect } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 
 const pages = [
-  '/',
-  '/fr/',
-  '/privacy/',
-  '/fr/confidentialite/',
+  { path: '/' },
+  { path: '/fr/' },
+  { path: '/privacy/' },
+  { path: '/fr/confidentialite/' },
+  { path: '/404.html' },
+  { path: '/', demo: 'shortcut' },
+  { path: '/fr/', demo: 'progress' },
 ]
 
 const themes = ['light', 'dark'] as const
@@ -34,9 +37,9 @@ const wcagTags = [
 
 for (const viewport of viewports) {
   for (const theme of themes) {
-    for (const path of pages) {
+    for (const { path, demo } of pages) {
       test(
-      `@a11y ${path}: ${viewport.name}, ${theme} theme`,
+        `@a11y ${path} ${demo ?? 'idle'}: ${viewport.name}, ${theme} theme`,
         async ({ page }, testInfo) => {
           await page.setViewportSize({
             width: viewport.width,
@@ -49,9 +52,15 @@ for (const viewport of viewports) {
 
           await page.goto(path)
 
-          await expect(
-            page.locator('#theme-preference'),
-          ).toBeVisible()
+          if (path !== '/404.html') {
+            await expect(page.locator('#theme-preference')).toBeVisible()
+          }
+
+          if (demo) {
+            await page.locator(`[data-demo-play="${demo}"]`).press('Enter')
+            await expect(page.locator(`[data-demo-stop="${demo}"]`)).toBeFocused()
+            await page.locator('.app-button--secondary').hover()
+          }
 
           const results = await new AxeBuilder({ page })
             .withTags(wcagTags)

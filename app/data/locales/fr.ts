@@ -3,6 +3,12 @@ import type { Dictionary } from './types'
 export const fr = {
   socialAlt: 'Logo Clisati et slogan en anglais « Make your terminal second nature. »',
   accessibility: {
+    quizAlt: 'QCM sur le défilement d’un écran dans less avec la touche Espace.',
+    chaptersAlt: 'Liste des chapitres de Clisati pour choisir un sujet à travailler.',
+    preferencesAlt: 'Préférences de Clisati pour configurer les séances d’entraînement.',
+    screenshot: 'Capture d’écran',
+    close: 'Fermer',
+    original: 'Image originale',
     skipToContent: 'Aller au contenu',
     languageSelector: 'Langue',
     primaryNavigation: 'Navigation principale',
@@ -17,7 +23,6 @@ export const fr = {
   },
 
   navigation: {
-    curriculum: 'Programme',
     home: 'Accueil',
     privacy: 'Politique de confidentialité',
     install: 'Installation',
@@ -72,6 +77,7 @@ export const fr = {
   demos: {
     heading: 'Clisati en action',
     introduction: 'Trois séances enregistrées avec la version candidate. L’interface du terminal est en anglais.',
+    enlarge: 'Agrandir la démo',
     stop: 'Fermer la démo',
     loadingError: 'Impossible de charger l’enregistrement. Vous pouvez réessayer ou consulter le déroulé en texte.',
     openAnimation: 'Ouvrir le GIF',
