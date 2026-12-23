@@ -10,7 +10,7 @@ export const budgets = Object.freeze({
   fonts: 0,
   thirdPartyRequests: 0,
   initialGifRequests: 0,
-  initialRequests: 10,
+  initialRequests: 11,
   domElements: 550,
   individualGif: 3 * MiB,
 })

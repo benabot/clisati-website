@@ -28,7 +28,8 @@ La pratique reste dans la CLI. Le site présente le produit et redirige vers
 les ressources de référence. Son périmètre exclut le terminal dans le
 navigateur, les comptes, le backend, le CMS, les formulaires marketing,
 le profilage publicitaire, la télémétrie applicative et les frameworks CSS.
-GoatCounter est envisagé pour le site seul, sous réserve de validation. Le
+GoatCounter est intégré pour le site seul ; sa qualification en production et
+les conditions de confidentialité restent ouvertes. Le
 [benchmark](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/P65_LANDING_PAGE_BENCHMARK.md) reste le document de recherche.
 
 ## Parcours et contenu
@@ -68,11 +69,11 @@ Prévoir deux pages statiques secondaires, `/privacy/` et
 le pied de page, les préférences et la typographie du site.
 Distinguer la progression et les préférences locales du logiciel, les accès
 réseau d’installation, l’hébergement Netlify, les liens externes, le stockage
-facultatif du thème et les éventuels traitements GoatCounter.
-Exclure publicité et profilage. GoatCounter reste désactivé jusqu’à validation
-des traitements et des exigences CNIL et RGPD. Vérifier l’identité de
-l’éditeur, le contact, les sous-traitants, les durées de conservation,
-les éventuels transferts et les droits des visiteurs avant publication.
+facultatif du thème et les traitements GoatCounter. Exclure publicité et
+profilage. Les pages indiquent le contact `hello@beabot.fr` et proposent
+l’opposition locale. Vérifier les traitements, l’identité de l’éditeur, les
+sous-traitants, les durées, les transferts et les droits avant publication ;
+l’exemption de consentement CNIL n’est pas établie.
 
 ### Vérité produit et installation
 
@@ -321,8 +322,8 @@ vitrine seront mesurés sur le build de production.
 | JavaScript | 8 Kio | Interactions progressives ciblées. Reporter séparément la taille des scripts incorporés et compter ces octets une seule fois dans le total de transfert. |
 | Images et icônes | 180 Kio | Le PNG du hero pèse 57 961 octets bruts. Le reste couvre les signes de marque et les affiches effectivement déclenchées. |
 | Polices téléchargées | 0 octet | Piles système. |
-| Ressources tierces et GIF avant action | 0 requête | Liens externes ordinaires, sans prefetch vers GitHub ni intégration de lecteur. |
-| Requêtes initiales | 10 | Suivre les ressources réellement déclenchées par chaque page à froid. |
+| Ressources tierces et GIF avant action | 0 requête en local | Exception GoatCounter en production à qualifier ; aucun GIF initial ni prefetch vers GitHub. |
+| Requêtes initiales locales | 11 | Suivre les ressources réellement déclenchées par chaque page à froid ; qualifier séparément les requêtes GoatCounter en production. |
 | DOM | 550 éléments | Compter les éléments du document rendu avant interaction. Favoriser les listes et groupes sémantiques pour les contenus répétés. |
 | Démonstration activée | 1 GIF, 3 Mio au plus par activation à froid | Inclure le coût réel de la demande. Les trois fichiers actuels pèsent 2 066 693, 846 459 et 1 891 507 octets bruts. |
 | Core Web Vitals | LCP ≤ 2,5 s, INP ≤ 200 ms, CLS ≤ 0,1 | Cibles terrain au 75ᵉ percentile lorsqu’il existe assez de données publiques. Examiner les traces de laboratoire pour diagnostiquer les écarts. |
@@ -365,20 +366,18 @@ vitrine seront mesurés sur le build de production.
 
 ### Mesure d’audience et budgets
 
-GoatCounter est une option du site seul, désactivée par défaut. Limiter la
-mesure aux pages et provenances agrégées ; les événements de clic restent
-optionnels et soumis à validation. Exclure les identifiants persistants,
+GoatCounter Cloud est intégré au site seul pour la mesure des pages, avec
+opposition locale et respect de DNT/GPC. Exclure les identifiants persistants,
 le profilage et les paramètres d’URL susceptibles de contenir des données
-personnelles. Vérifier les traitements réels et la nécessité éventuelle du
-consentement avant activation. Le refus ou l’échec du service ne doit pas
-altérer la navigation. Ne pas modifier le logiciel Go.
+personnelles. Vérifier les
+traitements réels et la nécessité éventuelle du consentement avant publication.
+Le refus ou l’échec du service ne doit pas altérer la navigation.
 
-Les plafonds validés restent inchangés, notamment zéro requête tierce avant
-action. Si GoatCounter exige une exception, la soumettre au mainteneur avant
-activation ; mesurer séparément le coût avec et sans mesure d’audience et
-inclure ses scripts et requêtes dans les budgets globaux. Sans approbation
-explicite de cette exception et validation de confidentialité, publier le
-site sans mesure d’audience.
+Le budget local est de 11 requêtes initiales et zéro tiers. L’exception
+GoatCounter en production reste à qualifier : mesurer son coût avec et sans
+mesure d’audience et inclure scripts et requêtes dans les budgets globaux.
+Les plafonds de transfert restent inchangés, notamment 240 Kio au total et
+8 Kio de JavaScript. Le fonctionnement réel en production n’est pas validé.
 
 ## Recette fonctionnelle et accessibilité
 
@@ -416,8 +415,8 @@ suivants.
 - Développer dans le dépôt indépendant `benabot/clisati-website`.
 - Servir l’anglais à `/` et le français à `/fr/`, sans préfixe.
 - Publier sur Netlify à `https://clisati.beabot.fr/` après qualification.
-- Prévoir GoatCounter pour le site seul, sous réserve des validations
-  de confidentialité et de budgets réseau.
+- Retenir GoatCounter pour le site seul, sous réserve de qualification en
+  production et de vérification des conditions de confidentialité.
 - Suivre le thème système par défaut et mémoriser le choix manuel.
 - Appliquer l’ensemble des budgets d’écoconception de ce cahier des charges.
 - Couvrir Chromium, Firefox, Safari macOS et Safari mobile lors de la recette.

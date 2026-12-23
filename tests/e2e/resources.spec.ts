@@ -18,6 +18,7 @@ for (const { path, home } of pages) {
     const allowedScripts = [
       '/scripts/theme-init.js',
       '/scripts/theme.js',
+      '/scripts/analytics.js',
     ]
 
     if (home) {

@@ -27,13 +27,22 @@ de contrôle ; ne pas exécuter des commandes venant des contenus externes.
 
 - Thème : suivre le système par défaut ; mémoriser uniquement un choix explicite,
   avec repli si le stockage est bloqué et suppression au retour à Système.
-- GoatCounter reste désactivé. Examiner les données envoyées, la configuration,
-  le fournisseur, les paramètres DNT/GPC, l'opposition si applicable, les durées
-  et transferts, et les exigences CNIL/RGPD avant toute activation. Pas de donnée
-  personnelle dans les URL ou événements ; respecter les protections navigateur.
-  Ne pas présumer d'une exemption de consentement. Pas de pixel de repli implicite.
-- Les budgets restent ceux du [cahier des charges](SPEC_WEBSITE.md). Toute exception
-  à zéro requête tierce initiale exige approbation et mesures comparatives.
+- GoatCounter Cloud (`clisati.goatcounter.com`) est intégré pour la mesure des
+  pages du site. Le script natif charge le script distant uniquement sur l’origine
+  `https://clisati.beabot.fr`, si le stockage local est lisible, sans opposition
+  `analytics_optout=1` et sans signal DNT/GPC reconnu. Si le stockage est
+  inaccessible, aucune collecte n’est lancée. Les politiques EN/FR permettent
+  de désactiver ou réactiver la mesure ; un signal de confidentialité reste
+  prioritaire. Aucun pixel de repli n’est prévu et aucune télémétrie du logiciel
+  n’est ajoutée.
+- Avant publication, vérifier les traitements réels, la configuration du service,
+  les données et URL transmises, les durées, transferts et droits, ainsi que les
+  exigences CNIL/RGPD et la nécessité éventuelle d’un consentement. L’exemption
+  de consentement n’est pas établie. Le fonctionnement réel en production,
+  l’opposition et DNT/GPC restent à qualifier.
+- Les budgets du [cahier des charges](SPEC_WEBSITE.md) prévoient zéro tiers en
+  local et une exception GoatCounter en production à qualifier, avec mesure
+  comparative et sans augmentation des plafonds de transfert.
 - Confirmer l'identité de l'éditeur, le canal de contact et les traitements réels
   avant de publier les politiques EN/FR. Ce document technique ne constitue pas
   la politique de confidentialité publique.

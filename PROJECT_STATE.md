@@ -1,6 +1,6 @@
 # Clisati Website — État du projet
 
-Dernière mise à jour : 22 décembre 2026.
+Dernière mise à jour : 23 décembre 2026.
 
 ## État général
 
@@ -14,13 +14,25 @@ Dernière mise à jour : 22 décembre 2026.
 P6.5.5a à e validées. [Ordre approuvé](docs/DECISIONS.md#ordre-publication)
 pour la suite du projet, en conservant la numérotation historique.
 
-- P6.5.5f → g → h — confidentialité et GoatCounter,
-  conversion « Star on GitHub », qualification finale du site.
+- P6.5.5g → h — conversion « Star on GitHub », puis qualification finale du site.
 - P6.6a → b → c → d → e — médias Signature GitHub, README EN/FR et Wiki,
   qualification Go, stable `v1.0.0` depuis `main`, synchronisation et
   requalification du site.
 - P6.5.6 → P7 → P8 — publication Netlify, DNS, HTTPS et indexation,
   lancement communautaire et communication, SEO multipage et pédagogie.
+
+## P6.5.5f — GoatCounter et confidentialité, bilan local du 23 décembre 2026
+
+GoatCounter Cloud est configuré pour `clisati.goatcounter.com` ; le script
+natif charge le service uniquement sur le domaine de production, avec opposition
+locale et respect de DNT/GPC. Les politiques EN/FR indiquent `hello@beabot.fr`. Interface claire
+et sombre validée dans Safari ; génération statique réussie, 81 tests statiques
+et 12 tests Playwright ciblés réussis. Budget initial local : plafond de 11 requêtes,
+zéro tiers, plafonds de 240 Kio transférés et 8 Kio de JavaScript.
+
+Le fonctionnement effectif et le coût réseau en production restent à qualifier.
+L’exemption de consentement CNIL n’est pas formellement démontrée ; les
+vérifications de confidentialité restent ouvertes avant publication.
 
 ## P6.5.5e — Sécurité et maintenance CI, clôturée le 22 décembre 2026
 
@@ -45,7 +57,7 @@ Manifeste et verrou inchangés. [Avis, exposition et options](docs/SECURITY.md#s
 
 [Recette locale et mesures](docs/PERFORMANCE.md) sur le build de `e44b66e`.
 Sur les deux accueils, au plus 144 791 octets de réponses HTTP à froid,
-10 requêtes (plafond atteint sur ordinateur), 346 éléments et aucun GIF
+10 requêtes (plafond alors atteint sur ordinateur), 346 éléments et aucun GIF
 avant action. Le LCP médian à froid est de 72 ms sur ordinateur et 660 ms
 sur mobile émulé. Deux pics de 224 ms sur six lectures du premier GIF en
 mobile FR restent à surveiller. Aucune correction du site justifiée par ces mesures.
@@ -663,7 +675,8 @@ ouvrir P6.5.5 ; voir la clôture ci-dessous.
 
 ## Publication et confidentialité
 
-- GoatCounter désactivé.
+- GoatCounter intégré pour le domaine de production ; fonctionnement réel et
+  conditions de confidentialité à vérifier avant publication.
 - Aucun compte, backend, profilage ou télémétrie logicielle.
 - Aucun déploiement Netlify effectué.
 - Aucun changement DNS effectué.
@@ -686,7 +699,7 @@ Sa feuille de route sera alignée lors de sa prochaine intervention documentaire
 - Maintenance GitHub Actions : validée.
 - Dépendances et lockfile : inchangés.
 - Publication : non encore autorisée.
-- Prochaine étape : P6.5.5f — GoatCounter, RGPD et CNIL.
+- Prochaine étape : P6.5.5g — conversion vers GitHub.
 - Réexamen de sécurité avant publication et au plus tard
   le 22 janvier 2027.
 

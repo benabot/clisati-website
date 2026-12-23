@@ -86,6 +86,13 @@ export interface Dictionary {
     files: string
     website: string
     audience: string
+    analyticsHeading: string
+    analyticsActive: string
+    analyticsInactive: string
+    analyticsDisable: string
+    analyticsEnable: string
+    analyticsHint: string
+    analyticsError: string
     theme: string
     storage: string
     remove: string

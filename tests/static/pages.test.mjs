@@ -50,6 +50,7 @@ for (const page of pages) {
     const expected = [
       '/scripts/theme-init.js',
       '/scripts/theme.js',
+      '/scripts/analytics.js',
     ]
 
     if (page.home) {

@@ -190,11 +190,11 @@ captures et GIF a été réalisé en P6.5.5b.
 
 ### P6.5.5f — GoatCounter, confidentialité et RGPD/CNIL
 
-- [ ] Confirmer l’éditeur, le contact, les prestataires, les durées, les transferts et les modalités d’exercice des droits avant publication.
-- [ ] Évaluer GoatCounter, facultatif et désactivé jusqu’à validation explicite.
-- [ ] Vérifier les exigences CNIL/RGPD avant toute activation.
-- [ ] Mesurer les coûts avec et sans analytics, notamment requêtes et transferts.
-- [ ] Soumettre toute exception aux budgets à approbation.
+- [x] Configurer GoatCounter Cloud et intégrer la mesure des pages sur le seul domaine de production, avec opposition locale et respect de DNT/GPC.
+- [x] Actualiser les politiques EN/FR et le contact `hello@beabot.fr` ; valider les thèmes dans Safari.
+- [x] Valider localement la génération, 81 tests statiques et 12 tests Playwright ciblés ; budget initial local plafonné à 11 requêtes et zéro tiers, 240 Kio et 8 Kio de JS.
+- [ ] Confirmer avant publication les traitements, prestataires, durées, transferts et droits ; établir les conditions CNIL/RGPD et la nécessité éventuelle d’un consentement. L’exemption n’est pas démontrée.
+- [ ] En production, vérifier le fonctionnement réel, l’opposition et DNT/GPC ; mesurer les requêtes et transferts avec et sans mesure d’audience.
 
 ### P6.5.5g — Conversion vers GitHub
 
@@ -238,7 +238,7 @@ et l’autorisation explicite du mainteneur.
 
 - [ ] Rejouer le protocole de performance sur l’URL déployée et contrôler compression, cache et réactivité du premier GIF sur mobile FR. Examiner les Core Web Vitals terrain dès que les données publiques suffisent.
 - [ ] Vérifier les en-têtes HTTP effectifs, le statut HTTP 404 sur URL inconnue et les aperçus sociaux hébergés.
-- [ ] Effectuer la recette publique des langues, médias et liens ; vérifier le SEO et les conditions de GoatCounter si son activation est explicitement autorisée.
+- [ ] Effectuer la recette publique des langues, médias et liens ; vérifier le SEO et qualifier les conditions et le fonctionnement réel de GoatCounter.
 
 ### P6.5.6d — Outils de recherche et indexation
 

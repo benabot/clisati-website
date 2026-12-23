@@ -108,6 +108,7 @@ test('native JavaScript fits its budget', () => {
     'scripts/theme-init.js',
     'scripts/theme.js',
     'scripts/demos.js',
+    'scripts/analytics.js',
   ]
 
   const size = scripts.reduce(

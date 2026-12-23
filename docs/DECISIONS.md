@@ -28,8 +28,6 @@ fast-forward sans PR obligatoire, publication explicite depuis `main`.
 
 - Maintenir les scripts de recette et la CI web ; définir la configuration Netlify minimale.
 - Arbitrer les risques npm recensés dans [SECURITY](SECURITY.md#securite-p655e).
-- Décider de l'activation éventuelle de GoatCounter après les vérifications
-  applicables et acceptation des budgets de transfert, sans modifier la CLI.
 
 Ajouter les futures décisions datées ici, sans effacer leur historique.
 
@@ -150,3 +148,13 @@ les justifications et les mesures compensatoires.
 
 Cette décision ne modifie ni l'hébergement Netlify,
 ni le DNS, ni l'ordre de publication validé.
+
+## 23 décembre 2026 — Mesure d’audience du site
+
+Retenir GoatCounter Cloud pour le seul site, selon un modèle inspiré de
+Bordur : mesure des pages uniquement, opposition locale et respect des signaux
+DNT/GPC. L’intégration est limitée au domaine de production ; son fonctionnement
+effectif et son coût restent à qualifier. Une absence de bannière est envisagée,
+mais l’exemption de consentement CNIL n’est pas formellement établie. Les
+conditions de confidentialité et la nécessité éventuelle d’un consentement
+restent à vérifier avant publication. Voir [SECURITY](SECURITY.md).

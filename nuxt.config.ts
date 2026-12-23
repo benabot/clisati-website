@@ -27,16 +27,22 @@ export default defineNuxtConfig({
           src: '/scripts/theme.js',
           defer: true,
         },
+        {
+          src: '/scripts/analytics.js',
+          defer: true,
+        },
       ],
+
       link: [
-            {
-              rel: 'icon',
-              type: 'image/x-icon',
-              href: '/favicon.ico',
-            },
-          ],
+        {
+          rel: 'icon',
+          type: 'image/x-icon',
+          href: '/favicon.ico',
+        },
+      ],
     },
   },
+
   nitro: {
     prerender: {
       // Keep the bilingual static fallback from public/ without an empty SPA shell.
@@ -59,5 +65,6 @@ export default defineNuxtConfig({
       noScripts: true,
     },
   },
+
   css: ['~/assets/css/main.css'],
 })

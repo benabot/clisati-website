@@ -18,13 +18,20 @@ ne pas modifier le dépôt Go.
 - Respecter les maquettes P6.5.2, les contenus bilingues et les ancres établies.
 - Nuxt statique, CSS natif, TypeScript strict, polices système ; pas de module
   supplémentaire sans besoin démontré. Vérifier la sortie réellement générée.
-- Respecter les budgets détaillés dans SPEC_WEBSITE, dont 240 Kio de transfert
-  initial, 8 Kio de JS, zéro police et zéro requête tierce ou GIF avant action.
+- Respecter les budgets détaillés dans SPEC_WEBSITE : 240 Kio de transfert
+  initial, 8 Kio de JS, zéro police, au plus 11 requêtes initiales et zéro tiers
+  en local, aucun GIF avant action. L’exception GoatCounter en production reste
+  à qualifier sans augmenter les plafonds de transfert.
 - Les GIF sont volontaires ; liens et contenu essentiels disponibles sans JS.
 - Thème système par défaut, choix explicite facultativement mémorisé.
 - Ressources versionnées avec provenance ; aucune dépendance au dépôt Go au build.
-- Pas de débat de conception rouvert sans motif, pas de télémétrie logicielle,
-  pas d'analytics web actifs avant autorisation. Ne toucher ni DNS ni production.
+- GoatCounter Cloud mesure uniquement les pages du site : chargement distant
+  limité à l’origine de production, opposition locale et respect de DNT/GPC.
+  Son fonctionnement réel et son coût en production restent à qualifier ;
+  l’exemption de consentement CNIL n’est pas établie. Vérifier les conditions
+  de confidentialité avant publication ; voir SECURITY.
+- Pas de débat de conception rouvert sans motif, pas de télémétrie logicielle.
+  Ne toucher ni DNS ni production sans autorisation.
 
 ## Valider et rendre compte
 

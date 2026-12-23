@@ -5,6 +5,11 @@ Les plafonds réseau et DOM tiennent. L’accueil sur ordinateur utilise les dix
 requêtes permises. Aucun changement de code ni de média. La recette publique
 et les Core Web Vitals de terrain restent ouverts.
 
+**Note du 23 décembre 2026.** Les mesures ci-dessous sont historiques et
+antérieures à l’intégration de GoatCounter. Aucun nouveau relevé complet ni
+résultat de production n’est disponible ; les budgets actuels figurent dans
+le cahier des charges.
+
 ## Conditions et preuves
 
 [Protocole](SPEC_WEBSITE.md#budgets-et-protocole-décoconception) appliqué à
