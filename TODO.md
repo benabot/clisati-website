@@ -196,10 +196,11 @@ captures et GIF a été réalisé en P6.5.5b.
 - [ ] Confirmer avant publication les traitements, prestataires, durées, transferts et droits ; établir les conditions CNIL/RGPD et la nécessité éventuelle d’un consentement. L’exemption n’est pas démontrée.
 - [ ] En production, vérifier le fonctionnement réel, l’opposition et DNT/GPC ; mesurer les requêtes et transferts avec et sans mesure d’audience.
 
-### P6.5.5g — Conversion vers GitHub
+### P6.5.5g — Conversion vers GitHub (clôturée)
 
-- [ ] Étudier et intégrer un appel à l’action « Star on GitHub » adapté aux deux langues et aux parcours existants.
-- [ ] Vérifier les liens et commandes d’installation.
+- [x] Intégrer le CTA bilingue dans le hero et le footer, vers le dépôt logiciel, en conservant l’installation comme action principale.
+- [x] Rendu approuvé dans Safari sur desktop et mobile, anglais sombre et français clair ; `npm test`, `resources.spec.ts`, `responsive.spec.ts` et `git diff --check` réussis selon la validation communiquée.
+- [ ] Vérifier les liens et commandes d’installation lors de la qualification finale P6.5.5h.
 
 ### P6.5.5h — Qualification finale
 

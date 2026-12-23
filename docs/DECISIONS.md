@@ -158,3 +158,11 @@ effectif et son coût restent à qualifier. Une absence de bannière est envisag
 mais l’exemption de consentement CNIL n’est pas formellement établie. Les
 conditions de confidentialité et la nécessité éventuelle d’un consentement
 restent à vérifier avant publication. Voir [SECURITY](SECURITY.md).
+
+## P6.5.5g — Conversion vers GitHub
+
+Retenir un CTA bilingue « Star on GitHub » / « Donner une étoile sur GitHub »
+dans le hero et le footer, pointant directement vers le dépôt logiciel.
+L’installation reste l’action principale. Le rendu Safari desktop et mobile
+est approuvé en anglais sombre et français clair ; la qualification finale
+du site reste prévue en P6.5.5h.

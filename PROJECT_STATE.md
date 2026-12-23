@@ -14,12 +14,21 @@ Dernière mise à jour : 23 décembre 2026.
 P6.5.5a à e validées. [Ordre approuvé](docs/DECISIONS.md#ordre-publication)
 pour la suite du projet, en conservant la numérotation historique.
 
-- P6.5.5g → h — conversion « Star on GitHub », puis qualification finale du site.
+- P6.5.5h — qualification finale du site.
 - P6.6a → b → c → d → e — médias Signature GitHub, README EN/FR et Wiki,
   qualification Go, stable `v1.0.0` depuis `main`, synchronisation et
   requalification du site.
 - P6.5.6 → P7 → P8 — publication Netlify, DNS, HTTPS et indexation,
   lancement communautaire et communication, SEO multipage et pédagogie.
+
+## P6.5.5g — Conversion vers GitHub, clôturée
+
+CTA « Star on GitHub » / « Donner une étoile sur GitHub » dans le hero et
+le footer, avec lien direct vers le dépôt logiciel ; l’installation reste
+l’action principale. Rendu approuvé dans Safari sur desktop et mobile, en
+anglais sombre et français clair. Selon la validation communiquée : `npm test`,
+`resources.spec.ts`, `responsive.spec.ts` et `git diff --check` réussis.
+La qualification finale reste à réaliser en P6.5.5h.
 
 ## P6.5.5f — GoatCounter et confidentialité, bilan local du 23 décembre 2026
 
@@ -699,7 +708,7 @@ Sa feuille de route sera alignée lors de sa prochaine intervention documentaire
 - Maintenance GitHub Actions : validée.
 - Dépendances et lockfile : inchangés.
 - Publication : non encore autorisée.
-- Prochaine étape : P6.5.5g — conversion vers GitHub.
+- Prochaine étape : P6.5.5h — qualification finale du site.
 - Réexamen de sécurité avant publication et au plus tard
   le 22 janvier 2027.
 

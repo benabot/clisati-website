@@ -28,6 +28,7 @@ export const en = {
     install: 'Install',
     documentation: 'Documentation',
     github: 'GitHub',
+    star: 'Star on GitHub',
   },
 
   footer: {
@@ -46,6 +47,7 @@ export const en = {
       description: 'Practise commands and shortcuts in your own terminal. Clisati checks and explains your typed answers without running them.',
       installAction: 'Install Clisati',
       demoAction: 'See the demos',
+      starHint: 'Support Clisati and help others discover it.',
       stats: '446 bilingual exercises · 13 chapters · 3 levels',
       benefits: 'Open source · Practise offline after installation',
       screenshotAlt: 'Clisati main menu with Start training selected above chapters, keyboard shortcuts, progress and preferences.',

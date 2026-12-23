@@ -28,6 +28,7 @@ export const fr = {
     install: 'Installation',
     documentation: 'Documentation',
     github: 'GitHub',
+    star: 'Donner une étoile sur GitHub',
   },
 
   footer: {
@@ -46,6 +47,7 @@ export const fr = {
       description: 'Exercez-vous aux commandes et aux raccourcis dans votre terminal. Clisati corrige et explique vos réponses sans les exécuter.',
       installAction: 'Installer Clisati',
       demoAction: 'Voir les démos',
+      starHint: 'Soutenez Clisati et aidez d’autres personnes à le découvrir.',
       stats: '446 exercices bilingues · 13 chapitres · 3 niveaux',
       benefits: 'Logiciel libre · Entraînement hors ligne après installation',
       screenshotAlt: 'Menu de Clisati avec « Commencer l’entraînement » sélectionné, puis les chapitres, les raccourcis, la progression et les préférences.',

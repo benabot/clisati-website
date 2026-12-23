@@ -55,6 +55,7 @@ export interface Dictionary {
     install: string
     documentation: string
     github: string
+    star: string
   }
 
   footer: {
@@ -71,6 +72,7 @@ export interface Dictionary {
       description: string
       installAction: string
       demoAction: string
+      starHint: string
       stats: string
       benefits: string
       screenshotAlt: string

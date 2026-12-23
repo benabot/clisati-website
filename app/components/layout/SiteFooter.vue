@@ -61,6 +61,11 @@ const asciiLogo = (asciiBrand.split(/\r?\n\r?\n/)[0] ?? '').trimEnd()
                 {{ t.navigation.install }}
               </a>
             </li>
+            <li>
+              <a :href="distribution.repository">
+                {{ t.navigation.star }}
+              </a>
+            </li>
           </ul>
         </nav>
       </div>
