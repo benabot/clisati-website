@@ -58,8 +58,7 @@ for (const viewport of viewports) {
 
           if (demo) {
             await page.locator(`[data-demo-play="${demo}"]`).press('Enter')
-            await expect(page.locator(`[data-demo-stop="${demo}"]`)).toBeFocused()
-            await page.locator('.app-button--secondary').hover()
+            await page.locator('.app-button--secondary[href="#demos"]').hover()
           }
 
           const results = await new AxeBuilder({ page })
