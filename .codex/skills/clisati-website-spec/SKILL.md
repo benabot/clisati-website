@@ -25,11 +25,14 @@ ne pas modifier le dépôt Go.
 - Les GIF sont volontaires ; liens et contenu essentiels disponibles sans JS.
 - Thème système par défaut, choix explicite facultativement mémorisé.
 - Ressources versionnées avec provenance ; aucune dépendance au dépôt Go au build.
-- GoatCounter Cloud mesure uniquement les pages du site : chargement distant
+- GoatCounter Cloud mesure les pages et 14 événements de parcours du site ;
+  voir l’inventaire et ses limites dans SPEC_WEBSITE. Chargement distant
   limité à l’origine de production, opposition locale et respect de DNT/GPC.
   Son fonctionnement réel et son coût en production restent à qualifier ;
   l’exemption de consentement CNIL n’est pas établie. Vérifier les conditions
   de confidentialité avant publication ; voir SECURITY.
+- P6.5.5h est qualifiée localement, en attente du commit, de la CI et de
+  l’intégration dans `dev` ; voir PROJECT_STATE.
 - Pas de débat de conception rouvert sans motif, pas de télémétrie logicielle.
   Ne toucher ni DNS ni production sans autorisation.
 

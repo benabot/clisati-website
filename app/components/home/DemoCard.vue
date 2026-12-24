@@ -63,6 +63,7 @@ const open = `${props.labels.openAnimation} · ${info}`
         class="demo-card__play"
         :href="media.animation"
         :data-demo-play="media.id"
+        :data-analytics-event="`demo-${media.id}`"
         :data-play-label="play"
         :data-play-aria-label="`${play} — ${content.title}`"
         :aria-label="`${open} — ${content.title}`"

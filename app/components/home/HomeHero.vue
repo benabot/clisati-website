@@ -17,9 +17,15 @@ const { home: { hero, tagline }, navigation } = dictionaries[props.locale]
       <p class="home-hero__description">{{ hero.description }}</p>
 
       <div class="home-hero__actions cluster">
-        <AppButton href="#install">{{ hero.installAction }}</AppButton>
+          <AppButton href="#install" data-analytics-event="install">
+            {{ hero.installAction }}
+          </AppButton>
         <AppButton href="#demos" variant="secondary">{{ hero.demoAction }}</AppButton>
-        <AppButton :href="distribution.repository" variant="secondary">
+        <AppButton
+          :href="distribution.repository"
+          variant="secondary"
+          data-analytics-event="github-star"
+        >
           <svg
             width="18"
             height="18"

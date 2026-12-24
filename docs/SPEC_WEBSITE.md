@@ -366,12 +366,22 @@ vitrine seront mesurés sur le build de production.
 
 ### Mesure d’audience et budgets
 
-GoatCounter Cloud est intégré au site seul pour la mesure des pages, avec
+GoatCounter Cloud est intégré au site seul pour la mesure des pages et des
+événements de parcours, sans nouvelle dépendance, avec
 opposition locale et respect de DNT/GPC. Exclure les identifiants persistants,
 le profilage et les paramètres d’URL susceptibles de contenir des données
 personnelles. Vérifier les
 traitements réels et la nécessité éventuelle du consentement avant publication.
 Le refus ou l’échec du service ne doit pas altérer la navigation.
+
+La parité EN/FR est validée sur chaque accueil : 20 liens instrumentés et
+14 événements distincts : `demo-exercise`, `demo-progress`, `demo-shortcut`,
+`documentation`, `download-checksums`, `download-deb-amd64`,
+`download-deb-arm64`, `download-linux-amd64`, `download-linux-arm64`,
+`download-macos-amd64`, `download-macos-arm64`, `github-repository`,
+`github-star` et `install`. Les clics GitHub et téléchargements indiquent des
+intentions, pas des étoiles attribuées ni des installations effectives. La
+réception effective des événements en production reste à vérifier.
 
 Le budget local est de 11 requêtes initiales et zéro tiers. L’exception
 GoatCounter en production reste à qualifier : mesurer son coût avec et sans

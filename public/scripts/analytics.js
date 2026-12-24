@@ -67,5 +67,29 @@
   script.async = true;
   script.src = 'https://gc.zgo.at/count.js';
 
+  document.addEventListener('click', (event) => {
+    const target = event.target;
+
+    if (!(target instanceof Element)) return;
+
+    const link = target.closest('a[data-analytics-event]');
+    if (!link) return;
+
+    const name = link.dataset.analyticsEvent;
+    if (!name) return;
+
+    try {
+      if (localStorage.getItem(storageKey) === '1') return;
+
+      window.goatcounter?.count?.({
+        path: name,
+        title: name,
+        event: true,
+      });
+    } catch {
+      // Analytics must never interfere with navigation.
+    }
+  }, { capture: true });
+
   document.head.appendChild(script);
 })();

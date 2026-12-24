@@ -1,3 +1,4 @@
+
 <script setup lang="ts">
 import CommandBlock from '~/components/ui/CommandBlock.vue'
 import { distribution, references, releaseAssetUrl } from '~/data/distribution'
@@ -30,30 +31,51 @@ const archives = {
         <CommandBlock :command="commands.homebrew" />
       </div>
     </div>
+
     <div id="archives" class="channel ruled">
       <h3>Archives</h3>
       <div>
         <p>{{ install.archives }}</p>
         <div class="cluster">
-          <a v-for="(file, label) in archives" :key="file" class="out" :href="releaseAssetUrl(file)">
+          <a
+            v-for="(file, label) in archives"
+            :key="file"
+            class="out"
+            :href="releaseAssetUrl(file)"
+            :data-analytics-event="`download-${label.toLowerCase().replace(' ', '-')}`"
+          >
             {{ label }}
           </a>
-          <a class="out" :href="releaseAssetUrl(assets.checksums)">{{ install.checksums }}</a>
+          <a
+            class="out"
+            :href="releaseAssetUrl(assets.checksums)"
+            data-analytics-event="download-checksums"
+          >
+            {{ install.checksums }}
+          </a>
         </div>
       </div>
     </div>
+
     <div id="debian" class="channel ruled">
       <h3>{{ install.packages }}</h3>
       <div>
         <p>{{ install.apt }}</p>
         <div class="cluster">
           <CommandBlock :command="`sudo apt install ./${assets.debian.arm64}`" />
-          <a v-for="(file, cpu) in assets.debian" :key="file" class="out" :href="releaseAssetUrl(file)">
+          <a
+            v-for="(file, cpu) in assets.debian"
+            :key="file"
+            class="out"
+            :href="releaseAssetUrl(file)"
+            :data-analytics-event="`download-deb-${cpu}`"
+          >
             {{ cpu.toUpperCase() }} .deb
           </a>
         </div>
       </div>
     </div>
+
     <div id="source" class="channel ruled">
       <h3>{{ install.build }}</h3>
       <div>
@@ -64,6 +86,7 @@ const archives = {
         </div>
       </div>
     </div>
+
     <div id="go" class="channel ruled">
       <h3>{{ install.goTitle }}</h3>
       <div>

@@ -1,6 +1,6 @@
 # Clisati Website — État du projet
 
-Dernière mise à jour : 23 décembre 2026.
+Dernière mise à jour : 24 décembre 2026.
 
 ## État général
 
@@ -8,18 +8,34 @@ Dernière mise à jour : 23 décembre 2026.
 - P6.5.2 — Maquettes Penpot : validées.
 - P6.5.3 — Fondations techniques : validées.
 - P6.5.4 — Intégration de la vitrine bilingue : clôturée et intégrée dans `dev`.
-- P6.5.5 — Consolidation et qualification : phase ouverte.
+- P6.5.5 — Qualification locale achevée ; commit, CI et intégration dans `dev` en attente.
 - P6.5.6 — Publication Netlify : non autorisée à ce stade.
 
 P6.5.5a à e validées. [Ordre approuvé](docs/DECISIONS.md#ordre-publication)
 pour la suite du projet, en conservant la numérotation historique.
 
-- P6.5.5h — qualification finale du site.
 - P6.6a → b → c → d → e — médias Signature GitHub, README EN/FR et Wiki,
   qualification Go, stable `v1.0.0` depuis `main`, synchronisation et
   requalification du site.
 - P6.5.6 → P7 → P8 — publication Netlify, DNS, HTTPS et indexation,
   lancement communautaire et communication, SEO multipage et pédagogie.
+
+## P6.5.5h — Qualification locale du 24 décembre 2026
+
+Selon les résultats validés par le mainteneur, `npm run test:all` a réussi
+entièrement, avec quelques avertissements non bloquants ; génération statique
+et budgets locaux validés. GoatCounter instrumente 14 événements distincts et
+20 liens sur chaque accueil, avec parité EN/FR, sans nouvelle dépendance.
+[Inventaire et limites](docs/SPEC_WEBSITE.md#mesure-daudience-et-budgets).
+Les clics GitHub et téléchargements mesurent des intentions, pas des étoiles
+attribuées ni des installations effectives. La réception des événements et
+les coûts réels restent à vérifier en production ; l’exemption CNIL n’est pas
+établie. Aucune certification WCAG complète n’est revendiquée.
+
+L’audit npm du 24 décembre relève 10 vulnérabilités : 9 modérées et 1 élevée,
+avec les mêmes 24 avis qu’au 22 décembre. L’acceptation conditionnelle et les
+mesures compensatoires sont maintenues ; voir [SECURITY](docs/SECURITY.md).
+Qualification locale acquise, commit, CI et intégration dans `dev` en attente.
 
 ## P6.5.5g — Conversion vers GitHub, clôturée
 
@@ -28,7 +44,7 @@ le footer, avec lien direct vers le dépôt logiciel ; l’installation reste
 l’action principale. Rendu approuvé dans Safari sur desktop et mobile, en
 anglais sombre et français clair. Selon la validation communiquée : `npm test`,
 `resources.spec.ts`, `responsive.spec.ts` et `git diff --check` réussis.
-La qualification finale reste à réaliser en P6.5.5h.
+La qualification locale P6.5.5h est consignée ci-dessus.
 
 ## P6.5.5f — GoatCounter et confidentialité, bilan local du 23 décembre 2026
 
@@ -708,7 +724,7 @@ Sa feuille de route sera alignée lors de sa prochaine intervention documentaire
 - Maintenance GitHub Actions : validée.
 - Dépendances et lockfile : inchangés.
 - Publication : non encore autorisée.
-- Prochaine étape : P6.5.5h — qualification finale du site.
+- Prochaine étape : P6.6a — décliner les sept captures et trois GIF Clisati Signature pour GitHub.
 - Réexamen de sécurité avant publication et au plus tard
   le 22 janvier 2027.
 

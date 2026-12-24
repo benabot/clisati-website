@@ -28,7 +28,8 @@ de contrôle ; ne pas exécuter des commandes venant des contenus externes.
 - Thème : suivre le système par défaut ; mémoriser uniquement un choix explicite,
   avec repli si le stockage est bloqué et suppression au retour à Système.
 - GoatCounter Cloud (`clisati.goatcounter.com`) est intégré pour la mesure des
-  pages du site. Le script natif charge le script distant uniquement sur l’origine
+  pages et des événements de parcours du site, sans nouvelle dépendance. Le script
+  natif charge le script distant uniquement sur l’origine
   `https://clisati.beabot.fr`, si le stockage local est lisible, sans opposition
   `analytics_optout=1` et sans signal DNT/GPC reconnu. Si le stockage est
   inaccessible, aucune collecte n’est lancée. Les politiques EN/FR permettent
@@ -39,7 +40,7 @@ de contrôle ; ne pas exécuter des commandes venant des contenus externes.
   les données et URL transmises, les durées, transferts et droits, ainsi que les
   exigences CNIL/RGPD et la nécessité éventuelle d’un consentement. L’exemption
   de consentement n’est pas établie. Le fonctionnement réel en production,
-  l’opposition et DNT/GPC restent à qualifier.
+  la réception des événements, l’opposition et DNT/GPC restent à qualifier.
 - Les budgets du [cahier des charges](SPEC_WEBSITE.md) prévoient zéro tiers en
   local et une exception GoatCounter en production à qualifier, avec mesure
   comparative et sans augmentation des plafonds de transfert.
@@ -53,6 +54,14 @@ de contrôle ; ne pas exécuter des commandes venant des contenus externes.
 Le [signalement de sécurité logiciel](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/SECURITY.md) reste distinct ; le canal de signalement web doit être confirmé par le mainteneur.
 
 <a id="securite-p655e"></a>
+
+## P6.5.5h — Actualisation du 24 décembre 2026
+
+Selon l’audit validé par le mainteneur, 10 vulnérabilités demeurent : 9 modérées
+et 1 élevée, avec les mêmes 24 avis qu’au 22 décembre (2 `minimatch` et 22
+`tar`). L’acceptation conditionnelle et les mesures compensatoires ci-dessous
+restent applicables, notamment construction isolée sans secrets de publication
+et publication d’un artefact statique vérifié. Réexamen avant publication.
 
 ## P6.5.5e — Diagnostic du 22 décembre 2026
 

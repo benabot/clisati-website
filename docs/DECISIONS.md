@@ -152,7 +152,7 @@ ni le DNS, ni l'ordre de publication validé.
 ## 23 décembre 2026 — Mesure d’audience du site
 
 Retenir GoatCounter Cloud pour le seul site, selon un modèle inspiré de
-Bordur : mesure des pages uniquement, opposition locale et respect des signaux
+Bordur : mesure des pages uniquement à cette date, opposition locale et respect des signaux
 DNT/GPC. L’intégration est limitée au domaine de production ; son fonctionnement
 effectif et son coût restent à qualifier. Une absence de bannière est envisagée,
 mais l’exemption de consentement CNIL n’est pas formellement établie. Les
@@ -165,4 +165,14 @@ Retenir un CTA bilingue « Star on GitHub » / « Donner une étoile sur GitHub 
 dans le hero et le footer, pointant directement vers le dépôt logiciel.
 L’installation reste l’action principale. Le rendu Safari desktop et mobile
 est approuvé en anglais sombre et français clair ; la qualification finale
-du site reste prévue en P6.5.5h.
+du site a été qualifiée localement en P6.5.5h.
+
+## 24 décembre 2026 — Qualification P6.5.5h et événements
+
+La qualification locale est validée, sous réserve du commit, de la CI et de
+l’intégration dans `dev`. La mesure GoatCounter s’étend aux événements de
+[parcours instrumentés](SPEC_WEBSITE.md#mesure-daudience-et-budgets), sans
+nouvelle dépendance et avec les protections existantes. Les clics GitHub et
+téléchargements indiquent des intentions. La réception en production, les coûts
+réseau et les conditions CNIL restent à vérifier. L’acceptation conditionnelle
+du risque de la chaîne de build et ses mesures compensatoires sont maintenues.

@@ -45,12 +45,15 @@ la conception ni modifier les décisions validées sans accord.
   réécrire l'historique, stasher ou effacer des changements existants.
 - Qualifier le SHA exact avant intégration ; CI web indépendante déjà en place.
 - Ne pas lire de secrets, ni modifier les DNS ou déployer sans autorisation.
-- GoatCounter Cloud est intégré au site pour la mesure des pages : chargement
+- GoatCounter Cloud mesure les pages et 14 événements de parcours du site :
+  inventaire et limites dans [SPEC_WEBSITE](docs/SPEC_WEBSITE.md#mesure-daudience-et-budgets). Chargement
   distant limité à l’origine de production, opposition locale et respect de
   DNT/GPC. Aucune télémétrie du logiciel. Son fonctionnement réel et son coût
   en production restent à qualifier ; l’exemption de consentement CNIL n’est pas
   établie. Vérifier les conditions de confidentialité avant publication. Voir
   [SECURITY](docs/SECURITY.md).
+- P6.5.5h est qualifiée localement ; commit, CI et intégration dans `dev`
+  restent en attente. Voir [PROJECT_STATE](PROJECT_STATE.md).
 
 ## Fin de tâche
 

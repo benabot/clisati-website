@@ -57,12 +57,12 @@ const asciiLogo = (asciiBrand.split(/\r?\n\r?\n/)[0] ?? '').trimEnd()
             </li>
 
             <li>
-              <a :href="`${routes.home[locale]}#install`">
+              <a :href="`${routes.home[locale]}#install`" data-analytics-event="install">
                 {{ t.navigation.install }}
               </a>
             </li>
             <li>
-              <a :href="distribution.repository">
+              <a :href="distribution.repository" data-analytics-event="github-star">
                 {{ t.navigation.star }}
               </a>
             </li>

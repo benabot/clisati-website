@@ -14,7 +14,7 @@ const { faq, resources, navigation } = dictionaries[props.locale]
       <summary>{{ item.title }}</summary>
       <p>{{ item.text }}</p>
     </details>
-    <a class="out" :href="references.wiki[locale]">{{ faq.help }}</a>
+    <a class="out" :href="references.wiki[locale]" data-analytics-event="documentation">{{ faq.help }}</a>
   </section>
 
   <section id="documentation" class="container panel">
@@ -23,20 +23,20 @@ const { faq, resources, navigation } = dictionaries[props.locale]
       <div>
         <h3>{{ navigation.documentation }}</h3>
         <p>{{ resources.docs }}</p>
-        <a class="out" :href="references.wiki.en" hreflang="en">{{ resources.english }}</a>
-        <a class="out" :href="references.wiki.fr" hreflang="fr">{{ resources.french }}</a>
+        <a class="out" :href="references.wiki.en" hreflang="en" data-analytics-event="documentation">{{ resources.english }}</a>
+        <a class="out" :href="references.wiki.fr" hreflang="fr" data-analytics-event="documentation">{{ resources.french }}</a>
       </div>
       <div>
         <h3>{{ resources.project }}</h3>
         <p>{{ resources.follow }}</p>
-        <a class="out" :href="distribution.repository">{{ resources.source }}</a>
-        <a class="out" :href="`${distribution.repository}/releases`">{{ resources.history }}</a>
+        <a class="out" :href="distribution.repository" data-analytics-event="github-repository">{{ resources.source }}</a>
+        <a class="out" :href="`${distribution.repository}/releases`" data-analytics-event="github-repository">{{ resources.history }}</a>
         <a class="out" :href="references.roadmap">{{ resources.roadmap }}</a>
       </div>
       <div id="community">
         <h3>{{ resources.community }}</h3>
         <p>{{ resources.help }}</p>
-        <a class="out" :href="`${distribution.repository}/issues`">{{ resources.issues }}</a>
+        <a class="out" :href="`${distribution.repository}/issues`" data-analytics-event="github-repository">{{ resources.issues }}</a>
         <a class="out" :href="references.contributing[locale]">{{ resources.contribute }}</a>
         <a class="out" :href="references.security">{{ resources.security }}</a>
       </div>

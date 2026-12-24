@@ -200,13 +200,19 @@ captures et GIF a été réalisé en P6.5.5b.
 
 - [x] Intégrer le CTA bilingue dans le hero et le footer, vers le dépôt logiciel, en conservant l’installation comme action principale.
 - [x] Rendu approuvé dans Safari sur desktop et mobile, anglais sombre et français clair ; `npm test`, `resources.spec.ts`, `responsive.spec.ts` et `git diff --check` réussis selon la validation communiquée.
-- [ ] Vérifier les liens et commandes d’installation lors de la qualification finale P6.5.5h.
+- [ ] Requalifier les liens et commandes d’installation après la synchronisation stable en P6.6e.
 
-### P6.5.5h — Qualification finale
+### P6.5.5h — Qualification locale validée
 
-- [ ] Compléter la qualification des navigateurs et l’agrandissement natif du texte. VoiceOver et NVDA non testés sur décision du propriétaire à ce stade.
-- [ ] Effectuer la recette complète selon [SPEC_WEBSITE](docs/SPEC_WEBSITE.md), documenter les preuves, versions et limites.
-- [ ] Obtenir l'acceptation du mainteneur.
+- [x] Campagne locale `npm run test:all` réussie, avec avertissements non bloquants ; génération statique et budgets locaux validés par le mainteneur.
+- [x] Vérifier la parité EN/FR : 14 événements distincts et 20 liens instrumentés sur chaque accueil. Les clics GitHub et téléchargements mesurent des intentions.
+- [x] Audit npm du 24 décembre : 10 vulnérabilités et mêmes 24 avis ; acceptation conditionnelle et mesures compensatoires maintenues.
+- [ ] Commit, qualification CI du SHA et intégration dans `dev` par le mainteneur.
+- [ ] Vérifier en production réception des événements et coûts réseau ; l’exemption CNIL reste non établie.
+
+La qualification locale ne constitue pas une certification WCAG complète.
+VoiceOver et NVDA n’ont pas été testés manuellement à ce stade. Prochaine
+étape : P6.6a, déclinaison des sept captures et trois GIF pour GitHub.
 
 ## P6.6 — Distribution stable avant publication du site
 
