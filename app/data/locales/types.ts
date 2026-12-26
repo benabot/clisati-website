@@ -61,7 +61,6 @@ export interface Dictionary {
   footer: {
     author: string
     license: string
-    releaseCandidate: string
     stableRelease: string
   }
 
@@ -173,6 +172,8 @@ export interface Dictionary {
     heading: string
     intro: string
     brew: string
+    pkg: string
+    downloadPkg: string
     archives: string
     checksums: string
     packages: string
@@ -180,7 +181,6 @@ export interface Dictionary {
     build: string
     clone: string
     verify: string
-    instructions: string
     go: string
     start: string
     launch: string

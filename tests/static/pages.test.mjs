@@ -108,3 +108,21 @@ test('native demonstration script is available', () => {
     readFileSync('public/scripts/demos.js'),
   )
 })
+
+for (const page of pages.filter(page => page.home)) {
+  test(`${page.path}: all eight stable downloads and install commands work without scripts`, () => {
+    const html = readFileSync(resolve(output, page.path), 'utf8')
+    const base = 'https://github.com/benabot/clisati/releases/download/v1.0.0/'
+    const pkg = 'clisati_v1.0.0_darwin_universal.pkg'
+    const files = ['checksums.txt', pkg]
+    for (const cpu of ['arm64', 'amd64']) {
+      const deb = `clisati_1.0.0_${cpu}.deb`
+      files.push(deb, `clisati_v1.0.0_linux_${cpu}.tar.gz`, `clisati_v1.0.0_darwin_${cpu}.tar.gz`)
+      assert.ok(html.includes(`sudo apt install ./${deb}`))
+    }
+    for (const file of files) assert.ok(html.includes(`href="${base}${file}"`), file)
+    assert.ok(html.includes(`shasum -a 256 ${pkg}`))
+    assert.doesNotMatch(html, /<a\b[^>]*\.pkg"[^>]*data-analytics-event|<a\b[^>]*data-analytics-event[^>]*\.pkg"/)
+    assert.doesNotMatch(html, /v1\.0\.0-rc|clisati-rc/)
+  })
+}

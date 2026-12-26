@@ -28,11 +28,7 @@ const asciiLogo = (asciiBrand.split(/\r?\n\r?\n/)[0] ?? '').trimEnd()
         >
           {{ distribution.version }}
           ·
-          {{
-            distribution.prerelease
-              ? t.footer.releaseCandidate
-              : t.footer.stableRelease
-          }}
+          {{ t.footer.stableRelease }}
         </a>
       </div>
 

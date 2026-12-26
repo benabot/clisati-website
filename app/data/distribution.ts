@@ -1,39 +1,45 @@
 export const distribution = {
-  version: 'v1.0.0-rc.2',
-  channel: 'rc',
-  prerelease: true,
+  version: 'v1.0.0',
+  channel: 'stable',
+  prerelease: false,
 
   repository: 'https://github.com/benabot/clisati',
 
   documentation: 'https://github.com/benabot/clisati/wiki',
 
   release: {
-    url: 'https://github.com/benabot/clisati/releases/tag/v1.0.0-rc.2',
+    url: 'https://github.com/benabot/clisati/releases/tag/v1.0.0',
     baseUrl:
-      'https://github.com/benabot/clisati/releases/download/v1.0.0-rc.2',
+      'https://github.com/benabot/clisati/releases/download/v1.0.0',
   },
 
   license: 'MIT',
 
   commands: {
-    homebrew: 'brew install --cask benabot/clisati-rc/clisati-rc',
-    go: 'go install github.com/benabot/clisati/cmd/clisati@v1.0.0-rc.2',
-    source: 'go build -mod=readonly -o clisati ./cmd/clisati',
+    homebrew: 'brew install --cask benabot/tap/clisati',
+    go: 'go install github.com/benabot/clisati/cmd/clisati@v1.0.0',
+    source: [
+      'git clone --branch v1.0.0 --depth 1 https://github.com/benabot/clisati.git',
+      'cd clisati',
+      'go build -mod=readonly -o clisati ./cmd/clisati',
+      './clisati --version',
+    ].join('\n'),
   },
 
   assets: {
+    pkg: 'clisati_v1.0.0_darwin_universal.pkg',
     checksums: 'checksums.txt',
 
     archives: {
-      macosArm64: 'clisati_v1.0.0-rc.2_darwin_arm64.tar.gz',
-      macosAmd64: 'clisati_v1.0.0-rc.2_darwin_amd64.tar.gz',
-      linuxArm64: 'clisati_v1.0.0-rc.2_linux_arm64.tar.gz',
-      linuxAmd64: 'clisati_v1.0.0-rc.2_linux_amd64.tar.gz',
+      macosArm64: 'clisati_v1.0.0_darwin_arm64.tar.gz',
+      macosAmd64: 'clisati_v1.0.0_darwin_amd64.tar.gz',
+      linuxArm64: 'clisati_v1.0.0_linux_arm64.tar.gz',
+      linuxAmd64: 'clisati_v1.0.0_linux_amd64.tar.gz',
     },
 
     debian: {
-      arm64: 'clisati_1.0.0-rc.2_arm64.deb',
-      amd64: 'clisati_1.0.0-rc.2_amd64.deb',
+      arm64: 'clisati_1.0.0_arm64.deb',
+      amd64: 'clisati_1.0.0_amd64.deb',
     },
   },
 } as const
@@ -44,7 +50,7 @@ export function releaseAssetUrl(filename: string): string {
   return `${distribution.release.baseUrl}/${filename}`
 }
 
-const snapshot = '254645e4ee5a52ce0cee24721523267d3570a13b'
+const snapshot = '6827b4d77683179ccd4b58468b4a0c58fcfc5a6f'
 const files = `${distribution.repository}/blob/${snapshot}`
 
 export const references = {
@@ -52,17 +58,13 @@ export const references = {
     en: `${distribution.documentation}/Home`,
     fr: `${distribution.documentation}/Accueil`,
   },
-  build: {
-    en: `${files}/README.md#build-from-source`,
-    fr: `${files}/README.fr.md#compilation-depuis-les-sources`,
-  },
   contributing: {
     en: `${files}/README.md#contributing`,
     fr: `${files}/README.fr.md#contribution`,
   },
-  compatibility: `${files}/docs/COMPATIBILITY.md`,
+  compatibility: `${distribution.repository}/blob/b9761668eb9ed8a39dbb8aa91b2156819fefb84f/docs/COMPATIBILITY.md#p66d`,
   curriculum: `${files}/docs/CURRICULUM.md#bilan-par-chapitre`,
-  roadmap: `${files}/TODO.md#lancement-public-p3-p6`,
+  roadmap: `${files}/TODO.md`,
   security: `${files}/SECURITY.md`,
   license: `${files}/LICENSE`,
 } as const

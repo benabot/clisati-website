@@ -131,10 +131,13 @@
   dialog.querySelector('button').addEventListener('click', () => dialog.close())
   dialog.addEventListener('close', () => {
     if (dialog.open) return
+    // The browser may have restored focus and the user may already have moved on.
+    const restoreFocus = document.activeElement === document.body ||
+      document.activeElement === activeDemo?.enlarge
     if (activeDemo && container.contains(activeDemo.animation)) stopDemo(false)
     container.replaceChildren()
     original.removeAttribute('href')
-    trigger.focus()
+    if (restoreFocus) trigger.focus()
   })
 
   for (const link of document.querySelectorAll('a[href^="/images/screenshots/"]')) {

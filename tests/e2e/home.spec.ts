@@ -71,7 +71,7 @@ test('a late GIF error leaves focus on the next control', async ({ page }) => {
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false })
 
-  test('French calls to action reach the recordings and RC2 downloads', async ({ page }) => {
+  test('French calls to action reach the recordings and stable downloads', async ({ page }) => {
     await page.goto('/fr/')
     await page.getByRole('link', { name: 'Voir les démos' }).click()
     const demos = page.locator('#demos')
@@ -87,6 +87,9 @@ test.describe('without JavaScript', () => {
     const install = page.locator('#install')
     await expect(install).toBeInViewport()
     await expect(install.locator('a[href$=".tar.gz"]')).toHaveCount(4)
+    await expect(install.locator('#pkg a')).toHaveAttribute('href',
+      'https://github.com/benabot/clisati/releases/download/v1.0.0/clisati_v1.0.0_darwin_universal.pkg',
+    )
     await expect(install.locator('a[href$=".deb"]')).toHaveCount(2)
     await expect(install.locator('a[href$="/checksums.txt"]')).toHaveCount(1)
   })

@@ -1,7 +1,7 @@
 
 <script setup lang="ts">
 import CommandBlock from '~/components/ui/CommandBlock.vue'
-import { distribution, references, releaseAssetUrl } from '~/data/distribution'
+import { distribution, releaseAssetUrl } from '~/data/distribution'
 import { dictionaries } from '~/data/locales'
 import type { Locale } from '~/data/locales/types'
 
@@ -20,7 +20,7 @@ const archives = {
   <section id="install" class="container panel installation">
     <h2 id="installation">{{ install.heading }}</h2>
     <p class="lead">
-      {{ distribution.prerelease ? footer.releaseCandidate : footer.stableRelease }}
+      {{ footer.stableRelease }}
       {{ version }} · {{ install.intro }}
     </p>
 
@@ -29,6 +29,15 @@ const archives = {
       <div>
         <p>{{ install.brew }}</p>
         <CommandBlock :command="commands.homebrew" />
+      </div>
+    </div>
+
+    <div id="pkg" class="channel ruled">
+      <h3>PKG macOS</h3>
+      <div>
+        <p>{{ install.pkg }}</p>
+        <a class="out" :href="releaseAssetUrl(assets.pkg)">{{ install.downloadPkg }}</a>
+        <CommandBlock :command="`shasum -a 256 ${assets.pkg}`" />
       </div>
     </div>
 
@@ -61,17 +70,15 @@ const archives = {
       <h3>{{ install.packages }}</h3>
       <div>
         <p>{{ install.apt }}</p>
-        <div class="cluster">
-          <CommandBlock :command="`sudo apt install ./${assets.debian.arm64}`" />
+        <div v-for="(file, cpu) in assets.debian" :key="file" class="cluster">
           <a
-            v-for="(file, cpu) in assets.debian"
-            :key="file"
             class="out"
             :href="releaseAssetUrl(file)"
             :data-analytics-event="`download-deb-${cpu}`"
           >
             {{ cpu.toUpperCase() }} .deb
           </a>
+          <CommandBlock :command="`sudo apt install ./${file}`" />
         </div>
       </div>
     </div>
@@ -80,10 +87,7 @@ const archives = {
       <h3>{{ install.build }}</h3>
       <div>
         <p>{{ install.clone }} <code>{{ version }}</code>. {{ install.verify }}</p>
-        <div class="cluster">
-          <CommandBlock :command="commands.source" />
-          <a class="out" :href="references.build[locale]">{{ install.instructions }}</a>
-        </div>
+        <CommandBlock :command="commands.source" />
       </div>
     </div>
 

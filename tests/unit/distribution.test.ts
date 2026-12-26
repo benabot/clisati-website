@@ -83,10 +83,12 @@ test('Go installation targets the published version', () => {
   )
 })
 
-test('Homebrew command matches the release channel', () => {
-  const expected = distribution.prerelease
-    ? 'brew install --cask benabot/clisati-rc/clisati-rc'
-    : 'brew install --cask benabot/tap/clisati'
-
-  assert.equal(distribution.commands.homebrew, expected)
+test('stable v1.0.0 uses the public tap and tagged sources', () => {
+  assert.equal(distribution.version, 'v1.0.0')
+  assert.equal(distribution.channel, 'stable')
+  assert.equal(distribution.prerelease, false)
+  assert.equal(distribution.commands.homebrew, 'brew install --cask benabot/tap/clisati')
+  assert.equal(distribution.commands.go, 'go install github.com/benabot/clisati/cmd/clisati@v1.0.0')
+  assert.ok(distribution.commands.source.includes('git clone --branch v1.0.0 '))
+  assert.equal(distribution.assets.pkg, 'clisati_v1.0.0_darwin_universal.pkg')
 })

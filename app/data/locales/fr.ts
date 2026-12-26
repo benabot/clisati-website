@@ -34,7 +34,6 @@ export const fr = {
   footer: {
     author: 'Créé par',
     license: 'Licence MIT',
-    releaseCandidate: 'Version candidate',
     stableRelease: 'Version stable',
   },
 
@@ -52,7 +51,7 @@ export const fr = {
       benefits: 'Logiciel libre · Entraînement hors ligne après installation',
       screenshotAlt: 'Menu de Clisati avec « Commencer l’entraînement » sélectionné, puis les chapitres, les raccourcis, la progression et les préférences.',
       caption: 'Choisissez la première option pour commencer l’entraînement. Dans le premier exercice, pwd affiche le répertoire courant sans en changer.',
-      credit: 'Capture RC2 · interface en anglais',
+      credit: 'Captures issues de la RC2 · interface en anglais',
       full: 'Afficher en taille réelle',
     },
   },
@@ -84,7 +83,7 @@ export const fr = {
 
   demos: {
     heading: 'Clisati en action',
-    introduction: 'Trois séances enregistrées avec la version candidate. L’interface du terminal est en anglais.',
+    introduction: 'Trois séances enregistrées avec la RC2. L’interface du terminal est en anglais.',
     enlarge: 'Agrandir la démo',
     stop: 'Fermer la démo',
     loadingError: 'Impossible de charger l’enregistrement. Vous pouvez réessayer ou consulter le déroulé en texte.',
@@ -156,7 +155,7 @@ export const fr = {
   },
   compatibility: {
     heading: 'Choisir la version pour votre ordinateur',
-    intro: 'Vérifiez votre système et l’architecture du processeur avant de choisir une méthode d’installation.',
+    intro: 'Vérifiez votre système et l’architecture du processeur avant de choisir une méthode d’installation. Windows n’est pas pris en charge. La prise en charge de BSD est expérimentale.',
     mac: 'Puce Apple (ARM64) ou processeur Intel (AMD64).',
     linux: 'ARM64 ou AMD64. Des paquets sont proposés pour Debian et Ubuntu.',
     keys: 'Le menu et la capture des raccourcis nécessitent un terminal compatible. L’enregistrement de la progression nécessite un répertoire local accessible en écriture. Pour travailler en mode texte, lancez',
@@ -181,19 +180,20 @@ export const fr = {
     goTitle: 'Installation avec Go',
     heading: 'Installer Clisati',
     intro: 'Choisissez l’une des méthodes publiques d’installation.',
-    brew: 'macOS et Linux · Dépôt Homebrew de la version candidate. Vérifiez les prérequis de Homebrew pour votre système.',
+    brew: 'macOS et Linux · Vérifiez les prérequis de Homebrew pour votre système.',
+    pkg: 'Pour les Mac à puce Apple ou Intel. Dans le dossier de téléchargement, exécutez la commande ci-dessous et comparez le SHA-256 à la ligne du PKG dans checksums.txt, disponible sous Archives. Si les valeurs concordent, double-cliquez sur le PKG pour l’ouvrir dans Installateur macOS.',
+    downloadPkg: 'Télécharger le PKG universel',
     archives: 'Sur macOS ou Linux, comparez le SHA-256 de l’archive à la ligne du manifeste portant le même nom avant de l’extraire. Lancez ./clisati depuis le répertoire extrait ou placez le binaire dans le PATH.',
     checksums: 'Manifeste SHA-256',
     packages: 'Paquets Debian',
-    apt: 'Sur Debian ou Ubuntu, vérifiez le paquet .deb correspondant dans le manifeste, puis installez-le avec APT. Exemple pour ARM64.',
+    apt: 'Sur Debian ou Ubuntu, vérifiez le paquet .deb correspondant dans le manifeste, puis installez-le avec APT. Utilisez la commande correspondant à votre architecture.',
     build: 'Compiler les sources',
     clone: 'Avec Git et Go 1.26.0 ou ultérieur, clonez le tag',
-    verify: 'Compilez depuis le dépôt, puis lancez ./clisati --version. Le binaire indique dev et le SHA Git si disponible.',
-    instructions: 'Guide de compilation',
+    verify: 'La première compilation peut télécharger des dépendances. Le binaire indique dev et le SHA Git si disponible.',
     go: 'Utilisez Go 1.26.0 ou ultérieur et ajoutez le répertoire des binaires Go au PATH.',
     start: 'Commencer votre première séance',
     launch: 'Vérifiez la version, puis lancez Clisati. Utilisez train pour le mode texte. Après compilation, lancez ./clisati depuis le dépôt.',
-    release: 'Consulter la version RC2',
+    release: 'Consulter la version stable',
   },
   faq: {
     heading: 'Questions fréquentes',
@@ -209,7 +209,7 @@ export const fr = {
       },
       go: {
         title: 'Faut-il installer Go ?',
-        text: 'Uniquement pour go install ou la compilation. Homebrew, les archives et les paquets Debian fournissent un binaire compilé.',
+        text: 'Uniquement pour go install ou la compilation. Homebrew, le PKG macOS, les archives et les paquets Debian fournissent un binaire compilé.',
       },
       tools: {
         title: 'Dois-je installer les outils étudiés ?',

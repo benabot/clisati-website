@@ -34,7 +34,6 @@ export const en = {
   footer: {
     author: 'Created by',
     license: 'MIT license',
-    releaseCandidate: 'Release candidate',
     stableRelease: 'Stable release',
   },
 
@@ -52,7 +51,7 @@ export const en = {
       benefits: 'Open source · Practise offline after installation',
       screenshotAlt: 'Clisati main menu with Start training selected above chapters, keyboard shortcuts, progress and preferences.',
       caption: 'Choose Start training to begin. In the first exercise, pwd prints the current directory without changing it.',
-      credit: 'RC2 screenshot · interface in English',
+      credit: 'Screenshots from RC2 · interface in English',
       full: 'Open full-size screenshot',
     },
   },
@@ -84,7 +83,7 @@ export const en = {
 
   demos: {
     heading: 'See Clisati in action',
-    introduction: 'Three recorded examples from the release candidate. The terminal interface is in English.',
+    introduction: 'Three examples recorded with RC2. The terminal interface is in English.',
     enlarge: 'Enlarge demo',
     stop: 'Close demo',
     loadingError: 'The recording could not be loaded. You can try again or read the text walkthrough.',
@@ -156,7 +155,7 @@ export const en = {
   },
   compatibility: {
     heading: 'Find the build for your machine',
-    intro: 'Check your operating system and CPU before picking an installation channel.',
+    intro: 'Check your operating system and CPU before picking an installation channel. Windows is unsupported. BSD support is experimental.',
     mac: 'Apple silicon (ARM64) or Intel (AMD64).',
     linux: 'ARM64 or AMD64. Debian packages are available for Debian and Ubuntu.',
     keys: 'The menu and live shortcut capture require a compatible terminal. Saving progress requires a writable local data directory. For text practice, start with',
@@ -181,19 +180,20 @@ export const en = {
     goTitle: 'Go install',
     heading: 'Install Clisati',
     intro: 'Choose one of the public installation channels.',
-    brew: 'macOS and Linux · Candidate tap. Check Homebrew’s platform requirements first.',
+    brew: 'macOS and Linux · Check Homebrew’s platform requirements first.',
+    pkg: 'For Apple silicon and Intel Macs. In the download folder, run the command below and compare the SHA-256 with the PKG entry in checksums.txt under Archives. If they match, double-click the PKG to open it in macOS Installer.',
+    downloadPkg: 'Download the universal PKG',
     archives: 'On macOS or Linux, compare the archive’s SHA-256 with the line for its filename in the manifest before extracting it. Run ./clisati from the extracted directory or put the binary on PATH.',
     checksums: 'SHA-256 manifest',
     packages: 'Debian packages',
-    apt: 'On Debian or Ubuntu, verify the matching .deb against the manifest and install it locally with APT. Example for ARM64.',
+    apt: 'On Debian or Ubuntu, verify the matching .deb against the manifest and install it locally with APT. Use the command for your architecture.',
     build: 'Build from source',
     clone: 'With Git and Go 1.26.0 or later, clone the tag',
-    verify: 'From the checkout, build and run ./clisati --version. A direct build reports dev and the Git SHA when available.',
-    instructions: 'Source build instructions',
+    verify: 'The first build may download dependencies. A direct build reports dev and the Git SHA when available.',
     go: 'Use Go 1.26.0 or later and put your Go binary directory on PATH.',
     start: 'Start your first session',
     launch: 'Check the version, then start Clisati. Use train for text mode. For a source build, run ./clisati from the checkout.',
-    release: 'Open the RC2 release',
+    release: 'View the stable release',
   },
   faq: {
     heading: 'Frequently asked questions',
@@ -209,7 +209,7 @@ export const en = {
       },
       go: {
         title: 'Do I need Go?',
-        text: 'Only for go install or a source build. Homebrew, archives and Debian packages include a compiled binary.',
+        text: 'Only for go install or a source build. Homebrew, the macOS installer, archives and Debian packages include a compiled binary.',
       },
       tools: {
         title: 'Do I need the tools taught in the lessons?',
