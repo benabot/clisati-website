@@ -258,7 +258,7 @@ La recette automatisée seule ne démontre pas la conformité WCAG 2.2 AA.
 P6.5.4j, 20 décembre 2026 — les 48 scénarios au repos sur les quatre
 pages intégrées ont de nouveau réussi sans violation axe-core.
 Les contrôles ultérieurs sont consignés dans la
-[recette P6.5.5c](../PROJECT_STATE.md#recette-p655c).
+[recette P6.5.5c](DECISIONS.md#recette-p655c).
 
 ## Arbitrage de sécurité du 22 décembre 2026
 

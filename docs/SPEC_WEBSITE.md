@@ -96,9 +96,9 @@ Review comme la révision des exercices admissibles dans un ordre mélangé.
 [Programme par chapitre](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/CURRICULUM.md#bilan-par-chapitre) ·
 [Spécification produit](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/SPEC.md) · [README EN](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/README.md) · [README FR](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/README.fr.md)
 
-À la rédaction, la version publique est `v1.0.0-rc.2`. Pour la qualification locale RC2,
+Historique de la spécification RC2, avant la synchronisation stable P6.6e : pour la qualification locale RC2,
 afficher la mention **candidate** et proposer les canaux publics ci-dessous.
-Vérifier liens et prérequis sur la stable lors de la bascule obligatoire en P6.6e.
+Pour l’état courant de la distribution stable `v1.0.0`, voir [PROJECT_STATE](../PROJECT_STATE.md) et `app/data/distribution.ts`.
 
 | Canal | Présentation RC2 |
 | --- | --- |
@@ -108,9 +108,8 @@ Vérifier liens et prérequis sur la stable lors de la bascule obligatoire en P6
 | Compilation depuis les sources | Cloner le tag présenté avec Git, utiliser la version de Go documentée, compiler avec `go build -mod=readonly -o clisati ./cmd/clisati` puis vérifier avec `./clisati --version`. Le binaire compilé directement affiche `dev` et le SHA Git si disponible. Voir les README pour la procédure. |
 | Go | Module versionné `go install github.com/benabot/clisati/cmd/clisati@v1.0.0-rc.2`, avec le prérequis Go documenté. |
 
-La bascule stable dépend de P6.6 et de la disponibilité de chacun des canaux
-publics. Le PKG RC2 relève de la qualification et le tap stable de la
-publication stable. Après l’installation, proposer `clisati --version` et
+Le PKG RC2 relevait de la qualification et le tap stable de la publication
+stable. Après l’installation, proposer `clisati --version` et
 `clisati`, avec `clisati train` pour commencer en mode texte.
 [Compatibilité et limites](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/COMPATIBILITY.md) ·
 [Qualification des canaux RC2](https://github.com/benabot/clisati/blob/254645e4ee5a52ce0cee24721523267d3570a13b/docs/RELEASE.md#qualification-publique-rc2) ·
@@ -181,8 +180,8 @@ Les opérations ci-dessous constituent le cahier de recette historique du
 2. **Compléter le parcours.** Traiter toutes les sections et ancres de la
    [table de contenu](#parcours-et-contenu), notamment la méthode, les trois
    familles du corpus, les plateformes, la confidentialité, l’installation,
-   la FAQ, la documentation et la communauté. Présenter les canaux RC2
-   réellement publics, sans anticiper le PKG ou le tap stable. Conserver
+   la FAQ, la documentation et la communauté. Cette consigne de maquette
+   concernait les canaux RC2 alors publics. Conserver
    les trois affiches, différencier le rôle de `pwd` dans le hero et la
    première démonstration et rendre les légendes compréhensibles seules.
 3. **Consolider le système de design.** Relire les 52 tokens et les trois

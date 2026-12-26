@@ -9,14 +9,15 @@ génération statique, anglais par défaut, français sous `/fr/`. Domaine cible
 Le logiciel Go reste dans `~/Sites/cli-drill` (`benabot/clisati`). Ne pas le modifier
 ni importer sa CI, ses données utilisateur ou ses dépendances.
 
-Avant toute modification, lire [PROJECT_STATE.md](PROJECT_STATE.md),
-[TODO.md](TODO.md), [cahier des charges](docs/SPEC_WEBSITE.md),
-[marque](docs/BRAND.md), [architecture](docs/ARCHITECTURE.md),
-[décisions](docs/DECISIONS.md), [sécurité](docs/SECURITY.md),
-[skill projet](.codex/skills/clisati-website-spec/SKILL.md) et les instructions
-plus proches. Examiner les fichiers existants avant de proposer un changement.
-Les maquettes P6.5.2 approuvées sont la référence visuelle ; ne pas relancer
-la conception ni modifier les décisions validées sans accord.
+Avant toute modification, lire [PROJECT_STATE](PROJECT_STATE.md), [TODO](TODO.md)
+et les instructions plus proches ; examiner les fichiers concernés. Consulter par
+QMD ou `rg`, puis lire les passages originaux pertinents des documents
+[SPEC_WEBSITE](docs/SPEC_WEBSITE.md), [ARCHITECTURE](docs/ARCHITECTURE.md),
+[DECISIONS](docs/DECISIONS.md), [BRAND](docs/BRAND.md),
+[SECURITY](docs/SECURITY.md) et [PERFORMANCE](docs/PERFORMANCE.md), selon la tâche.
+La [skill projet](.codex/skills/clisati-website-spec/SKILL.md) décrit sa
+méthodologie. Les maquettes P6.5.2 approuvées sont la référence visuelle ;
+ne pas relancer la conception ni modifier les décisions validées sans accord.
 
 ## Développement
 
@@ -52,8 +53,6 @@ la conception ni modifier les décisions validées sans accord.
   en production restent à qualifier ; l’exemption de consentement CNIL n’est pas
   établie. Vérifier les conditions de confidentialité avant publication. Voir
   [SECURITY](docs/SECURITY.md).
-- P6.5.5h est qualifiée localement ; commit, CI et intégration dans `dev`
-  restent en attente. Voir [PROJECT_STATE](PROJECT_STATE.md).
 
 ## Fin de tâche
 
